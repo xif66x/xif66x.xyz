@@ -58,7 +58,7 @@ MD5sum: 31768e03bd263c2b4d7e9b0cbafd1e1d
 SHA1: c80a20e177f7892a77ccf940cef4d4fdcc561974
 SHA256: fe8a5df39e75bc11a3780613f98bc6eacd4cb00ef22a52262498795e08b44aa5
 Section: Tweaks
-Description: إخفاء الإعلانات، إيقاف التعدين المخفي، وإرجاع تحميل مقاطع اليوتيوب لتطبيق Browser.
+Description:  Browser.
 Author: xif66x
 Name: BrowsPlus
 
@@ -74,7 +74,7 @@ MD5sum: 5f488a2e32df38cb5017c797a1cdffad
 SHA1: df8a539cb4802cffe598189eca73846b6b80041d
 SHA256: 2f503ca58e6a0f567c730199a8715d64c84473d7be6b874ddb7654a4fff1041a
 Section: Tweaks
-Description: إخفاء الإعلانات، إيقاف التعدين المخفي، وإرجاع تحميل مقاطع اليوتيوب لتطبيق Browser.
+Description:  Browser.
 Author: xif66x
 Name: BrowsPlus
 
