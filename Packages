@@ -224,3 +224,63 @@ Description: Move Control Center to any corner, reshape and recolor its modules,
 Author: Yousef Alhadidi
 Name: Centra
 
+Package: xyz.xif66x.mirage
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: yousef alhadidi
+Installed-Size: 2408
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: ./debs/xyz.xif66x.mirage_1.0.0_iphoneos-arm.deb
+Size: 1692926
+MD5sum: a187c7aec778c12437ebcdadc87640c8
+SHA1: 4db850f5b667a88c8d64d7ea38408f4fef2307fc
+SHA256: bd0893fe3d22901f3acb47a8969a47791c8f9ac294b23998d62398689625f0d7
+Section: Tweaks
+Homepage: https://xif66x.xyz
+Description: تغيير شكل أزرار لوحة القفل ومميزات أخرى — Change the look of the lock screen keypad buttons and more.
+Tag: compatible_min::ios15.0, purpose::extension
+Author: yousef alhadidi
+Depiction: https://xif66x.xyz/depictions/mirage
+Icon: https://xif66x.xyz/icons/mirage.png
+Name: Mirage
+
+Package: xyz.xif66x.mirage
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: yousef alhadidi
+Installed-Size: 2408
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: ./debs/xyz.xif66x.mirage_1.0.0_iphoneos-arm64.deb
+Size: 1693122
+MD5sum: ff8c8d8d8fc335b3e322bb2b2ef466b7
+SHA1: 7db6460daa5ca111f386687623e908ddc448f8ae
+SHA256: 2f1e69ee1606cfe5cad593b191d968241ac1b9a1d4295f3d0857f813c3f6799f
+Section: Tweaks
+Homepage: https://xif66x.xyz
+Description: تغيير شكل أزرار لوحة القفل ومميزات أخرى — Change the look of the lock screen keypad buttons and more.
+Tag: compatible_min::ios15.0, purpose::extension
+Author: yousef alhadidi
+Depiction: https://xif66x.xyz/depictions/mirage
+Icon: https://xif66x.xyz/icons/mirage.png
+Name: Mirage
+
+Package: xyz.xif66x.mirage
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: yousef alhadidi
+Installed-Size: 2408
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: ./debs/xyz.xif66x.mirage_1.0.0_iphoneos-arm64e.deb
+Size: 1693484
+MD5sum: f0cab5bb723a5191b7c4f5a96e85dee9
+SHA1: d8f712b1aaab1037ed4b25a9ddf1e98771e84dd1
+SHA256: 91e4aafddc5168c7150cf9815e9248ac2e98682fce961ec68dbb10077b07ae3f
+Section: Tweaks
+Homepage: https://xif66x.xyz
+Description: تغيير شكل أزرار لوحة القفل ومميزات أخرى — Change the look of the lock screen keypad buttons and more.
+Tag: compatible_min::ios15.0, purpose::extension
+Author: yousef alhadidi
+Depiction: https://xif66x.xyz/depictions/mirage
+Icon: https://xif66x.xyz/icons/mirage.png
+Name: Mirage
+
