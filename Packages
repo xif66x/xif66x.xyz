@@ -4,22 +4,6 @@ Architecture: iphoneos-arm64e
 Maintainer: insta:xif66x
 Installed-Size: 264
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/ANDM_RootFull.deb
-Size: 75440
-MD5sum: 215c0efbc2a1088c35f2c31c00ca4db6
-SHA1: 4e551ac5161d56d68818ba3e230bfd1195e3576e
-SHA256: 138dfdf6cb3e024b6b7a84805a190e3903e7add74f51efc9233635805b140790
-Section: Tweaks
-Description: إضافات لتطبيق ANDM
-Author: yousef
-Name: ANDM
-
-Package: com.xif66x.andm
-Version: 2.0
-Architecture: iphoneos-arm64e
-Maintainer: insta:xif66x
-Installed-Size: 264
-Depends: mobilesubstrate (>= 0.9.5000)
 Filename: ./debs/ANDM_Roothide.deb
 Size: 75468
 MD5sum: b48cf77f6a4aba32351486cd28ec2157
@@ -45,6 +29,54 @@ Section: Tweaks
 Description: إضافات لتطبيق ANDM
 Author: yousef
 Name: ANDM
+
+Package: com.xif66x.andm
+Version: 2.0
+Architecture: iphoneos-arm64e
+Maintainer: insta:xif66x
+Installed-Size: 264
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/ANDM_RootFull.deb
+Size: 75440
+MD5sum: 215c0efbc2a1088c35f2c31c00ca4db6
+SHA1: 4e551ac5161d56d68818ba3e230bfd1195e3576e
+SHA256: 138dfdf6cb3e024b6b7a84805a190e3903e7add74f51efc9233635805b140790
+Section: Tweaks
+Description: إضافات لتطبيق ANDM
+Author: yousef
+Name: ANDM
+
+Package: com.xif66x.brows
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Maintainer: xif66x
+Installed-Size: 184
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/com.xif66x.brows_1.1.0_iphoneos-arm64.deb
+Size: 45326
+MD5sum: 31768e03bd263c2b4d7e9b0cbafd1e1d
+SHA1: c80a20e177f7892a77ccf940cef4d4fdcc561974
+SHA256: fe8a5df39e75bc11a3780613f98bc6eacd4cb00ef22a52262498795e08b44aa5
+Section: Tweaks
+Description: إخفاء الإعلانات، إيقاف التعدين المخفي، وإرجاع تحميل مقاطع اليوتيوب لتطبيق Browser.
+Author: xif66x
+Name: BrowsPlus
+
+Package: com.xif66x.brows
+Version: 1.1.0
+Architecture: iphoneos-arm
+Maintainer: xif66x
+Installed-Size: 184
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/com.xif66x.brows_1.1.0_iphoneos-arm.deb
+Size: 45268
+MD5sum: 5f488a2e32df38cb5017c797a1cdffad
+SHA1: df8a539cb4802cffe598189eca73846b6b80041d
+SHA256: 2f503ca58e6a0f567c730199a8715d64c84473d7be6b874ddb7654a4fff1041a
+Section: Tweaks
+Description: إخفاء الإعلانات، إيقاف التعدين المخفي، وإرجاع تحميل مقاطع اليوتيوب لتطبيق Browser.
+Author: xif66x
+Name: BrowsPlus
 
 Package: com.xif66x.instaarabic
 Version: 5.0.0
@@ -128,22 +160,6 @@ Name: xif66xAC
 
 Package: com.xif66x.xif66xtk
 Version: 2.0
-Architecture: iphoneos-arm64
-Maintainer: yousef insta xif66x
-Installed-Size: 176
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/xif66xtkRootls.deb
-Size: 90304
-MD5sum: 7ea887df4cbe1c5cfabb2dbf750d69ed
-SHA1: af7bc7de5ae2afb8a37ddddea5f5e48ec867b947
-SHA256: cc1b653b5ea82ebdbea76c470fb0628e46b347551923341d164257336e65eb70
-Section: Tweaks
-Description: إضافة مميزات لتطبيق التيك توك
-Author: yousef
-Name: xif66xTK
-
-Package: com.xif66x.xif66xtk
-Version: 2.0
 Architecture: iphoneos-arm64e
 Maintainer: yousef insta xif66x
 Installed-Size: 288
@@ -153,6 +169,22 @@ Size: 96548
 MD5sum: 28c43f158082bfc7b11bd9449ad3acb5
 SHA1: 873c1c61ef29f35f0f3a5d50f9dbb5f53c0ac107
 SHA256: 8bea6184a193832d40b49d34564768ab6a5664f60f54e61f9a82e71d1ffe7147
+Section: Tweaks
+Description: إضافة مميزات لتطبيق التيك توك
+Author: yousef
+Name: xif66xTK
+
+Package: com.xif66x.xif66xtk
+Version: 2.0
+Architecture: iphoneos-arm64
+Maintainer: yousef insta xif66x
+Installed-Size: 176
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/xif66xtkRootls.deb
+Size: 90304
+MD5sum: 7ea887df4cbe1c5cfabb2dbf750d69ed
+SHA1: af7bc7de5ae2afb8a37ddddea5f5e48ec867b947
+SHA256: cc1b653b5ea82ebdbea76c470fb0628e46b347551923341d164257336e65eb70
 Section: Tweaks
 Description: إضافة مميزات لتطبيق التيك توك
 Author: yousef
