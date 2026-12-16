@@ -58,7 +58,7 @@ MD5sum: 31768e03bd263c2b4d7e9b0cbafd1e1d
 SHA1: c80a20e177f7892a77ccf940cef4d4fdcc561974
 SHA256: fe8a5df39e75bc11a3780613f98bc6eacd4cb00ef22a52262498795e08b44aa5
 Section: Tweaks
-Description:  Browser.
+Description: إخفاء الإعلانات، إيقاف التعدين المخفي، وإرجاع تحميل مقاطع اليوتيوب لتطبيق Browser.
 Author: xif66x
 Name: BrowsPlus
 
@@ -74,7 +74,7 @@ MD5sum: 5f488a2e32df38cb5017c797a1cdffad
 SHA1: df8a539cb4802cffe598189eca73846b6b80041d
 SHA256: 2f503ca58e6a0f567c730199a8715d64c84473d7be6b874ddb7654a4fff1041a
 Section: Tweaks
-Description:  Browser.
+Description: إخفاء الإعلانات، إيقاف التعدين المخفي، وإرجاع تحميل مقاطع اليوتيوب لتطبيق Browser.
 Author: xif66x
 Name: BrowsPlus
 
@@ -189,4 +189,38 @@ Section: Tweaks
 Description: إضافة مميزات لتطبيق التيك توك
 Author: yousef
 Name: xif66xTK
+
+Package: com.yousefalhadidi.centra
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Yousef Alhadidi
+Installed-Size: 724
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: ./debs/com.yousefalhadidi.centra_1.0.0_iphoneos-arm64e.deb
+Size: 67836
+MD5sum: 06e030d4b509b7a8d9986c6441fafcf3
+SHA1: 2d93a071b9d019a18fb719bc4ffee8815c96ec5f
+SHA256: b235439ce7d20a97e9ea175135a8bf3e1f027a6ba90798df08b3c964313de556
+Section: Tweaks
+Homepage: https://xif66x.xyz
+Description: Move Control Center to any corner, reshape and recolor its modules, change its background and apply themes to Control Center & notifications.
+Author: Yousef Alhadidi
+Name: Centra
+
+Package: com.yousefalhadidi.centra
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Yousef Alhadidi
+Installed-Size: 756
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: ./debs/com.yousefalhadidi.centra_1.0.0_iphoneos-arm64.deb
+Size: 68990
+MD5sum: 24b1873a8087abe5b172950166ce508a
+SHA1: 80e603a69bd36a7a66fef1c82b03278fe9091a0f
+SHA256: 2cbc53eef6c1c91b6b1d622c0bf327d07c15098f9a396b5d7dfeea1db8f01003
+Section: Tweaks
+Homepage: https://xif66x.xyz
+Description: Move Control Center to any corner, reshape and recolor its modules, change its background and apply themes to Control Center & notifications.
+Author: Yousef Alhadidi
+Name: Centra
 
