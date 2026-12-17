@@ -110,6 +110,40 @@ Description: تعريب تطبيق انستجرام((@.@)
 Author: xif66x
 Name: instaArabic
 
+Package: com.xif66x.rassam
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: Yousef Alhadidi
+Installed-Size: 308
+Depends: firmware (>= 14.0)
+Filename: ./debs/com.xif66x.rassam_1.0.0_iphoneos-arm64.deb
+Size: 103872
+MD5sum: 674e0d0aa5ca0a8ba6863a97c30b71c7
+SHA1: 4b4aed181ef86b764755c5347e6c28c320d8961d
+SHA256: 44f400c289cea9eb213b0cd2c4fca035413630712bbe94ad684dc1ed1c7f8a92
+Section: Utilities
+Homepage: https://instagram.com/xif66x
+Description: صانع ثيمات الأيقونات للجيلبريك - اختر أي تطبيق، حط له صورة أو نص بألوانك، وطلّع ثيم deb جاهز لـ SnowBoard و Anemone.
+Author: Yousef Alhadidi
+Name: رسّام (Rassam)
+
+Package: com.xif66x.rassam
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: Yousef Alhadidi
+Installed-Size: 308
+Depends: firmware (>= 14.0)
+Filename: ./debs/com.xif66x.rassam_1.0.0_iphoneos-arm.deb
+Size: 103772
+MD5sum: 6a4d0a28d4693d108e38b4ce483225fa
+SHA1: de93bfbed79d93c23156410ac5129a7edea6a32b
+SHA256: 8aeb2d6754a70b20dc3b21defebce101630ee0f458b8149fd6983a8577203d7e
+Section: Utilities
+Homepage: https://instagram.com/xif66x
+Description: صانع ثيمات الأيقونات للجيلبريك - اختر أي تطبيق، حط له صورة أو نص بألوانك، وطلّع ثيم deb جاهز لـ SnowBoard و Anemone.
+Author: Yousef Alhadidi
+Name: رسّام (Rassam)
+
 Package: com.xif66x.test
 Version: 0.0.1
 Architecture: iphoneos-arm64e
