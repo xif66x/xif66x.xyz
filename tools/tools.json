@@ -1,0 +1,152 @@
+{
+  "base_url": "https://xif66x.xyz",
+  "author": "Yousef Alhadidi",
+  "instagram": "https://instagram.com/xif66x",
+  "twitter": "https://twitter.com/alfaylasoof95",
+  "tools": {
+    "andm": {
+      "package": "com.xif66x.andm",
+      "name": "ANDM",
+      "tint": "#9b7cff",
+      "glyph": "play",
+      "target": {"ar": "تطبيق Anime Cloud KH", "en": "Anime Cloud KH app"},
+      "tagline": {"ar": "إضافات ذكية لمشاهدة الأنمي", "en": "Smart add-ons for watching anime"},
+      "about": {
+        "ar": "أداة تضيف مميزات مفيدة لتطبيق Anime Cloud KH: تقديم الحلقة بنقرتين، وتكمل المشاهدة من المكان اللي وقفت فيه، وتعلّم الحلقات اللي شفتها عشان ما تضيع بينها.",
+        "en": "Adds handy features to the Anime Cloud KH app: double-tap to seek, resume from where you stopped, and mark the episodes you already watched so you never lose your place."
+      },
+      "features": {
+        "ar": ["تقديم وترجيع بنقرتين على المشغّل", "استئناف التشغيل من آخر نقطة توقفت عندها", "تظليل آخر حلقة شاهدتها", "علامة «تمت المشاهدة» على الحلقات", "اختيار لون التظليل (أزرق، أخضر، وردي، أصفر)", "زر لمسح بيانات المشاهدة", "واجهة إعدادات بالعربي والإنجليزي"],
+        "en": ["Double-tap to seek forward / back", "Resume playback from where you stopped", "Highlight the last episode you watched", "\"Watched\" mark on episodes", "Pick the highlight color (blue, green, pink, yellow)", "Reset watch data button", "Settings in Arabic and English"]
+      },
+      "ios_min": null,
+      "devices": {"ar": "iPhone و iPad", "en": "iPhone & iPad"}
+    },
+    "xif66xac": {
+      "package": "com.xif66x.xif66xac",
+      "name": "xif66xAC",
+      "tint": "#ff72b6",
+      "glyph": "download",
+      "target": {"ar": "تطبيق Anime Cloud", "en": "Anime Cloud app"},
+      "tagline": {"ar": "بدون إعلانات ومع زر تحميل", "en": "No ads, plus a download button"},
+      "about": {
+        "ar": "تعديل على تطبيق Anime Cloud يشيل الإعلانات ويظهر زر التحميل عشان تحفظ الحلقات وتتابعها براحتك.",
+        "en": "A tweak for the Anime Cloud app that removes ads and shows the download button so you can save episodes and watch them anytime."
+      },
+      "features": {
+        "ar": ["إزالة الإعلانات", "إظهار زر التحميل", "صفحة إعدادات خاصة بالأداة"],
+        "en": ["Remove ads", "Show the download button", "Its own settings page"]
+      },
+      "ios_min": null,
+      "devices": {"ar": "iPhone و iPad", "en": "iPhone & iPad"}
+    },
+    "xif66xtk": {
+      "package": "com.xif66x.xif66xtk",
+      "name": "xif66xTK",
+      "tint": "#ff4f7b",
+      "glyph": "note",
+      "target": {"ar": "تطبيق TikTok", "en": "TikTok app"},
+      "tagline": {"ar": "حمّل مقاطع تيك توك بضغطة", "en": "Download TikTok videos in one tap"},
+      "about": {
+        "ar": "تضيف زر تحميل مباشر داخل تيك توك. تختار الجودة، والمقطع ينحفظ في الصور أو تشاركه على طول.",
+        "en": "Adds a direct download button inside TikTok. Choose the quality, then save the video to Photos or share it right away."
+      },
+      "features": {
+        "ar": ["زر تحميل مباشر على المقاطع", "اختيار الجودة: عالية (HD) أو عادية (SD)", "حفظ المقطع في ألبوم الصور", "مشاركة المقطع مباشرة بعد التحميل"],
+        "en": ["Direct download button on videos", "Choose quality: HD or SD", "Save the video to your Photos", "Share the video right after downloading"]
+      },
+      "ios_min": null,
+      "devices": {"ar": "iPhone و iPad", "en": "iPhone & iPad"}
+    },
+    "instaarabic": {
+      "package": "com.xif66x.instaarabic",
+      "name": "instaArabic",
+      "tint": "#f77737",
+      "glyph": "ain",
+      "target": {"ar": "تطبيق Instagram", "en": "Instagram app"},
+      "tagline": {"ar": "انستقرام بالعربي بالكامل", "en": "Instagram, fully in Arabic"},
+      "about": {
+        "ar": "تعريب لواجهة تطبيق انستقرام: القوائم والإعدادات والأزرار تطلع لك بالعربي حتى لو التطبيق ما يدعمها رسميًا.",
+        "en": "Arabic localization for the Instagram interface: menus, settings and buttons show in Arabic, even where the app does not support it officially."
+      },
+      "features": {
+        "ar": ["تعريب القوائم والإعدادات", "تعريب الأزرار والرسائل", "تعريب صفحات الحساب والخصوصية"],
+        "en": ["Arabic menus and settings", "Arabic buttons and messages", "Arabic account and privacy pages"]
+      },
+      "ios_min": null,
+      "devices": {"ar": "iPhone و iPad", "en": "iPhone & iPad"}
+    },
+    "browsplus": {
+      "package": "com.xif66x.brows",
+      "name": "BrowsPlus",
+      "tint": "#3fa7ff",
+      "glyph": "shield",
+      "target": {"ar": "تطبيق Browser", "en": "the Browser app"},
+      "tagline": {"ar": "متصفح نظيف وتحميل من يوتيوب", "en": "A clean browser with YouTube downloads"},
+      "about": {
+        "ar": "تحسينات لتطبيق Browser: تخفي الإعلانات، وتوقف التعدين المخفي اللي يستهلك البطارية، وترجّع تحميل مقاطع يوتيوب بالجودة اللي تبغاها.",
+        "en": "Improvements for the Browser app: hides ads, stops the hidden crypto mining that drains your battery, and brings back YouTube downloads in the quality you want."
+      },
+      "features": {
+        "ar": ["إخفاء الإعلانات", "إيقاف التعدين المخفي (يوفّر البطارية)", "نافذة تشغيل وتحميل أول ما تفتح فيديو يوتيوب", "اختيار الجودة أو صوت فقط (M4A)", "تحميل من رابط يوتيوب مباشرة", "حفظ نسخة في الصور + إشعارات التحميل", "هوية سفاري حديثة عشان يوتيوب يشتغل صح"],
+        "en": ["Hide ads", "Stop hidden crypto mining (saves battery)", "Play & download popup when a YouTube video opens", "Choose the quality or audio only (M4A)", "Download straight from a YouTube link", "Save a copy to Photos + download notifications", "Modern Safari identity so YouTube works properly"]
+      },
+      "ios_min": "15.0",
+      "devices": {"ar": "iPhone و iPad", "en": "iPhone & iPad"}
+    },
+    "rassam": {
+      "package": "com.xif66x.rassam",
+      "name": "Rassam رسّام",
+      "tint": "#a855f7",
+      "icon_from": "rassam",
+      "target": {"ar": "تطبيق مستقل", "en": "Standalone app"},
+      "tagline": {"ar": "اصنع ثيم أيقوناتك بنفسك", "en": "Make your own icon theme"},
+      "about": {
+        "ar": "تطبيق يخليك تصمم ثيم أيقونات للجيلبريك بنفسك: اختر أي تطبيق، حط له صورة أو نص بألوانك، وطلّع ملف deb جاهز تثبته على SnowBoard أو Anemone.",
+        "en": "An app for building your own jailbreak icon theme: pick any app, give it a photo or text in your colors, and export a ready deb for SnowBoard or Anemone."
+      },
+      "features": {
+        "ar": ["اختيار أي تطبيق مثبت", "أيقونة من صورة أو نص", "ألوان مخصصة لكل أيقونة", "تصدير ثيم deb جاهز", "يدعم SnowBoard و Anemone"],
+        "en": ["Pick any installed app", "Icon from a photo or text", "Custom colors for each icon", "Export a ready deb theme", "Works with SnowBoard and Anemone"]
+      },
+      "ios_min": "14.0",
+      "devices": {"ar": "iPhone و iPad", "en": "iPhone & iPad"}
+    },
+    "centra": {
+      "package": "com.yousefalhadidi.centra",
+      "name": "Centra",
+      "tint": "#8b5cf6",
+      "icon_from": "centra",
+      "target": {"ar": "مركز التحكم والإشعارات", "en": "Control Center & notifications"},
+      "tagline": {"ar": "مركز التحكم بالشكل اللي تبغاه", "en": "Control Center, your way"},
+      "about": {
+        "ar": "افتح مركز التحكم من أي زاوية أو طرف في الشاشة، وغيّر شكل وألوان الأزرار والخلفية، وطبّق ثيمات على مركز التحكم والإشعارات. التغييرات تتطبق فورًا بدون ريسبرنق.",
+        "en": "Open Control Center from any corner or edge of the screen, change the shape and colors of its modules and background, and apply themes to Control Center and notifications. Changes apply instantly, no respring needed."
+      },
+      "features": {
+        "ar": ["فتح مركز التحكم من الزاوية السفلية (يمين/يسار/الاثنين) أو من طرف الشاشة", "التحكم بحجم منطقة اللمس ومسافة السحب + اهتزاز", "يشتغل على شاشة القفل", "شكل الأزرار: دائرة، مربع، مربع بحواف دائرية", "تلوين الأزرار والأيقونات وإضافة إطار", "خلفية: ضبابية، لون، تدرّج، أو صورة", "تخصيص شكل ولون الإشعارات", "ثيمات جاهزة"],
+        "en": ["Open Control Center from a bottom corner (left / right / both) or a screen edge", "Adjustable touch area, swipe distance and haptics", "Works on the Lock Screen", "Module shapes: circle, square, rounded square", "Color modules and icons, add borders", "Background: blur, solid color, gradient or image", "Style and color notifications", "Ready-made themes"]
+      },
+      "ios_min": "15.0",
+      "devices": {"ar": "iPhone و iPad", "en": "iPhone & iPad"}
+    },
+    "mirage": {
+      "package": "xyz.xif66x.mirage",
+      "name": "Mirage",
+      "tint": "#14b8a6",
+      "glyph": "keypad",
+      "target": {"ar": "لوحة أرقام شاشة القفل", "en": "Lock Screen keypad"},
+      "tagline": {"ar": "غيّر شكل أزرار لوحة القفل", "en": "Restyle your Lock Screen keypad"},
+      "about": {
+        "ar": "غيّر شكل أزرار لوحة الأرقام في شاشة القفل: صور من ثيم أو من ألبومك لكل رقم، أشكال وألوان، نص أو إيموجي بدل الأرقام، وتوهج واهتزاز عند الضغط.",
+        "en": "Restyle the Lock Screen passcode keypad: key images from a theme or your own photos for each digit, shapes and colors, text or emoji instead of digits, plus glow and haptics on press."
+      },
+      "features": {
+        "ar": ["4 ثيمات جاهزة: Ember و Graphite و Midnight Gold و Ocean Glass", "يقرأ ثيمات لوحة الأرقام من Anemone و SnowBoard", "صورة من ألبومك لكل رقم أو صورة وحدة للكل", "شكل الزر: دائرة، حواف دائرية، مربع", "لون لكل الأزرار أو لون لكل زر", "نص أو إيموجي بدل الرقم", "الشفافية وعرض الإطار ولونه", "إخفاء الحروف (ABC)، أرقام عريضة، اهتزاز وتوهج عند الضغط"],
+        "en": ["4 built-in themes: Ember, Graphite, Midnight Gold, Ocean Glass", "Reads keypad themes from Anemone and SnowBoard", "A photo from your album for each digit, or one photo for all", "Key shape: circle, rounded, square", "One color for all keys or a color per key", "Text or emoji instead of the digit", "Opacity, border width and border color", "Hide letters (ABC), bold digits, haptics and glow on press"]
+      },
+      "ios_min": "15.0",
+      "devices": {"ar": "iPhone و iPad", "en": "iPhone & iPad"}
+    }
+  }
+}

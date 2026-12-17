@@ -1,0 +1,129 @@
+{
+ "minVersion": "0.4",
+ "class": "DepictionTabView",
+ "headerImage": "https://xif66x.xyz/assets/rassam/header.jpg",
+ "tintColor": "#a855f7",
+ "backgroundColor": "#08090d",
+ "tabs": [
+  {
+   "tabname": "التفاصيل · Details",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionScreenshotsView",
+     "itemCornerRadius": 12,
+     "itemSize": "{160, 284.44}",
+     "screenshots": [
+      {
+       "url": "https://xif66x.xyz/assets/rassam/screenshots/zz-2-features-ar.jpg",
+       "accessibilityText": "Rassam رسّام"
+      },
+      {
+       "url": "https://xif66x.xyz/assets/rassam/screenshots/zz-3-features-en.jpg",
+       "accessibilityText": "Rassam رسّام"
+      }
+     ]
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "الشرح بالعربي"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "## اصنع ثيم أيقوناتك بنفسك\n\nتطبيق يخليك تصمم ثيم أيقونات للجيلبريك بنفسك: اختر أي تطبيق، حط له صورة أو نص بألوانك، وطلّع ملف deb جاهز تثبته على SnowBoard أو Anemone.\n\n**المميزات:**\n\n- اختيار أي تطبيق مثبت\n- أيقونة من صورة أو نص\n- ألوان مخصصة لكل أيقونة\n- تصدير ثيم deb جاهز\n- يدعم SnowBoard و Anemone",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "English"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "## Make your own icon theme\n\nAn app for building your own jailbreak icon theme: pick any app, give it a photo or text in your colors, and export a ready deb for SnowBoard or Anemone.\n\n**Features:**\n\n- Pick any installed app\n- Icon from a photo or text\n- Custom colors for each icon\n- Export a ready deb theme\n- Works with SnowBoard and Anemone",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "التوافق · Compatibility"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "iOS",
+     "text": "iOS 14.0 or newer"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Devices · الأجهزة",
+     "text": "iPhone & iPad"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Jailbreak",
+     "text": "Rootful · Rootless"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Works on · يعمل على",
+     "text": "Standalone app"
+    }
+   ]
+  },
+  {
+   "tabname": "معلومات · Info",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "معلومات · Information"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Version · الإصدار",
+     "text": "1.0.0"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Developer · المطور",
+     "text": "Yousef Alhadidi"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Size · الحجم",
+     "text": "101 KB"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Section · القسم",
+     "text": "Utilities"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableButtonView",
+     "title": "Instagram @xif66x",
+     "action": "https://instagram.com/xif66x",
+     "openExternal": true
+    },
+    {
+     "class": "DepictionTableButtonView",
+     "title": "X (Twitter)",
+     "action": "https://twitter.com/alfaylasoof95",
+     "openExternal": true
+    },
+    {
+     "class": "DepictionTableButtonView",
+     "title": "xif66x.xyz",
+     "action": "https://xif66x.xyz/",
+     "openExternal": true
+    }
+   ]
+  }
+ ]
+}

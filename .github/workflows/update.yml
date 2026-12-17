@@ -4,6 +4,10 @@ on:
   push:
     paths:
       - 'debs/**/*.deb'
+      - 'tools/tools.json'
+      - 'tools/build.py'
+      - 'assets/**'
+  workflow_dispatch:
 
 jobs:
   build:
@@ -19,6 +23,7 @@ jobs:
       - name: Generate Packages
         run: |
           dpkg-scanpackages -m ./debs > Packages
+          python3 tools/build.py
           bzip2 -c9 Packages > Packages.bz2
           xz -c9 Packages > Packages.xz
           xz -5fkev --format=lzma Packages > Packages.lzma
@@ -27,6 +32,6 @@ jobs:
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add Packages Packages.bz2 Packages.xz Packages.lzma
-          git commit -m "Auto-update Packages" || echo "No changes to commit"
+          git add Packages Packages.bz2 Packages.xz Packages.lzma depictions sileo-featured.json
+          git commit -m "Auto-update Packages and depictions" || echo "No changes to commit"
           git push

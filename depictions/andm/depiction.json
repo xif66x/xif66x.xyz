@@ -1,0 +1,129 @@
+{
+ "minVersion": "0.4",
+ "class": "DepictionTabView",
+ "headerImage": "https://xif66x.xyz/assets/andm/header.jpg",
+ "tintColor": "#9b7cff",
+ "backgroundColor": "#08090d",
+ "tabs": [
+  {
+   "tabname": "التفاصيل · Details",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionScreenshotsView",
+     "itemCornerRadius": 12,
+     "itemSize": "{160, 284.44}",
+     "screenshots": [
+      {
+       "url": "https://xif66x.xyz/assets/andm/screenshots/zz-2-features-ar.jpg",
+       "accessibilityText": "ANDM"
+      },
+      {
+       "url": "https://xif66x.xyz/assets/andm/screenshots/zz-3-features-en.jpg",
+       "accessibilityText": "ANDM"
+      }
+     ]
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "الشرح بالعربي"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "## إضافات ذكية لمشاهدة الأنمي\n\nأداة تضيف مميزات مفيدة لتطبيق Anime Cloud KH: تقديم الحلقة بنقرتين، وتكمل المشاهدة من المكان اللي وقفت فيه، وتعلّم الحلقات اللي شفتها عشان ما تضيع بينها.\n\n**المميزات:**\n\n- تقديم وترجيع بنقرتين على المشغّل\n- استئناف التشغيل من آخر نقطة توقفت عندها\n- تظليل آخر حلقة شاهدتها\n- علامة «تمت المشاهدة» على الحلقات\n- اختيار لون التظليل (أزرق، أخضر، وردي، أصفر)\n- زر لمسح بيانات المشاهدة\n- واجهة إعدادات بالعربي والإنجليزي",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "English"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "## Smart add-ons for watching anime\n\nAdds handy features to the Anime Cloud KH app: double-tap to seek, resume from where you stopped, and mark the episodes you already watched so you never lose your place.\n\n**Features:**\n\n- Double-tap to seek forward / back\n- Resume playback from where you stopped\n- Highlight the last episode you watched\n- \"Watched\" mark on episodes\n- Pick the highlight color (blue, green, pink, yellow)\n- Reset watch data button\n- Settings in Arabic and English",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "التوافق · Compatibility"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "iOS",
+     "text": "iOS 14 or newer (depends on jailbreak)"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Devices · الأجهزة",
+     "text": "iPhone & iPad"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Jailbreak",
+     "text": "Rootless · Roothide"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Works on · يعمل على",
+     "text": "Anime Cloud KH app"
+    }
+   ]
+  },
+  {
+   "tabname": "معلومات · Info",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "معلومات · Information"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Version · الإصدار",
+     "text": "2.0"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Developer · المطور",
+     "text": "Yousef Alhadidi"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Size · الحجم",
+     "text": "74 KB"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Section · القسم",
+     "text": "Tweaks"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableButtonView",
+     "title": "Instagram @xif66x",
+     "action": "https://instagram.com/xif66x",
+     "openExternal": true
+    },
+    {
+     "class": "DepictionTableButtonView",
+     "title": "X (Twitter)",
+     "action": "https://twitter.com/alfaylasoof95",
+     "openExternal": true
+    },
+    {
+     "class": "DepictionTableButtonView",
+     "title": "xif66x.xyz",
+     "action": "https://xif66x.xyz/",
+     "openExternal": true
+    }
+   ]
+  }
+ ]
+}

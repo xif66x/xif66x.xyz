@@ -1,0 +1,55 @@
+{
+ "class": "FeaturedBannersView",
+ "itemSize": "{263, 148}",
+ "itemCornerRadius": 12,
+ "banners": [
+  {
+   "url": "https://xif66x.xyz/assets/andm/banner.jpg",
+   "title": "ANDM",
+   "package": "com.xif66x.andm",
+   "hideShadow": false
+  },
+  {
+   "url": "https://xif66x.xyz/assets/xif66xac/banner.jpg",
+   "title": "xif66xAC",
+   "package": "com.xif66x.xif66xac",
+   "hideShadow": false
+  },
+  {
+   "url": "https://xif66x.xyz/assets/xif66xtk/banner.jpg",
+   "title": "xif66xTK",
+   "package": "com.xif66x.xif66xtk",
+   "hideShadow": false
+  },
+  {
+   "url": "https://xif66x.xyz/assets/instaarabic/banner.jpg",
+   "title": "instaArabic",
+   "package": "com.xif66x.instaarabic",
+   "hideShadow": false
+  },
+  {
+   "url": "https://xif66x.xyz/assets/browsplus/banner.jpg",
+   "title": "BrowsPlus",
+   "package": "com.xif66x.brows",
+   "hideShadow": false
+  },
+  {
+   "url": "https://xif66x.xyz/assets/rassam/banner.jpg",
+   "title": "Rassam",
+   "package": "com.xif66x.rassam",
+   "hideShadow": false
+  },
+  {
+   "url": "https://xif66x.xyz/assets/centra/banner.jpg",
+   "title": "Centra",
+   "package": "com.yousefalhadidi.centra",
+   "hideShadow": false
+  },
+  {
+   "url": "https://xif66x.xyz/assets/mirage/banner.jpg",
+   "title": "Mirage",
+   "package": "xyz.xif66x.mirage",
+   "hideShadow": false
+  }
+ ]
+}

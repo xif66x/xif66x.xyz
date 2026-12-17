@@ -1,0 +1,129 @@
+{
+ "minVersion": "0.4",
+ "class": "DepictionTabView",
+ "headerImage": "https://xif66x.xyz/assets/browsplus/header.jpg",
+ "tintColor": "#3fa7ff",
+ "backgroundColor": "#08090d",
+ "tabs": [
+  {
+   "tabname": "التفاصيل · Details",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionScreenshotsView",
+     "itemCornerRadius": 12,
+     "itemSize": "{160, 284.44}",
+     "screenshots": [
+      {
+       "url": "https://xif66x.xyz/assets/browsplus/screenshots/zz-2-features-ar.jpg",
+       "accessibilityText": "BrowsPlus"
+      },
+      {
+       "url": "https://xif66x.xyz/assets/browsplus/screenshots/zz-3-features-en.jpg",
+       "accessibilityText": "BrowsPlus"
+      }
+     ]
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "الشرح بالعربي"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "## متصفح نظيف وتحميل من يوتيوب\n\nتحسينات لتطبيق Browser: تخفي الإعلانات، وتوقف التعدين المخفي اللي يستهلك البطارية، وترجّع تحميل مقاطع يوتيوب بالجودة اللي تبغاها.\n\n**المميزات:**\n\n- إخفاء الإعلانات\n- إيقاف التعدين المخفي (يوفّر البطارية)\n- نافذة تشغيل وتحميل أول ما تفتح فيديو يوتيوب\n- اختيار الجودة أو صوت فقط (M4A)\n- تحميل من رابط يوتيوب مباشرة\n- حفظ نسخة في الصور + إشعارات التحميل\n- هوية سفاري حديثة عشان يوتيوب يشتغل صح",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "English"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "## A clean browser with YouTube downloads\n\nImprovements for the Browser app: hides ads, stops the hidden crypto mining that drains your battery, and brings back YouTube downloads in the quality you want.\n\n**Features:**\n\n- Hide ads\n- Stop hidden crypto mining (saves battery)\n- Play & download popup when a YouTube video opens\n- Choose the quality or audio only (M4A)\n- Download straight from a YouTube link\n- Save a copy to Photos + download notifications\n- Modern Safari identity so YouTube works properly",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "التوافق · Compatibility"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "iOS",
+     "text": "iOS 15.0 or newer"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Devices · الأجهزة",
+     "text": "iPhone & iPad"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Jailbreak",
+     "text": "Rootful · Rootless"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Works on · يعمل على",
+     "text": "the Browser app"
+    }
+   ]
+  },
+  {
+   "tabname": "معلومات · Info",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "معلومات · Information"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Version · الإصدار",
+     "text": "1.1.0"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Developer · المطور",
+     "text": "Yousef Alhadidi"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Size · الحجم",
+     "text": "44 KB"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Section · القسم",
+     "text": "Tweaks"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableButtonView",
+     "title": "Instagram @xif66x",
+     "action": "https://instagram.com/xif66x",
+     "openExternal": true
+    },
+    {
+     "class": "DepictionTableButtonView",
+     "title": "X (Twitter)",
+     "action": "https://twitter.com/alfaylasoof95",
+     "openExternal": true
+    },
+    {
+     "class": "DepictionTableButtonView",
+     "title": "xif66x.xyz",
+     "action": "https://xif66x.xyz/",
+     "openExternal": true
+    }
+   ]
+  }
+ ]
+}
