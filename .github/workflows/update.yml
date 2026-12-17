@@ -6,6 +6,7 @@ on:
       - 'debs/**/*.deb'
       - 'tools/tools.json'
       - 'tools/build.py'
+      - 'tools/prune_old_debs.py'
       - 'assets/**'
   workflow_dispatch:
 
@@ -20,6 +21,9 @@ jobs:
       - name: Install dependencies
         run: sudo apt-get update && sudo apt-get install -y dpkg-dev bzip2 xz-utils
 
+      - name: Delete old versions of updated tools
+        run: python3 tools/prune_old_debs.py
+
       - name: Generate Packages
         run: |
           dpkg-scanpackages -m ./debs > Packages
@@ -32,6 +36,7 @@ jobs:
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
+          git add -A debs
           git add Packages Packages.bz2 Packages.xz Packages.lzma depictions sileo-featured.json
           git commit -m "Auto-update Packages and depictions" || echo "No changes to commit"
           git push

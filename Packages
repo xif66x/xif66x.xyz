@@ -4,11 +4,11 @@ Architecture: iphoneos-arm64e
 Maintainer: insta:xif66x
 Installed-Size: 264
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/ANDM_Roothide.deb
-Size: 75468
-MD5sum: b48cf77f6a4aba32351486cd28ec2157
-SHA1: 5ee089d0cb024930de28a15b3694902a39bb8078
-SHA256: 99f52e33405583eb3ea68268f36f8dc19c7a9332a55c758e776f9a1cfc1e1d82
+Filename: ./debs/ANDM_RootFull.deb
+Size: 75440
+MD5sum: 215c0efbc2a1088c35f2c31c00ca4db6
+SHA1: 4e551ac5161d56d68818ba3e230bfd1195e3576e
+SHA256: 138dfdf6cb3e024b6b7a84805a190e3903e7add74f51efc9233635805b140790
 Section: Tweaks
 Description: إضافات لتطبيق ANDM
 Author: yousef
@@ -44,11 +44,11 @@ Architecture: iphoneos-arm64e
 Maintainer: insta:xif66x
 Installed-Size: 264
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/ANDM_RootFull.deb
-Size: 75440
-MD5sum: 215c0efbc2a1088c35f2c31c00ca4db6
-SHA1: 4e551ac5161d56d68818ba3e230bfd1195e3576e
-SHA256: 138dfdf6cb3e024b6b7a84805a190e3903e7add74f51efc9233635805b140790
+Filename: ./debs/ANDM_Roothide.deb
+Size: 75468
+MD5sum: b48cf77f6a4aba32351486cd28ec2157
+SHA1: 5ee089d0cb024930de28a15b3694902a39bb8078
+SHA256: 99f52e33405583eb3ea68268f36f8dc19c7a9332a55c758e776f9a1cfc1e1d82
 Section: Tweaks
 Description: إضافات لتطبيق ANDM
 Author: yousef
@@ -57,26 +57,6 @@ Icon: https://xif66x.xyz/assets/andm/icon.png
 Depiction: https://xif66x.xyz/depictions/andm/
 SileoDepiction: https://xif66x.xyz/depictions/andm/depiction.json
 Header: https://xif66x.xyz/assets/andm/header.jpg
-
-Package: com.xif66x.brows
-Version: 1.1.0
-Architecture: iphoneos-arm64
-Maintainer: xif66x
-Installed-Size: 184
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: ./debs/com.xif66x.brows_1.1.0_iphoneos-arm64.deb
-Size: 45326
-MD5sum: 31768e03bd263c2b4d7e9b0cbafd1e1d
-SHA1: c80a20e177f7892a77ccf940cef4d4fdcc561974
-SHA256: fe8a5df39e75bc11a3780613f98bc6eacd4cb00ef22a52262498795e08b44aa5
-Section: Tweaks
-Description: إخفاء الإعلانات، إيقاف التعدين المخفي، وإرجاع تحميل مقاطع اليوتيوب لتطبيق Browser.
-Author: xif66x
-Name: BrowsPlus
-Icon: https://xif66x.xyz/assets/browsplus/icon.png
-Depiction: https://xif66x.xyz/depictions/browsplus/
-SileoDepiction: https://xif66x.xyz/depictions/browsplus/depiction.json
-Header: https://xif66x.xyz/assets/browsplus/header.jpg
 
 Package: com.xif66x.brows
 Version: 1.1.0
@@ -89,6 +69,26 @@ Size: 45268
 MD5sum: 5f488a2e32df38cb5017c797a1cdffad
 SHA1: df8a539cb4802cffe598189eca73846b6b80041d
 SHA256: 2f503ca58e6a0f567c730199a8715d64c84473d7be6b874ddb7654a4fff1041a
+Section: Tweaks
+Description: إخفاء الإعلانات، إيقاف التعدين المخفي، وإرجاع تحميل مقاطع اليوتيوب لتطبيق Browser.
+Author: xif66x
+Name: BrowsPlus
+Icon: https://xif66x.xyz/assets/browsplus/icon.png
+Depiction: https://xif66x.xyz/depictions/browsplus/
+SileoDepiction: https://xif66x.xyz/depictions/browsplus/depiction.json
+Header: https://xif66x.xyz/assets/browsplus/header.jpg
+
+Package: com.xif66x.brows
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Maintainer: xif66x
+Installed-Size: 184
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/com.xif66x.brows_1.1.0_iphoneos-arm64.deb
+Size: 45326
+MD5sum: 31768e03bd263c2b4d7e9b0cbafd1e1d
+SHA1: c80a20e177f7892a77ccf940cef4d4fdcc561974
+SHA256: fe8a5df39e75bc11a3780613f98bc6eacd4cb00ef22a52262498795e08b44aa5
 Section: Tweaks
 Description: إخفاء الإعلانات، إيقاف التعدين المخفي، وإرجاع تحميل مقاطع اليوتيوب لتطبيق Browser.
 Author: xif66x
@@ -140,15 +140,15 @@ Header: https://xif66x.xyz/assets/instaarabic/header.jpg
 
 Package: com.xif66x.rassam
 Version: 1.0.0
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm
 Maintainer: Yousef Alhadidi
 Installed-Size: 308
 Depends: firmware (>= 14.0)
-Filename: ./debs/com.xif66x.rassam_1.0.0_iphoneos-arm64.deb
-Size: 103872
-MD5sum: 674e0d0aa5ca0a8ba6863a97c30b71c7
-SHA1: 4b4aed181ef86b764755c5347e6c28c320d8961d
-SHA256: 44f400c289cea9eb213b0cd2c4fca035413630712bbe94ad684dc1ed1c7f8a92
+Filename: ./debs/com.xif66x.rassam_1.0.0_iphoneos-arm.deb
+Size: 103772
+MD5sum: 6a4d0a28d4693d108e38b4ce483225fa
+SHA1: de93bfbed79d93c23156410ac5129a7edea6a32b
+SHA256: 8aeb2d6754a70b20dc3b21defebce101630ee0f458b8149fd6983a8577203d7e
 Section: Utilities
 Homepage: https://instagram.com/xif66x
 Description: صانع ثيمات الأيقونات للجيلبريك - اختر أي تطبيق، حط له صورة أو نص بألوانك، وطلّع ثيم deb جاهز لـ SnowBoard و Anemone.
@@ -161,15 +161,15 @@ Header: https://xif66x.xyz/assets/rassam/header.jpg
 
 Package: com.xif66x.rassam
 Version: 1.0.0
-Architecture: iphoneos-arm
+Architecture: iphoneos-arm64
 Maintainer: Yousef Alhadidi
 Installed-Size: 308
 Depends: firmware (>= 14.0)
-Filename: ./debs/com.xif66x.rassam_1.0.0_iphoneos-arm.deb
-Size: 103772
-MD5sum: 6a4d0a28d4693d108e38b4ce483225fa
-SHA1: de93bfbed79d93c23156410ac5129a7edea6a32b
-SHA256: 8aeb2d6754a70b20dc3b21defebce101630ee0f458b8149fd6983a8577203d7e
+Filename: ./debs/com.xif66x.rassam_1.0.0_iphoneos-arm64.deb
+Size: 103872
+MD5sum: 674e0d0aa5ca0a8ba6863a97c30b71c7
+SHA1: 4b4aed181ef86b764755c5347e6c28c320d8961d
+SHA256: 44f400c289cea9eb213b0cd2c4fca035413630712bbe94ad684dc1ed1c7f8a92
 Section: Utilities
 Homepage: https://instagram.com/xif66x
 Description: صانع ثيمات الأيقونات للجيلبريك - اختر أي تطبيق، حط له صورة أو نص بألوانك، وطلّع ثيم deb جاهز لـ SnowBoard و Anemone.
@@ -317,72 +317,6 @@ Icon: https://xif66x.xyz/assets/centra/icon.png
 Depiction: https://xif66x.xyz/depictions/centra/
 SileoDepiction: https://xif66x.xyz/depictions/centra/depiction.json
 Header: https://xif66x.xyz/assets/centra/header.jpg
-
-Package: xyz.xif66x.mirage
-Version: 1.0.0
-Architecture: iphoneos-arm
-Maintainer: yousef alhadidi
-Installed-Size: 2408
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: ./debs/xyz.xif66x.mirage_1.0.0_iphoneos-arm.deb
-Size: 1692926
-MD5sum: a187c7aec778c12437ebcdadc87640c8
-SHA1: 4db850f5b667a88c8d64d7ea38408f4fef2307fc
-SHA256: bd0893fe3d22901f3acb47a8969a47791c8f9ac294b23998d62398689625f0d7
-Section: Tweaks
-Homepage: https://xif66x.xyz
-Description: تغيير شكل أزرار لوحة القفل ومميزات أخرى — Change the look of the lock screen keypad buttons and more.
-Tag: compatible_min::ios15.0, purpose::extension
-Author: yousef alhadidi
-Name: Mirage
-Icon: https://xif66x.xyz/assets/mirage/icon.png
-Depiction: https://xif66x.xyz/depictions/mirage/
-SileoDepiction: https://xif66x.xyz/depictions/mirage/depiction.json
-Header: https://xif66x.xyz/assets/mirage/header.jpg
-
-Package: xyz.xif66x.mirage
-Version: 1.0.0
-Architecture: iphoneos-arm64
-Maintainer: yousef alhadidi
-Installed-Size: 2408
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: ./debs/xyz.xif66x.mirage_1.0.0_iphoneos-arm64.deb
-Size: 1693122
-MD5sum: ff8c8d8d8fc335b3e322bb2b2ef466b7
-SHA1: 7db6460daa5ca111f386687623e908ddc448f8ae
-SHA256: 2f1e69ee1606cfe5cad593b191d968241ac1b9a1d4295f3d0857f813c3f6799f
-Section: Tweaks
-Homepage: https://xif66x.xyz
-Description: تغيير شكل أزرار لوحة القفل ومميزات أخرى — Change the look of the lock screen keypad buttons and more.
-Tag: compatible_min::ios15.0, purpose::extension
-Author: yousef alhadidi
-Name: Mirage
-Icon: https://xif66x.xyz/assets/mirage/icon.png
-Depiction: https://xif66x.xyz/depictions/mirage/
-SileoDepiction: https://xif66x.xyz/depictions/mirage/depiction.json
-Header: https://xif66x.xyz/assets/mirage/header.jpg
-
-Package: xyz.xif66x.mirage
-Version: 1.0.0
-Architecture: iphoneos-arm64e
-Maintainer: yousef alhadidi
-Installed-Size: 2408
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: ./debs/xyz.xif66x.mirage_1.0.0_iphoneos-arm64e.deb
-Size: 1693484
-MD5sum: f0cab5bb723a5191b7c4f5a96e85dee9
-SHA1: d8f712b1aaab1037ed4b25a9ddf1e98771e84dd1
-SHA256: 91e4aafddc5168c7150cf9815e9248ac2e98682fce961ec68dbb10077b07ae3f
-Section: Tweaks
-Homepage: https://xif66x.xyz
-Description: تغيير شكل أزرار لوحة القفل ومميزات أخرى — Change the look of the lock screen keypad buttons and more.
-Tag: compatible_min::ios15.0, purpose::extension
-Author: yousef alhadidi
-Name: Mirage
-Icon: https://xif66x.xyz/assets/mirage/icon.png
-Depiction: https://xif66x.xyz/depictions/mirage/
-SileoDepiction: https://xif66x.xyz/depictions/mirage/depiction.json
-Header: https://xif66x.xyz/assets/mirage/header.jpg
 
 Package: xyz.xif66x.mirage
 Version: 1.0.1
