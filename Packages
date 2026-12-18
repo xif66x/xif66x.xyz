@@ -180,22 +180,6 @@ Depiction: https://xif66x.xyz/depictions/rassam/
 SileoDepiction: https://xif66x.xyz/depictions/rassam/depiction.json
 Header: https://xif66x.xyz/assets/rassam/header.jpg
 
-Package: com.xif66x.test
-Version: 0.0.1
-Architecture: iphoneos-arm64e
-Maintainer: yousef
-Installed-Size: 0
-Depends: com.spark.snowboard
-Filename: ./debs/com.xif66x.test_0.0.1_iphoneos-arm64e.deb
-Size: 668
-MD5sum: 1b8b9d3d5e1efe21d57861ad58de109f
-SHA1: abcf8b835bf789af2b2829eab1076189ac12a206
-SHA256: 9483a21709cd027858246a5ff6096295a3aa342f91cfa6b0437c53c95a0e50ec
-Section: Themes
-Description: An awesome theme of some sort!!
-Author: me
-Name: test
-
 Package: com.xif66x.xif66xac
 Version: 0.0.2
 Architecture: iphoneos-arm64e
@@ -319,60 +303,60 @@ SileoDepiction: https://xif66x.xyz/depictions/centra/depiction.json
 Header: https://xif66x.xyz/assets/centra/header.jpg
 
 Package: xyz.xif66x.mirage
-Version: 1.0.1
-Architecture: iphoneos-arm64e
-Maintainer: yousef alhadidi
-Installed-Size: 2376
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: ./debs/xyz.xif66x.mirage_1.0.1_iphoneos-arm64e.deb
-Size: 1687192
-MD5sum: 514e33a20a32675046ee42db753f4d1a
-SHA1: 713bd8159024c2a58c66d44ea7ae898af3ebc616
-SHA256: 1280faffcc1ed5f8d6ee51bdea89ddeeddb3c71adfdd859a26de8525a3d358c8
-Section: Tweaks
-Homepage: https://xif66x.xyz
-Description: تغيير شكل أزرار لوحة القفل ومميزات أخرى — Change the look of the lock screen keypad buttons and more.
-Tag: compatible_min::ios15.0, purpose::extension
-Author: yousef alhadidi
-Name: Mirage
-Icon: https://xif66x.xyz/assets/mirage/icon.png
-Depiction: https://xif66x.xyz/depictions/mirage/
-SileoDepiction: https://xif66x.xyz/depictions/mirage/depiction.json
-Header: https://xif66x.xyz/assets/mirage/header.jpg
-
-Package: xyz.xif66x.mirage
-Version: 1.0.1
-Architecture: iphoneos-arm64
-Maintainer: yousef alhadidi
-Installed-Size: 2376
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: ./debs/xyz.xif66x.mirage_1.0.1_iphoneos-arm64.deb
-Size: 1686954
-MD5sum: bffdea46f03959724a6111d50a122136
-SHA1: 096287ed00dc03ab60c49a7b6d45112afc5b08b7
-SHA256: 6079c446b2c451a6d2530ecc648924b3d3d00f8fdfbb7c00a9ab87748f055409
-Section: Tweaks
-Homepage: https://xif66x.xyz
-Description: تغيير شكل أزرار لوحة القفل ومميزات أخرى — Change the look of the lock screen keypad buttons and more.
-Tag: compatible_min::ios15.0, purpose::extension
-Author: yousef alhadidi
-Name: Mirage
-Icon: https://xif66x.xyz/assets/mirage/icon.png
-Depiction: https://xif66x.xyz/depictions/mirage/
-SileoDepiction: https://xif66x.xyz/depictions/mirage/depiction.json
-Header: https://xif66x.xyz/assets/mirage/header.jpg
-
-Package: xyz.xif66x.mirage
-Version: 1.0.1
+Version: 1.1.0
 Architecture: iphoneos-arm
 Maintainer: yousef alhadidi
-Installed-Size: 2376
+Installed-Size: 3272
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: ./debs/xyz.xif66x.mirage_1.0.1_iphoneos-arm.deb
-Size: 1686864
-MD5sum: a608aa79f0b98fcccbe33caa20e689ef
-SHA1: c4322ab54a579f55325033f2192a480675aaf8bf
-SHA256: 530f0722a50f5bf53535a48f3ee3402aa6df5e51515a1bf642474bbc9251c2df
+Filename: ./debs/xyz.xif66x.mirage_1.1.0_iphoneos-arm.deb
+Size: 2288102
+MD5sum: fdcd03cafb3a10dde8504edeb4df7289
+SHA1: 3cc725101d9759a4b58cd0009a92f6b860bd6ae7
+SHA256: 8e00c7aae2e3e302c46d948446c2afc32e6ef48f31f469150f090c50551b4b06
+Section: Tweaks
+Homepage: https://xif66x.xyz
+Description: تغيير شكل أزرار لوحة القفل ومميزات أخرى — Change the look of the lock screen keypad buttons and more.
+Tag: compatible_min::ios15.0, purpose::extension
+Author: yousef alhadidi
+Name: Mirage
+Icon: https://xif66x.xyz/assets/mirage/icon.png
+Depiction: https://xif66x.xyz/depictions/mirage/
+SileoDepiction: https://xif66x.xyz/depictions/mirage/depiction.json
+Header: https://xif66x.xyz/assets/mirage/header.jpg
+
+Package: xyz.xif66x.mirage
+Version: 1.1.0
+Architecture: iphoneos-arm64e
+Maintainer: yousef alhadidi
+Installed-Size: 3272
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: ./debs/xyz.xif66x.mirage_1.1.0_iphoneos-arm64e.deb
+Size: 2288880
+MD5sum: 9ad454c1cf14f0a589814b54526e03a0
+SHA1: 29f5b3c528e810a7cb5903568bec0ab1bb65f806
+SHA256: 2956fdae9a3bac0ccd1378c287a92f0aebd793af9e2df841c5e50e7b088a0760
+Section: Tweaks
+Homepage: https://xif66x.xyz
+Description: تغيير شكل أزرار لوحة القفل ومميزات أخرى — Change the look of the lock screen keypad buttons and more.
+Tag: compatible_min::ios15.0, purpose::extension
+Author: yousef alhadidi
+Name: Mirage
+Icon: https://xif66x.xyz/assets/mirage/icon.png
+Depiction: https://xif66x.xyz/depictions/mirage/
+SileoDepiction: https://xif66x.xyz/depictions/mirage/depiction.json
+Header: https://xif66x.xyz/assets/mirage/header.jpg
+
+Package: xyz.xif66x.mirage
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Maintainer: yousef alhadidi
+Installed-Size: 3272
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: ./debs/xyz.xif66x.mirage_1.1.0_iphoneos-arm64.deb
+Size: 2288000
+MD5sum: f53505fc50134695c252d1be9fd51de7
+SHA1: 1b7c3cf4bff75639780348a7e77bd14167f487a0
+SHA256: b3a210940fe59abc48c155911f916356d542211e67bed1f5df8453847b4c04c1
 Section: Tweaks
 Homepage: https://xif66x.xyz
 Description: تغيير شكل أزرار لوحة القفل ومميزات أخرى — Change the look of the lock screen keypad buttons and more.
