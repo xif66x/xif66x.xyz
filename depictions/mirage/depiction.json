@@ -34,7 +34,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "## غيّر شكل أزرار لوحة القفل\n\nغيّر شكل أزرار لوحة الأرقام في شاشة القفل: صور من ثيم أو من ألبومك لكل رقم، أشكال وألوان، نص أو إيموجي بدل الأرقام، وتوهج واهتزاز عند الضغط.\n\n**المميزات:**\n\n- 4 ثيمات جاهزة: Ember و Graphite و Midnight Gold و Ocean Glass\n- يقرأ ثيمات لوحة الأرقام من Anemone و SnowBoard\n- صورة من ألبومك لكل رقم أو صورة وحدة للكل\n- شكل الزر: دائرة، حواف دائرية، مربع\n- لون لكل الأزرار أو لون لكل زر\n- نص أو إيموجي بدل الرقم\n- الشفافية وعرض الإطار ولونه\n- إخفاء الحروف (ABC)، أرقام عريضة، اهتزاز وتوهج عند الضغط",
+     "markdown": "## غيّر شكل أزرار لوحة القفل\n\nغيّر شكل أزرار لوحة الأرقام في شاشة القفل: صور من ثيم أو من ألبومك لكل رقم، أشكال وألوان، نص أو إيموجي بدل الأرقام، وتوهج واهتزاز عند الضغط.\n\n**المميزات:**\n\n- 4 ثيمات جاهزة: Ember و Graphite و Midnight Gold و Ocean Glass\n- يقرأ ثيمات لوحة الأرقام من Anemone و SnowBoard\n- صورة من ألبومك لكل رقم أو صورة وحدة للكل\n- شكل الزر: دائرة، حواف دائرية، مربع\n- لون لكل الأزرار أو لون لكل زر\n- نص أو إيموجي بدل الرقم\n- الشفافية وعرض الإطار ولونه\n- إخفاء الحروف (ABC)، أرقام عريضة، اهتزاز وتوهج عند الضغط\n- أيقونة القفل و Face ID: نص أو رمز أو صورة بنفس مقاس الأصلية\n- أصوات للضغط وصوت لفتح الجهاز: أصوات جاهزة أو استورد صوتك\n- رمز خطأ؟ النقاط تتساقط فوق الأزرار مع صوت خطأ",
      "useSpacing": true
     },
     {
@@ -46,7 +46,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "## Restyle your Lock Screen keypad\n\nRestyle the Lock Screen passcode keypad: key images from a theme or your own photos for each digit, shapes and colors, text or emoji instead of digits, plus glow and haptics on press.\n\n**Features:**\n\n- 4 built-in themes: Ember, Graphite, Midnight Gold, Ocean Glass\n- Reads keypad themes from Anemone and SnowBoard\n- A photo from your album for each digit, or one photo for all\n- Key shape: circle, rounded, square\n- One color for all keys or a color per key\n- Text or emoji instead of the digit\n- Opacity, border width and border color\n- Hide letters (ABC), bold digits, haptics and glow on press",
+     "markdown": "## Restyle your Lock Screen keypad\n\nRestyle the Lock Screen passcode keypad: key images from a theme or your own photos for each digit, shapes and colors, text or emoji instead of digits, plus glow and haptics on press.\n\n**Features:**\n\n- 4 built-in themes: Ember, Graphite, Midnight Gold, Ocean Glass\n- Reads keypad themes from Anemone and SnowBoard\n- A photo from your album for each digit, or one photo for all\n- Key shape: circle, rounded, square\n- One color for all keys or a color per key\n- Text or emoji instead of the digit\n- Opacity, border width and border color\n- Hide letters (ABC), bold digits, haptics and glow on press\n- Lock / Face ID icon: text, a symbol or a photo at the original size\n- Key press and unlock sounds: built-in or import your own\n- Wrong passcode? The dots fall onto the keys, with an error sound",
      "useSpacing": true
     },
     {
@@ -89,7 +89,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Version · الإصدار",
-     "text": "1.1.0"
+     "text": "1.1.1"
     },
     {
      "class": "DepictionTableTextView",

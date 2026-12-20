@@ -4,11 +4,11 @@ Architecture: iphoneos-arm64e
 Maintainer: insta:xif66x
 Installed-Size: 264
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/ANDM_Roothide.deb
-Size: 75468
-MD5sum: b48cf77f6a4aba32351486cd28ec2157
-SHA1: 5ee089d0cb024930de28a15b3694902a39bb8078
-SHA256: 99f52e33405583eb3ea68268f36f8dc19c7a9332a55c758e776f9a1cfc1e1d82
+Filename: ./debs/ANDM_RootFull.deb
+Size: 75440
+MD5sum: 215c0efbc2a1088c35f2c31c00ca4db6
+SHA1: 4e551ac5161d56d68818ba3e230bfd1195e3576e
+SHA256: 138dfdf6cb3e024b6b7a84805a190e3903e7add74f51efc9233635805b140790
 Section: Tweaks
 Description: إضافات لتطبيق ANDM
 Author: yousef
@@ -44,11 +44,11 @@ Architecture: iphoneos-arm64e
 Maintainer: insta:xif66x
 Installed-Size: 264
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/ANDM_RootFull.deb
-Size: 75440
-MD5sum: 215c0efbc2a1088c35f2c31c00ca4db6
-SHA1: 4e551ac5161d56d68818ba3e230bfd1195e3576e
-SHA256: 138dfdf6cb3e024b6b7a84805a190e3903e7add74f51efc9233635805b140790
+Filename: ./debs/ANDM_Roothide.deb
+Size: 75468
+MD5sum: b48cf77f6a4aba32351486cd28ec2157
+SHA1: 5ee089d0cb024930de28a15b3694902a39bb8078
+SHA256: 99f52e33405583eb3ea68268f36f8dc19c7a9332a55c758e776f9a1cfc1e1d82
 Section: Tweaks
 Description: إضافات لتطبيق ANDM
 Author: yousef
@@ -57,26 +57,6 @@ Icon: https://xif66x.xyz/assets/andm/icon.png
 Depiction: https://xif66x.xyz/depictions/andm/
 SileoDepiction: https://xif66x.xyz/depictions/andm/depiction.json
 Header: https://xif66x.xyz/assets/andm/header.jpg
-
-Package: com.xif66x.brows
-Version: 1.1.0
-Architecture: iphoneos-arm64
-Maintainer: xif66x
-Installed-Size: 184
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: ./debs/com.xif66x.brows_1.1.0_iphoneos-arm64.deb
-Size: 45326
-MD5sum: 31768e03bd263c2b4d7e9b0cbafd1e1d
-SHA1: c80a20e177f7892a77ccf940cef4d4fdcc561974
-SHA256: fe8a5df39e75bc11a3780613f98bc6eacd4cb00ef22a52262498795e08b44aa5
-Section: Tweaks
-Description: إخفاء الإعلانات، إيقاف التعدين المخفي، وإرجاع تحميل مقاطع اليوتيوب لتطبيق Browser.
-Author: xif66x
-Name: BrowsPlus
-Icon: https://xif66x.xyz/assets/browsplus/icon.png
-Depiction: https://xif66x.xyz/depictions/browsplus/
-SileoDepiction: https://xif66x.xyz/depictions/browsplus/depiction.json
-Header: https://xif66x.xyz/assets/browsplus/header.jpg
 
 Package: com.xif66x.brows
 Version: 1.1.0
@@ -98,25 +78,25 @@ Depiction: https://xif66x.xyz/depictions/browsplus/
 SileoDepiction: https://xif66x.xyz/depictions/browsplus/depiction.json
 Header: https://xif66x.xyz/assets/browsplus/header.jpg
 
-Package: com.xif66x.instaarabic
-Version: 5.0.0
+Package: com.xif66x.brows
+Version: 1.1.0
 Architecture: iphoneos-arm64
-Maintainer: yousef alhadidi
-Installed-Size: 192
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/instaarabicrootlees.deb
-Size: 98432
-MD5sum: 37805d845031f5ed9f4f1b64216b9a4c
-SHA1: 06ad88f1d417535825258eb80a645c6e7b8f3682
-SHA256: 6f7393cf3debc8e3d9d1025d97b7833c09c7261b4f9d69cc470af616eaf3a22d
+Maintainer: xif66x
+Installed-Size: 184
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/com.xif66x.brows_1.1.0_iphoneos-arm64.deb
+Size: 45326
+MD5sum: 31768e03bd263c2b4d7e9b0cbafd1e1d
+SHA1: c80a20e177f7892a77ccf940cef4d4fdcc561974
+SHA256: fe8a5df39e75bc11a3780613f98bc6eacd4cb00ef22a52262498795e08b44aa5
 Section: Tweaks
-Description: تعريب تطبيق انستجرام((@.@)
+Description: إخفاء الإعلانات، إيقاف التعدين المخفي، وإرجاع تحميل مقاطع اليوتيوب لتطبيق Browser.
 Author: xif66x
-Name: instaArabic
-Icon: https://xif66x.xyz/assets/instaarabic/icon.png
-Depiction: https://xif66x.xyz/depictions/instaarabic/
-SileoDepiction: https://xif66x.xyz/depictions/instaarabic/depiction.json
-Header: https://xif66x.xyz/assets/instaarabic/header.jpg
+Name: BrowsPlus
+Icon: https://xif66x.xyz/assets/browsplus/icon.png
+Depiction: https://xif66x.xyz/depictions/browsplus/
+SileoDepiction: https://xif66x.xyz/depictions/browsplus/depiction.json
+Header: https://xif66x.xyz/assets/browsplus/header.jpg
 
 Package: com.xif66x.instaarabic
 Version: 5.0.0
@@ -129,6 +109,26 @@ Size: 106280
 MD5sum: e42e543d0e7bc24ca7a28a0a7153d7dd
 SHA1: ec8c2158244587caa1b9a4a10ed11bf0668a5319
 SHA256: c83d25d42e2f7b4ebd4ebb15c6de1ee91b16cd23701e9742eb5adb634c703eeb
+Section: Tweaks
+Description: تعريب تطبيق انستجرام((@.@)
+Author: xif66x
+Name: instaArabic
+Icon: https://xif66x.xyz/assets/instaarabic/icon.png
+Depiction: https://xif66x.xyz/depictions/instaarabic/
+SileoDepiction: https://xif66x.xyz/depictions/instaarabic/depiction.json
+Header: https://xif66x.xyz/assets/instaarabic/header.jpg
+
+Package: com.xif66x.instaarabic
+Version: 5.0.0
+Architecture: iphoneos-arm64
+Maintainer: yousef alhadidi
+Installed-Size: 192
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/instaarabicrootlees.deb
+Size: 98432
+MD5sum: 37805d845031f5ed9f4f1b64216b9a4c
+SHA1: 06ad88f1d417535825258eb80a645c6e7b8f3682
+SHA256: 6f7393cf3debc8e3d9d1025d97b7833c09c7261b4f9d69cc470af616eaf3a22d
 Section: Tweaks
 Description: تعريب تطبيق انستجرام((@.@)
 Author: xif66x
@@ -262,27 +262,6 @@ Header: https://xif66x.xyz/assets/xif66xtk/header.jpg
 
 Package: com.yousefalhadidi.centra
 Version: 1.0.0
-Architecture: iphoneos-arm64e
-Maintainer: Yousef Alhadidi
-Installed-Size: 724
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: ./debs/com.yousefalhadidi.centra_1.0.0_iphoneos-arm64e.deb
-Size: 67836
-MD5sum: 06e030d4b509b7a8d9986c6441fafcf3
-SHA1: 2d93a071b9d019a18fb719bc4ffee8815c96ec5f
-SHA256: b235439ce7d20a97e9ea175135a8bf3e1f027a6ba90798df08b3c964313de556
-Section: Tweaks
-Homepage: https://xif66x.xyz
-Description: Move Control Center to any corner, reshape and recolor its modules, change its background and apply themes to Control Center & notifications.
-Author: Yousef Alhadidi
-Name: Centra
-Icon: https://xif66x.xyz/assets/centra/icon.png
-Depiction: https://xif66x.xyz/depictions/centra/
-SileoDepiction: https://xif66x.xyz/depictions/centra/depiction.json
-Header: https://xif66x.xyz/assets/centra/header.jpg
-
-Package: com.yousefalhadidi.centra
-Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: Yousef Alhadidi
 Installed-Size: 756
@@ -302,17 +281,38 @@ Depiction: https://xif66x.xyz/depictions/centra/
 SileoDepiction: https://xif66x.xyz/depictions/centra/depiction.json
 Header: https://xif66x.xyz/assets/centra/header.jpg
 
+Package: com.yousefalhadidi.centra
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Yousef Alhadidi
+Installed-Size: 724
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: ./debs/com.yousefalhadidi.centra_1.0.0_iphoneos-arm64e.deb
+Size: 67836
+MD5sum: 06e030d4b509b7a8d9986c6441fafcf3
+SHA1: 2d93a071b9d019a18fb719bc4ffee8815c96ec5f
+SHA256: b235439ce7d20a97e9ea175135a8bf3e1f027a6ba90798df08b3c964313de556
+Section: Tweaks
+Homepage: https://xif66x.xyz
+Description: Move Control Center to any corner, reshape and recolor its modules, change its background and apply themes to Control Center & notifications.
+Author: Yousef Alhadidi
+Name: Centra
+Icon: https://xif66x.xyz/assets/centra/icon.png
+Depiction: https://xif66x.xyz/depictions/centra/
+SileoDepiction: https://xif66x.xyz/depictions/centra/depiction.json
+Header: https://xif66x.xyz/assets/centra/header.jpg
+
 Package: xyz.xif66x.mirage
-Version: 1.1.0
+Version: 1.1.1
 Architecture: iphoneos-arm
 Maintainer: yousef alhadidi
 Installed-Size: 3272
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: ./debs/xyz.xif66x.mirage_1.1.0_iphoneos-arm.deb
-Size: 2288102
-MD5sum: fdcd03cafb3a10dde8504edeb4df7289
-SHA1: 3cc725101d9759a4b58cd0009a92f6b860bd6ae7
-SHA256: 8e00c7aae2e3e302c46d948446c2afc32e6ef48f31f469150f090c50551b4b06
+Filename: ./debs/xyz.xif66x.mirage_1.1.1_iphoneos-arm.deb
+Size: 2287666
+MD5sum: 880252b21f0aa5213abb46a5b48f66c0
+SHA1: f416c69a0f1b20da0e8115528d356f5c7b2e614b
+SHA256: fc30a6f270b9693f5f9a864ecaa581e31be95683ba7566d16a9157b32fcc597f
 Section: Tweaks
 Homepage: https://xif66x.xyz
 Description: تغيير شكل أزرار لوحة القفل ومميزات أخرى — Change the look of the lock screen keypad buttons and more.
@@ -325,16 +325,16 @@ SileoDepiction: https://xif66x.xyz/depictions/mirage/depiction.json
 Header: https://xif66x.xyz/assets/mirage/header.jpg
 
 Package: xyz.xif66x.mirage
-Version: 1.1.0
+Version: 1.1.1
 Architecture: iphoneos-arm64e
 Maintainer: yousef alhadidi
 Installed-Size: 3272
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: ./debs/xyz.xif66x.mirage_1.1.0_iphoneos-arm64e.deb
-Size: 2288880
-MD5sum: 9ad454c1cf14f0a589814b54526e03a0
-SHA1: 29f5b3c528e810a7cb5903568bec0ab1bb65f806
-SHA256: 2956fdae9a3bac0ccd1378c287a92f0aebd793af9e2df841c5e50e7b088a0760
+Filename: ./debs/xyz.xif66x.mirage_1.1.1_iphoneos-arm64e.deb
+Size: 2288788
+MD5sum: 5006e7c772f053591ff917686c7da104
+SHA1: 71b209496c49deccfee02e6789e20936bb78f3ae
+SHA256: d14be3632d9cdd760101e4fb27738b422b8325373997381e134587a80e8eaf78
 Section: Tweaks
 Homepage: https://xif66x.xyz
 Description: تغيير شكل أزرار لوحة القفل ومميزات أخرى — Change the look of the lock screen keypad buttons and more.
@@ -347,16 +347,16 @@ SileoDepiction: https://xif66x.xyz/depictions/mirage/depiction.json
 Header: https://xif66x.xyz/assets/mirage/header.jpg
 
 Package: xyz.xif66x.mirage
-Version: 1.1.0
+Version: 1.1.1
 Architecture: iphoneos-arm64
 Maintainer: yousef alhadidi
 Installed-Size: 3272
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: ./debs/xyz.xif66x.mirage_1.1.0_iphoneos-arm64.deb
-Size: 2288000
-MD5sum: f53505fc50134695c252d1be9fd51de7
-SHA1: 1b7c3cf4bff75639780348a7e77bd14167f487a0
-SHA256: b3a210940fe59abc48c155911f916356d542211e67bed1f5df8453847b4c04c1
+Filename: ./debs/xyz.xif66x.mirage_1.1.1_iphoneos-arm64.deb
+Size: 2288190
+MD5sum: 6227c4859a470bb775c962a3bb47e45e
+SHA1: 73fa51ff4e11ce978b65a133c2de8e53080bbc96
+SHA256: 8abab9f7469146a8f43445a11350028af5b88f485509eb11292d69fc3453db56
 Section: Tweaks
 Homepage: https://xif66x.xyz
 Description: تغيير شكل أزرار لوحة القفل ومميزات أخرى — Change the look of the lock screen keypad buttons and more.
