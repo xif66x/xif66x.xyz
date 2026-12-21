@@ -1,0 +1,39 @@
+[1;31m> [1;3;39mMaking all for tweak SubDate…[m
+[0;31m==> [1;39mPreprocessing Tweak.x…[m
+[0;31m==> [1;39mPreprocessing Tweak.x…[m
+[0;32m==> [1;39mCompiling LDFormatter.m (arm64)…[m
+[0;32m==> [1;39mCompiling LDFormatter.m (arm64e)…[m
+[0;32m==> [1;39mCompiling Tweak.x (arm64)…[m
+[0;32m==> [1;39mCompiling Tweak.x (arm64e)…[m
+[0;33m==> [1;39mLinking tweak SubDate (arm64)…[m
+ld: warning: -multiply_defined is obsolete
+[0;34m==> [1;39mGenerating debug symbols for SubDate…[m
+[0;34m==> [1;39mStripping SubDate (arm64)…[m
+[0;33m==> [1;39mLinking tweak SubDate (arm64e)…[m
+ld: warning: -multiply_defined is obsolete
+[0;34m==> [1;39mGenerating debug symbols for SubDate…[m
+[0;34m==> [1;39mStripping SubDate (arm64e)…[m
+[0;34m==> [1;39mMerging tweak SubDate…[m
+[0;34m==> [1;39mSigning SubDate…[m
+[1;31m> [1;3;39mMaking all in subdateprefs…[m
+[1;31m> [1;3;39mMaking all for bundle SubDatePrefs…[m
+[0;35m==> [1;39mCopying resource directories into the bundle wrapper…[m
+[0;32m==> [1;39mCompiling ../LDFormatter.m (arm64)…[m
+[0;32m==> [1;39mCompiling ../LDFormatter.m (arm64e)…[m
+[0;32m==> [1;39mCompiling SDRootListController.m (arm64)…[m
+[0;32m==> [1;39mCompiling SDRootListController.m (arm64e)…[m
+[0;33m==> [1;39mLinking bundle SubDatePrefs (arm64)…[m
+ld: warning: -multiply_defined is obsolete
+[0;34m==> [1;39mGenerating debug symbols for SubDatePrefs…[m
+[0;34m==> [1;39mStripping SubDatePrefs (arm64)…[m
+[0;33m==> [1;39mLinking bundle SubDatePrefs (arm64e)…[m
+ld: warning: -multiply_defined is obsolete
+[0;34m==> [1;39mGenerating debug symbols for SubDatePrefs…[m
+[0;34m==> [1;39mStripping SubDatePrefs (arm64e)…[m
+[0;34m==> [1;39mMerging bundle SubDatePrefs…[m
+[0;34m==> [1;39mSigning SubDatePrefs…[m
+[1;31m> [1;3;39mMaking stage for tweak SubDate…[m
+[1;31m> [1;3;39mMaking stage in subdateprefs…[m
+[1;31m> [1;3;39mMaking stage for bundle SubDatePrefs…[m
+od: stdout: Broken pipe
+dm.pl: building package `com.xif66x.subdate:iphoneos-arm64' in `./packages/com.xif66x.subdate_1.3.0_iphoneos-arm64.deb'
