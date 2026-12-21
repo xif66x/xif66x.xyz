@@ -27,6 +27,7 @@ const GLYPHS = {
   note: '<path d="M56 20 C58 32 68 38 78 38 V50 C68 50 61 46 56 42 V64 A14 14 0 1 1 44 50 V62 A6 6 0 1 0 50 66 V20 Z" fill="#fff"/>',
   ain: '<text x="50" y="70" text-anchor="middle" font-family="Cairo" font-weight="800" font-size="62" fill="#fff">ع</text>',
   shield: '<path d="M50 18 L76 28 V50 C76 66 64 78 50 84 C36 78 24 66 24 50 V28 Z" fill="#fff"/><path d="M38 50 L47 59 L63 41" stroke="currentColor" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
+  calendar: '<rect x="20" y="26" width="60" height="54" rx="9" fill="#fff"/><rect x="20" y="26" width="60" height="16" rx="8" fill="currentColor" opacity=".35"/><path d="M36 18 V32 M64 18 V32" stroke="#fff" stroke-width="7" stroke-linecap="round"/><text x="50" y="72" text-anchor="middle" font-family="Space Grotesk" font-weight="700" font-size="28" fill="currentColor">21</text>',
   keypad: [0, 1, 2].map(r => [0, 1, 2].map(c => `<circle cx="${30 + c * 20}" cy="${26 + r * 20}" r="7" fill="${r === 1 && c === 1 ? '#ffd166' : '#fff'}"/>`).join('')).join('') + '<circle cx="50" cy="86" r="7" fill="#fff"/>',
 };
 
@@ -100,6 +101,22 @@ function mirageShot() {
 </div>`);
 }
 
+function subdateShot() {
+  const bar = (time, date, rtl) => `<div dir="${rtl ? 'rtl' : 'ltr'}" style="position:relative;height:84px;background:rgba(17,19,28,.85);border:1px solid rgba(255,255,255,.1);border-radius:26px;overflow:hidden">
+    <div style="position:absolute;top:10px;left:50%;transform:translateX(-50%);width:150px;height:34px;border-radius:20px;background:#000"></div>
+    <div style="position:absolute;top:12px;${rtl ? 'right' : 'left'}:34px;text-align:center"><div class="en" style="font-size:21px;font-weight:700">${time}</div><div style="font-size:12.5px;font-weight:700;margin-top:-2px;color:#dfe3f0">${date}</div></div>
+    <div style="position:absolute;top:20px;${rtl ? 'left' : 'right'}:30px;display:flex;gap:7px;align-items:center"><span style="width:18px;height:11px;border-radius:3px;background:#fff"></span><span style="width:26px;height:12px;border-radius:4px;border:1.5px solid #fff"></span></div>
+  </div>`;
+  return page(`<div class="orb" style="width:80%;height:40%;top:-15%;right:-10%;background:#3b82f6;opacity:.35"></div>
+<div style="position:absolute;inset:0;padding:54px 20px 20px;display:flex;flex-direction:column;gap:16px">
+  <div style="text-align:center;font-size:22px;font-weight:800">التاريخ تحت الساعة</div>
+  ${bar('11:17', '٢١ ديسمبر', false)}
+  ${bar('١١:١٧', '٣٠ جمادى الآخرة', true)}
+  ${bar('11:17', 'Mon 21/12', false)}
+  <div style="color:#9c9eaf;font-size:13px;text-align:center;margin-top:auto">ميلادي أو هجري · يسار أو يمين حسب لغة الجهاز<br><span class="en">Gregorian or Hijri · follows your device language</span></div>
+</div>`);
+}
+
 function centraShot() {
   const rows = [['gesture', 'مكان الفتح', 'Gesture'], ['modules', 'الأزرار والأيقونات', 'Modules & Icons'], ['background', 'الخلفية', 'Background'], ['notifications', 'الإشعارات', 'Notifications'], ['themes', 'الثيمات', 'Themes'], ['developer', 'المطور', 'Developer']];
   return page(`<div class="orb" style="width:80%;height:40%;top:-15%;right:-10%;background:#8b5cf6;opacity:.35"></div>
@@ -127,13 +144,16 @@ function centraShot() {
     await p.close();
     console.log('wrote', path.relative(ROOT, out));
   };
+  const only = process.env.ONLY ? process.env.ONLY.split(',') : null;
   for (const [slug, t] of Object.entries(data.tools)) {
+    if (only && !only.includes(slug)) continue;
     const dir = path.join(ROOT, 'assets', slug);
     await shot(page(`<div style="padding:0">${iconHtml(slug, t, 256)}</div>`, 'body{background:transparent}'), path.join(dir, 'icon.png'), 256, 256, 2, true);
     await shot(header(slug, t, 1500, 750), path.join(dir, 'header.jpg'), 1500, 750, 1);
     await shot(header(slug, t, 790, 444), path.join(dir, 'banner.jpg'), 790, 444, 1);
     const ss = path.join(dir, 'screenshots');
     if (slug === 'mirage') await shot(mirageShot(), path.join(ss, 'zz-1-keypad.jpg'), 390, 693, 2);
+    if (slug === 'subdate') await shot(subdateShot(), path.join(ss, 'zz-1-statusbar.jpg'), 390, 693, 2);
     if (slug === 'centra') await shot(centraShot(), path.join(ss, 'zz-1-settings.jpg'), 390, 693, 2);
     await shot(featureShot(slug, t, 'ar'), path.join(ss, 'zz-2-features-ar.jpg'), 390, 693, 2);
     await shot(featureShot(slug, t, 'en'), path.join(ss, 'zz-3-features-en.jpg'), 390, 693, 2);

@@ -147,6 +147,24 @@
       },
       "ios_min": "15.0",
       "devices": {"ar": "iPhone و iPad", "en": "iPhone & iPad"}
+    },
+    "subdate": {
+      "package": "com.xif66x.subdate",
+      "name": "SubDate",
+      "tint": "#3b82f6",
+      "glyph": "calendar",
+      "target": {"ar": "ساعة شريط الحالة", "en": "Status bar clock"},
+      "tagline": {"ar": "التاريخ تحت ساعة شريط الحالة", "en": "The date under your status bar clock"},
+      "about": {
+        "ar": "تضيف التاريخ تحت ساعة شريط الحالة فوق (يسار أو يمين حسب لغة الجهاز)، ميلادي أو هجري، وتختار وش يظهر منه: اليوم، التاريخ، الشهر، السنة.",
+        "en": "Adds the date under the status bar clock (left or right, following your device language), Gregorian or Hijri, and you choose what shows: weekday, day, month, year."
+      },
+      "features": {
+        "ar": ["تقويم ميلادي أو هجري (أم القرى)", "اختر وش يظهر: اليوم، رقم التاريخ، الشهر، السنة", "الشهر بالاسم أو بالرقم", "اسم اليوم كامل أو مختصر", "عربي أو إنجليزي، وأرقام عربية أو إنجليزية", "تصحيح الهجري من -2 إلى +2 يوم", "حجم خط التاريخ", "معاينة مباشرة والتغييرات بدون ريسبرنق", "يشتغل في الهوم سكرين وكل التطبيقات"],
+        "en": ["Gregorian or Hijri (Umm al-Qura) calendar", "Choose what shows: weekday, day, month, year", "Month as a name or a number", "Full or short weekday name", "Arabic or English, Arabic or Western digits", "Hijri correction from -2 to +2 days", "Date font size", "Live preview, changes apply without a respring", "Works on the Home Screen and in every app"]
+      },
+      "ios_min": "15.0",
+      "devices": {"ar": "iPhone X وأحدث", "en": "iPhone X and newer"}
     }
   }
 }
