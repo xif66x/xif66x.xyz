@@ -1,3 +1,35 @@
+Package: com.lockdate.tweak
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Maintainer: LockDate
+Installed-Size: 200
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: ./debs/LockDate_1.1.0_rootless.deb
+Size: 13508
+MD5sum: 876960058a614b1c1faeebb479d68d16
+SHA1: 9c85cad1608d36cb00dc825e461e02f7e1182d02
+SHA256: 104d1051cf24ba0db5954e03853d14bc33555ee65c03c28082769746a3459753
+Section: Tweaks
+Description: Shows a Gregorian or Hijri date under the status bar clock, with a custom format (weekday, day, month, year).
+Author: LockDate
+Name: LockDate
+
+Package: com.lockdate.tweak
+Version: 1.1.0
+Architecture: iphoneos-arm64e
+Maintainer: LockDate
+Installed-Size: 200
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: ./debs/LockDate_1.1.0_roothide.deb
+Size: 12252
+MD5sum: 17280fbd9e850c49a53dd2866f5efcc7
+SHA1: 7b4f58d84c9ae1f9e26717167bb2d3824e9a88fc
+SHA256: bf66cb50614138f9c3df433acd92fbb8c90c3ae9bd2bf868b3a41ba81231af2b
+Section: Tweaks
+Description: Shows a Gregorian or Hijri date under the status bar clock, with a custom format (weekday, day, month, year).
+Author: LockDate
+Name: LockDate
+
 Package: com.xif66x.andm
 Version: 2.0
 Architecture: iphoneos-arm64e
