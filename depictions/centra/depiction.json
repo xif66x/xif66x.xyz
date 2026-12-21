@@ -69,7 +69,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Jailbreak",
-     "text": "Rootless · Roothide"
+     "text": "-"
     },
     {
      "class": "DepictionTableTextView",
@@ -89,7 +89,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Version · الإصدار",
-     "text": "1.0.0"
+     "text": "-"
     },
     {
      "class": "DepictionTableTextView",
@@ -99,12 +99,12 @@
     {
      "class": "DepictionTableTextView",
      "title": "Size · الحجم",
-     "text": "67 KB"
+     "text": "-"
     },
     {
      "class": "DepictionTableTextView",
      "title": "Section · القسم",
-     "text": "Tweaks"
+     "text": "-"
     },
     {
      "class": "DepictionSeparatorView"

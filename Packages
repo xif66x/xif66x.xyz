@@ -260,48 +260,6 @@ Depiction: https://xif66x.xyz/depictions/xif66xtk/
 SileoDepiction: https://xif66x.xyz/depictions/xif66xtk/depiction.json
 Header: https://xif66x.xyz/assets/xif66xtk/header.jpg
 
-Package: com.yousefalhadidi.centra
-Version: 1.0.0
-Architecture: iphoneos-arm64
-Maintainer: Yousef Alhadidi
-Installed-Size: 756
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: ./debs/com.yousefalhadidi.centra_1.0.0_iphoneos-arm64.deb
-Size: 68990
-MD5sum: 24b1873a8087abe5b172950166ce508a
-SHA1: 80e603a69bd36a7a66fef1c82b03278fe9091a0f
-SHA256: 2cbc53eef6c1c91b6b1d622c0bf327d07c15098f9a396b5d7dfeea1db8f01003
-Section: Tweaks
-Homepage: https://xif66x.xyz
-Description: Move Control Center to any corner, reshape and recolor its modules, change its background and apply themes to Control Center & notifications.
-Author: Yousef Alhadidi
-Name: Centra
-Icon: https://xif66x.xyz/assets/centra/icon.png
-Depiction: https://xif66x.xyz/depictions/centra/
-SileoDepiction: https://xif66x.xyz/depictions/centra/depiction.json
-Header: https://xif66x.xyz/assets/centra/header.jpg
-
-Package: com.yousefalhadidi.centra
-Version: 1.0.0
-Architecture: iphoneos-arm64e
-Maintainer: Yousef Alhadidi
-Installed-Size: 724
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: ./debs/com.yousefalhadidi.centra_1.0.0_iphoneos-arm64e.deb
-Size: 67836
-MD5sum: 06e030d4b509b7a8d9986c6441fafcf3
-SHA1: 2d93a071b9d019a18fb719bc4ffee8815c96ec5f
-SHA256: b235439ce7d20a97e9ea175135a8bf3e1f027a6ba90798df08b3c964313de556
-Section: Tweaks
-Homepage: https://xif66x.xyz
-Description: Move Control Center to any corner, reshape and recolor its modules, change its background and apply themes to Control Center & notifications.
-Author: Yousef Alhadidi
-Name: Centra
-Icon: https://xif66x.xyz/assets/centra/icon.png
-Depiction: https://xif66x.xyz/depictions/centra/
-SileoDepiction: https://xif66x.xyz/depictions/centra/depiction.json
-Header: https://xif66x.xyz/assets/centra/header.jpg
-
 Package: xyz.xif66x.mirage
 Version: 1.1.1
 Architecture: iphoneos-arm
