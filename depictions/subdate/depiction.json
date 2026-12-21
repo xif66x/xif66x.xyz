@@ -34,7 +34,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "## التاريخ تحت ساعة شريط الحالة\n\nتضيف التاريخ تحت ساعة شريط الحالة فوق (يسار أو يمين حسب لغة الجهاز)، ميلادي أو هجري، وتختار وش يظهر منه: اليوم، التاريخ، الشهر، السنة.\n\n**المميزات:**\n\n- تقويم ميلادي أو هجري (أم القرى)\n- اختر وش يظهر: اليوم، رقم التاريخ، الشهر، السنة\n- الشهر بالاسم أو بالرقم\n- اسم اليوم كامل أو مختصر\n- عربي أو إنجليزي، وأرقام عربية أو إنجليزية\n- تصحيح الهجري من -2 إلى +2 يوم\n- حجم خط التاريخ\n- معاينة مباشرة والتغييرات بدون ريسبرنق\n- يشتغل في الهوم سكرين وكل التطبيقات",
+     "markdown": "## التاريخ تحت ساعة شريط الحالة\n\nتضيف التاريخ تحت ساعة شريط الحالة فوق (يسار أو يمين حسب لغة الجهاز)، ميلادي أو هجري، وتختار وش يظهر منه: اليوم، التاريخ، الشهر، السنة.\n\n**المميزات:**\n\n- تقويم ميلادي أو هجري (أم القرى)\n- اختر وش يظهر: اليوم، رقم التاريخ، الشهر، السنة\n- الشهر بالاسم أو بالرقم\n- اسم اليوم كامل أو مختصر\n- لغة التاريخ تلقائي حسب لغة الجهاز، أو عربي، أو إنجليزي\n- أرقام عربية أو إنجليزية\n- تصحيح الهجري من -2 إلى +2 يوم\n- حجم خط التاريخ\n- معاينة مباشرة والتغييرات بدون ريسبرنق\n- يشتغل في الهوم سكرين وكل التطبيقات\n- صفحة الإعدادات بالعربي أو الإنجليزي حسب لغة الجهاز",
      "useSpacing": true
     },
     {
@@ -46,7 +46,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "## The date under your status bar clock\n\nAdds the date under the status bar clock (left or right, following your device language), Gregorian or Hijri, and you choose what shows: weekday, day, month, year.\n\n**Features:**\n\n- Gregorian or Hijri (Umm al-Qura) calendar\n- Choose what shows: weekday, day, month, year\n- Month as a name or a number\n- Full or short weekday name\n- Arabic or English, Arabic or Western digits\n- Hijri correction from -2 to +2 days\n- Date font size\n- Live preview, changes apply without a respring\n- Works on the Home Screen and in every app",
+     "markdown": "## The date under your status bar clock\n\nAdds the date under the status bar clock (left or right, following your device language), Gregorian or Hijri, and you choose what shows: weekday, day, month, year.\n\n**Features:**\n\n- Gregorian or Hijri (Umm al-Qura) calendar\n- Choose what shows: weekday, day, month, year\n- Month as a name or a number\n- Full or short weekday name\n- Date language: auto (device language), Arabic or English\n- Arabic or Western digits\n- Hijri correction from -2 to +2 days\n- Date font size\n- Live preview, changes apply without a respring\n- Works on the Home Screen and in every app\n- Settings page in Arabic or English, following your device language",
      "useSpacing": true
     },
     {
