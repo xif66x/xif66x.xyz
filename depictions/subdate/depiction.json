@@ -1,0 +1,133 @@
+{
+ "minVersion": "0.4",
+ "class": "DepictionTabView",
+ "headerImage": "https://xif66x.xyz/assets/subdate/header.jpg",
+ "tintColor": "#3b82f6",
+ "backgroundColor": "#08090d",
+ "tabs": [
+  {
+   "tabname": "التفاصيل · Details",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionScreenshotsView",
+     "itemCornerRadius": 12,
+     "itemSize": "{160, 284.44}",
+     "screenshots": [
+      {
+       "url": "https://xif66x.xyz/assets/subdate/screenshots/zz-1-statusbar.jpg",
+       "accessibilityText": "SubDate"
+      },
+      {
+       "url": "https://xif66x.xyz/assets/subdate/screenshots/zz-2-features-ar.jpg",
+       "accessibilityText": "SubDate"
+      },
+      {
+       "url": "https://xif66x.xyz/assets/subdate/screenshots/zz-3-features-en.jpg",
+       "accessibilityText": "SubDate"
+      }
+     ]
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "الشرح بالعربي"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "## التاريخ تحت ساعة شريط الحالة\n\nتضيف التاريخ تحت ساعة شريط الحالة فوق (يسار أو يمين حسب لغة الجهاز)، ميلادي أو هجري، وتختار وش يظهر منه: اليوم، التاريخ، الشهر، السنة.\n\n**المميزات:**\n\n- تقويم ميلادي أو هجري (أم القرى)\n- اختر وش يظهر: اليوم، رقم التاريخ، الشهر، السنة\n- الشهر بالاسم أو بالرقم\n- اسم اليوم كامل أو مختصر\n- عربي أو إنجليزي، وأرقام عربية أو إنجليزية\n- تصحيح الهجري من -2 إلى +2 يوم\n- حجم خط التاريخ\n- معاينة مباشرة والتغييرات بدون ريسبرنق\n- يشتغل في الهوم سكرين وكل التطبيقات",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "English"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "## The date under your status bar clock\n\nAdds the date under the status bar clock (left or right, following your device language), Gregorian or Hijri, and you choose what shows: weekday, day, month, year.\n\n**Features:**\n\n- Gregorian or Hijri (Umm al-Qura) calendar\n- Choose what shows: weekday, day, month, year\n- Month as a name or a number\n- Full or short weekday name\n- Arabic or English, Arabic or Western digits\n- Hijri correction from -2 to +2 days\n- Date font size\n- Live preview, changes apply without a respring\n- Works on the Home Screen and in every app",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "التوافق · Compatibility"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "iOS",
+     "text": "iOS 15.0 or newer"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Devices · الأجهزة",
+     "text": "iPhone X and newer"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Jailbreak",
+     "text": "Rootless · Roothide"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Works on · يعمل على",
+     "text": "Status bar clock"
+    }
+   ]
+  },
+  {
+   "tabname": "معلومات · Info",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "معلومات · Information"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Version · الإصدار",
+     "text": "1.2.0"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Developer · المطور",
+     "text": "Yousef Alhadidi"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Size · الحجم",
+     "text": "17 KB"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Section · القسم",
+     "text": "Tweaks"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableButtonView",
+     "title": "Instagram @xif66x",
+     "action": "https://instagram.com/xif66x",
+     "openExternal": true
+    },
+    {
+     "class": "DepictionTableButtonView",
+     "title": "X (Twitter)",
+     "action": "https://twitter.com/alfaylasoof95",
+     "openExternal": true
+    },
+    {
+     "class": "DepictionTableButtonView",
+     "title": "xif66x.xyz",
+     "action": "https://xif66x.xyz/",
+     "openExternal": true
+    }
+   ]
+  }
+ ]
+}

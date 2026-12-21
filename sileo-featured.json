@@ -44,6 +44,12 @@
    "title": "Mirage",
    "package": "xyz.xif66x.mirage",
    "hideShadow": false
+  },
+  {
+   "url": "https://xif66x.xyz/assets/subdate/banner.jpg",
+   "title": "SubDate",
+   "package": "com.xif66x.subdate",
+   "hideShadow": false
   }
  ]
 }

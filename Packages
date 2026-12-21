@@ -1,35 +1,3 @@
-Package: com.lockdate.tweak
-Version: 1.1.0
-Architecture: iphoneos-arm64
-Maintainer: LockDate
-Installed-Size: 200
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: ./debs/LockDate_1.1.0_rootless.deb
-Size: 13508
-MD5sum: 876960058a614b1c1faeebb479d68d16
-SHA1: 9c85cad1608d36cb00dc825e461e02f7e1182d02
-SHA256: 104d1051cf24ba0db5954e03853d14bc33555ee65c03c28082769746a3459753
-Section: Tweaks
-Description: Shows a Gregorian or Hijri date under the status bar clock, with a custom format (weekday, day, month, year).
-Author: LockDate
-Name: LockDate
-
-Package: com.lockdate.tweak
-Version: 1.1.0
-Architecture: iphoneos-arm64e
-Maintainer: LockDate
-Installed-Size: 200
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: ./debs/LockDate_1.1.0_roothide.deb
-Size: 12252
-MD5sum: 17280fbd9e850c49a53dd2866f5efcc7
-SHA1: 7b4f58d84c9ae1f9e26717167bb2d3824e9a88fc
-SHA256: bf66cb50614138f9c3df433acd92fbb8c90c3ae9bd2bf868b3a41ba81231af2b
-Section: Tweaks
-Description: Shows a Gregorian or Hijri date under the status bar clock, with a custom format (weekday, day, month, year).
-Author: LockDate
-Name: LockDate
-
 Package: com.xif66x.andm
 Version: 2.0
 Architecture: iphoneos-arm64e
@@ -211,6 +179,50 @@ Icon: https://xif66x.xyz/assets/rassam/icon.png
 Depiction: https://xif66x.xyz/depictions/rassam/
 SileoDepiction: https://xif66x.xyz/depictions/rassam/depiction.json
 Header: https://xif66x.xyz/assets/rassam/header.jpg
+
+Package: com.xif66x.subdate
+Version: 1.2.0
+Architecture: iphoneos-arm64e
+Maintainer: xif66x
+Installed-Size: 360
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.lockdate.tweak
+Replaces: com.lockdate.tweak
+Filename: ./debs/com.xif66x.subdate_1.2.0_iphoneos-arm64e.deb
+Size: 15582
+MD5sum: 058b0ab2e406b82fd37f41704008cbdc
+SHA1: 8ebde9ab96b9e3bd2d514addc8be69e287dd7adb
+SHA256: ce43cdac51c5778f7790d6fe9837ab9587c91452ca97947cec1c8f00de9d76b1
+Section: Tweaks
+Description: Shows a Gregorian or Hijri date under the status bar clock, with a custom format (weekday, day, month, year).
+Author: xif66x
+Name: SubDate
+Icon: https://xif66x.xyz/assets/subdate/icon.png
+Depiction: https://xif66x.xyz/depictions/subdate/
+SileoDepiction: https://xif66x.xyz/depictions/subdate/depiction.json
+Header: https://xif66x.xyz/assets/subdate/header.jpg
+
+Package: com.xif66x.subdate
+Version: 1.2.0
+Architecture: iphoneos-arm64
+Maintainer: xif66x
+Installed-Size: 360
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.lockdate.tweak
+Replaces: com.lockdate.tweak
+Filename: ./debs/com.xif66x.subdate_1.2.0_iphoneos-arm64.deb
+Size: 17166
+MD5sum: 02f5b4598cf1877584bf10d95b2eb861
+SHA1: f1f6ae332c0cccac05647b69540a4fcf60793cce
+SHA256: 89dc997e63a7238c29f53fd68db1cc92cbd801b5e1ce68003e58e911ccacf4ee
+Section: Tweaks
+Description: Shows a Gregorian or Hijri date under the status bar clock, with a custom format (weekday, day, month, year).
+Author: xif66x
+Name: SubDate
+Icon: https://xif66x.xyz/assets/subdate/icon.png
+Depiction: https://xif66x.xyz/depictions/subdate/
+SileoDepiction: https://xif66x.xyz/depictions/subdate/depiction.json
+Header: https://xif66x.xyz/assets/subdate/header.jpg
 
 Package: com.xif66x.xif66xac
 Version: 0.0.2
