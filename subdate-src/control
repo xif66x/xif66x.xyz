@@ -1,0 +1,11 @@
+Package: com.xif66x.subdate
+Name: SubDate
+Version: 1.3.0
+Architecture: iphoneos-arm
+Description: Shows a Gregorian or Hijri date under the status bar clock, with a custom format (weekday, day, month, year).
+Maintainer: xif66x
+Author: xif66x
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.lockdate.tweak
+Replaces: com.lockdate.tweak

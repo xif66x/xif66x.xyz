@@ -1,0 +1,40 @@
+name: Build SubDate (temporary)
+on:
+  push:
+    branches: [build/subdate]
+    paths: ['subdate-src/**', '.github/workflows/build-subdate.yml']
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools
+        run: brew install ldid make dpkg xz
+      - name: Theos + patched iOS 16.5 SDK
+        run: |
+          git clone --recursive --depth 1 https://github.com/roothide/theos.git $HOME/theos
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/theos/sdks.git $HOME/sdks
+          cd $HOME/sdks && git sparse-checkout set iPhoneOS16.5.sdk && mv iPhoneOS16.5.sdk $HOME/theos/sdks/
+      - name: Build rootless + roothide
+        run: |
+          set -eo pipefail
+          export THEOS=$HOME/theos
+          export PATH="$(brew --prefix make)/libexec/gnubin:$PATH"
+          mkdir -p build-out
+          cd subdate-src
+          for s in rootless roothide; do
+            make clean >/dev/null 2>&1 || true
+            rm -rf packages
+            make package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=$s 2>&1 | tee ../build-out/log-$s.txt
+            cp packages/*.deb ../build-out/
+          done
+      - name: Commit results to this branch
+        if: always()
+        run: |
+          git config user.email "action@github.com"
+          git config user.name "GitHub Action"
+          git add -f build-out
+          git commit -m "build output" || true
+          git push
