@@ -181,18 +181,18 @@ SileoDepiction: https://xif66x.xyz/depictions/rassam/depiction.json
 Header: https://xif66x.xyz/assets/rassam/header.jpg
 
 Package: com.xif66x.subdate
-Version: 1.3.0
+Version: 1.4.0
 Architecture: iphoneos-arm64e
 Maintainer: xif66x
 Installed-Size: 364
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Conflicts: com.lockdate.tweak
 Replaces: com.lockdate.tweak
-Filename: ./debs/com.xif66x.subdate_1.3.0_iphoneos-arm64e.deb
-Size: 17970
-MD5sum: 7184409b82a0c9466bcadbc7474a32ab
-SHA1: 460add28f5fac8015578cba1488dbfab14de6639
-SHA256: 4f066f8e497cad958392fbf7d3b6ee59494e943858e115a0e68cee7953ead6d7
+Filename: ./debs/com.xif66x.subdate_1.4.0_iphoneos-arm64e.deb
+Size: 21460
+MD5sum: aa919def8dc0cc245178f8fcb5c26cc2
+SHA1: da5262b3203e209c91667789cd9ae39a915d26aa
+SHA256: 03bd18ef32af70c921d1d2d223ff21da1111a5ada08a11f4017fb4b77678d0dd
 Section: Tweaks
 Description: Shows a Gregorian or Hijri date under the status bar clock, with a custom format (weekday, day, month, year).
 Author: xif66x
@@ -203,18 +203,18 @@ SileoDepiction: https://xif66x.xyz/depictions/subdate/depiction.json
 Header: https://xif66x.xyz/assets/subdate/header.jpg
 
 Package: com.xif66x.subdate
-Version: 1.3.0
+Version: 1.4.0
 Architecture: iphoneos-arm64
 Maintainer: xif66x
 Installed-Size: 364
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Conflicts: com.lockdate.tweak
 Replaces: com.lockdate.tweak
-Filename: ./debs/com.xif66x.subdate_1.3.0_iphoneos-arm64.deb
-Size: 19618
-MD5sum: b596d51bd2322a652a40e054fc4c8b16
-SHA1: 72142bafaa0f7255fea97eaf1696ca5c0c873204
-SHA256: 19e40679141a7125de47d8381444ffc828de19cecfd1ed0ba5680b922b61a3e9
+Filename: ./debs/com.xif66x.subdate_1.4.0_iphoneos-arm64.deb
+Size: 23014
+MD5sum: 3ec8e755ce0e462099ce1beb220cbb88
+SHA1: e279f0295f0876e31a9be0ddfe029e15ef71af2b
+SHA256: 8be0b9f233ed93320850faf887547228deaf2cb985d2b645db0e04c1d3f201ca
 Section: Tweaks
 Description: Shows a Gregorian or Hijri date under the status bar clock, with a custom format (weekday, day, month, year).
 Author: xif66x
