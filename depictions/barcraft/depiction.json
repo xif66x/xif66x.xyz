@@ -1,0 +1,133 @@
+{
+ "minVersion": "0.4",
+ "class": "DepictionTabView",
+ "headerImage": "https://xif66x.xyz/assets/barcraft/header.jpg",
+ "tintColor": "#22c55e",
+ "backgroundColor": "#08090d",
+ "tabs": [
+  {
+   "tabname": "التفاصيل · Details",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionScreenshotsView",
+     "itemCornerRadius": 12,
+     "itemSize": "{160, 284.44}",
+     "screenshots": [
+      {
+       "url": "https://xif66x.xyz/assets/barcraft/screenshots/zz-1-shapes.jpg",
+       "accessibilityText": "BarCraft"
+      },
+      {
+       "url": "https://xif66x.xyz/assets/barcraft/screenshots/zz-2-features-ar.jpg",
+       "accessibilityText": "BarCraft"
+      },
+      {
+       "url": "https://xif66x.xyz/assets/barcraft/screenshots/zz-3-features-en.jpg",
+       "accessibilityText": "BarCraft"
+      }
+     ]
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "الشرح بالعربي"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "## شريط الحالة على كيفك\n\nغيّر شكل أيقونات شريط الحالة ومكانها وحجمها والمسافة حولها بالسحب، ورتبها يمين ويسار، وأضف التاريخ تحت الساعة ميلادي أو هجري.\n\n**المميزات:**\n\n- 5 أشكال للبطارية والشبكة والواي فاي\n- خطوط للساعة وأيقونات بديلة للمنبه والموقع\n- تحريك أي أيقونة وتكبيرها بالسحب\n- مسافة حول الأيقونة تبتعد عنها الباقيات\n- التغييرات مباشرة، والترتيب يحتاج ريسبرنق\n- ترتيب العناصر يسار ويمين أو إخفاؤها\n- تاريخ تحت الساعة: ميلادي أو هجري مع التصحيح\n- أضف أيقوناتك الخاصة PNG",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "English"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "## Your status bar, your way\n\nChange the shape, position, size and spacing of status bar icons by dragging, arrange them left and right, and add a Gregorian or Hijri date under the clock.\n\n**Features:**\n\n- 5 shapes for battery, signal and Wi-Fi\n- Clock fonts, other icons for alarm, location...\n- Drag to move or resize any icon\n- Space around an icon keeps others away\n- Live changes, arranging needs a respring\n- Arrange items left or right, or hide them\n- Gregorian or Hijri date under the clock\n- Add your own PNG icons",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "التوافق · Compatibility"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "iOS",
+     "text": "iOS 14.0 or newer"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Devices · الأجهزة",
+     "text": "iPhone X and newer"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Jailbreak",
+     "text": "Rootful · Rootless"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Works on · يعمل على",
+     "text": "Status bar"
+    }
+   ]
+  },
+  {
+   "tabname": "معلومات · Info",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "معلومات · Information"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Version · الإصدار",
+     "text": "0.5.0"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Developer · المطور",
+     "text": "Yousef Alhadidi"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Size · الحجم",
+     "text": "296 KB"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Section · القسم",
+     "text": "Tweaks"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableButtonView",
+     "title": "Instagram @xif66x",
+     "action": "https://instagram.com/xif66x",
+     "openExternal": true
+    },
+    {
+     "class": "DepictionTableButtonView",
+     "title": "X (Twitter)",
+     "action": "https://twitter.com/alfaylasoof95",
+     "openExternal": true
+    },
+    {
+     "class": "DepictionTableButtonView",
+     "title": "xif66x.xyz",
+     "action": "https://xif66x.xyz/",
+     "openExternal": true
+    }
+   ]
+  }
+ ]
+}

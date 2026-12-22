@@ -50,6 +50,12 @@
    "title": "SubDate",
    "package": "com.xif66x.subdate",
    "hideShadow": false
+  },
+  {
+   "url": "https://xif66x.xyz/assets/barcraft/banner.jpg",
+   "title": "BarCraft",
+   "package": "com.barcraft.tweak",
+   "hideShadow": false
   }
  ]
 }

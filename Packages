@@ -1,3 +1,43 @@
+Package: com.barcraft.tweak
+Version: 0.5.0
+Architecture: iphoneos-arm
+Maintainer: xif66x
+Installed-Size: 1160
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.barcraft.tweak_0.5.0_iphoneos-arm.deb
+Size: 302942
+MD5sum: b3372acd334fcf2cd52859bc760c174d
+SHA1: 5b02c80f7ab500bfc41ec4abcf14c71ab05dce62
+SHA256: 16532f1a0f9ed365631a09f2406b670f6cc2dadd73c419833f00de4934295cb4
+Section: Tweaks
+Description: ترتيب عناصر شريط الحالة واستبدال أيقوناته. Reorder status bar items and replace their icons.
+Author: xif66x
+Name: BarCraft
+Icon: https://xif66x.xyz/assets/barcraft/icon.png
+Depiction: https://xif66x.xyz/depictions/barcraft/
+SileoDepiction: https://xif66x.xyz/depictions/barcraft/depiction.json
+Header: https://xif66x.xyz/assets/barcraft/header.jpg
+
+Package: com.barcraft.tweak
+Version: 0.5.0
+Architecture: iphoneos-arm64
+Maintainer: xif66x
+Installed-Size: 1160
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.barcraft.tweak_0.5.0_iphoneos-arm64.deb
+Size: 302878
+MD5sum: 60e0202a2fcded30a8d6f21371645bbf
+SHA1: b55a636d1db49506a2fca4324a4f5ed845ed9cd0
+SHA256: 8ea5291f4e9327a706b5d4ae0a34ad9a5ebe5c01370c8461ce07b97cfc208921
+Section: Tweaks
+Description: ترتيب عناصر شريط الحالة واستبدال أيقوناته. Reorder status bar items and replace their icons.
+Author: xif66x
+Name: BarCraft
+Icon: https://xif66x.xyz/assets/barcraft/icon.png
+Depiction: https://xif66x.xyz/depictions/barcraft/
+SileoDepiction: https://xif66x.xyz/depictions/barcraft/depiction.json
+Header: https://xif66x.xyz/assets/barcraft/header.jpg
+
 Package: com.xif66x.andm
 Version: 2.0
 Architecture: iphoneos-arm64e
@@ -60,26 +100,6 @@ Header: https://xif66x.xyz/assets/andm/header.jpg
 
 Package: com.xif66x.brows
 Version: 1.1.0
-Architecture: iphoneos-arm
-Maintainer: xif66x
-Installed-Size: 184
-Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: ./debs/com.xif66x.brows_1.1.0_iphoneos-arm.deb
-Size: 45268
-MD5sum: 5f488a2e32df38cb5017c797a1cdffad
-SHA1: df8a539cb4802cffe598189eca73846b6b80041d
-SHA256: 2f503ca58e6a0f567c730199a8715d64c84473d7be6b874ddb7654a4fff1041a
-Section: Tweaks
-Description: إخفاء الإعلانات، إيقاف التعدين المخفي، وإرجاع تحميل مقاطع اليوتيوب لتطبيق Browser.
-Author: xif66x
-Name: BrowsPlus
-Icon: https://xif66x.xyz/assets/browsplus/icon.png
-Depiction: https://xif66x.xyz/depictions/browsplus/
-SileoDepiction: https://xif66x.xyz/depictions/browsplus/depiction.json
-Header: https://xif66x.xyz/assets/browsplus/header.jpg
-
-Package: com.xif66x.brows
-Version: 1.1.0
 Architecture: iphoneos-arm64
 Maintainer: xif66x
 Installed-Size: 184
@@ -98,25 +118,25 @@ Depiction: https://xif66x.xyz/depictions/browsplus/
 SileoDepiction: https://xif66x.xyz/depictions/browsplus/depiction.json
 Header: https://xif66x.xyz/assets/browsplus/header.jpg
 
-Package: com.xif66x.instaarabic
-Version: 5.0.0
-Architecture: iphoneos-arm64e
-Maintainer: yousef alhadidi
-Installed-Size: 352
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/instaarabicRootHaide.deb
-Size: 106280
-MD5sum: e42e543d0e7bc24ca7a28a0a7153d7dd
-SHA1: ec8c2158244587caa1b9a4a10ed11bf0668a5319
-SHA256: c83d25d42e2f7b4ebd4ebb15c6de1ee91b16cd23701e9742eb5adb634c703eeb
+Package: com.xif66x.brows
+Version: 1.1.0
+Architecture: iphoneos-arm
+Maintainer: xif66x
+Installed-Size: 184
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./debs/com.xif66x.brows_1.1.0_iphoneos-arm.deb
+Size: 45268
+MD5sum: 5f488a2e32df38cb5017c797a1cdffad
+SHA1: df8a539cb4802cffe598189eca73846b6b80041d
+SHA256: 2f503ca58e6a0f567c730199a8715d64c84473d7be6b874ddb7654a4fff1041a
 Section: Tweaks
-Description: تعريب تطبيق انستجرام((@.@)
+Description: إخفاء الإعلانات، إيقاف التعدين المخفي، وإرجاع تحميل مقاطع اليوتيوب لتطبيق Browser.
 Author: xif66x
-Name: instaArabic
-Icon: https://xif66x.xyz/assets/instaarabic/icon.png
-Depiction: https://xif66x.xyz/depictions/instaarabic/
-SileoDepiction: https://xif66x.xyz/depictions/instaarabic/depiction.json
-Header: https://xif66x.xyz/assets/instaarabic/header.jpg
+Name: BrowsPlus
+Icon: https://xif66x.xyz/assets/browsplus/icon.png
+Depiction: https://xif66x.xyz/depictions/browsplus/
+SileoDepiction: https://xif66x.xyz/depictions/browsplus/depiction.json
+Header: https://xif66x.xyz/assets/browsplus/header.jpg
 
 Package: com.xif66x.instaarabic
 Version: 5.0.0
@@ -138,26 +158,25 @@ Depiction: https://xif66x.xyz/depictions/instaarabic/
 SileoDepiction: https://xif66x.xyz/depictions/instaarabic/depiction.json
 Header: https://xif66x.xyz/assets/instaarabic/header.jpg
 
-Package: com.xif66x.rassam
-Version: 1.0.0
-Architecture: iphoneos-arm64
-Maintainer: Yousef Alhadidi
-Installed-Size: 308
-Depends: firmware (>= 14.0)
-Filename: ./debs/com.xif66x.rassam_1.0.0_iphoneos-arm64.deb
-Size: 103872
-MD5sum: 674e0d0aa5ca0a8ba6863a97c30b71c7
-SHA1: 4b4aed181ef86b764755c5347e6c28c320d8961d
-SHA256: 44f400c289cea9eb213b0cd2c4fca035413630712bbe94ad684dc1ed1c7f8a92
-Section: Utilities
-Homepage: https://instagram.com/xif66x
-Description: صانع ثيمات الأيقونات للجيلبريك - اختر أي تطبيق، حط له صورة أو نص بألوانك، وطلّع ثيم deb جاهز لـ SnowBoard و Anemone.
-Author: Yousef Alhadidi
-Name: رسّام (Rassam)
-Icon: https://xif66x.xyz/assets/rassam/icon.png
-Depiction: https://xif66x.xyz/depictions/rassam/
-SileoDepiction: https://xif66x.xyz/depictions/rassam/depiction.json
-Header: https://xif66x.xyz/assets/rassam/header.jpg
+Package: com.xif66x.instaarabic
+Version: 5.0.0
+Architecture: iphoneos-arm64e
+Maintainer: yousef alhadidi
+Installed-Size: 352
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: ./debs/instaarabicRootHaide.deb
+Size: 106280
+MD5sum: e42e543d0e7bc24ca7a28a0a7153d7dd
+SHA1: ec8c2158244587caa1b9a4a10ed11bf0668a5319
+SHA256: c83d25d42e2f7b4ebd4ebb15c6de1ee91b16cd23701e9742eb5adb634c703eeb
+Section: Tweaks
+Description: تعريب تطبيق انستجرام((@.@)
+Author: xif66x
+Name: instaArabic
+Icon: https://xif66x.xyz/assets/instaarabic/icon.png
+Depiction: https://xif66x.xyz/depictions/instaarabic/
+SileoDepiction: https://xif66x.xyz/depictions/instaarabic/depiction.json
+Header: https://xif66x.xyz/assets/instaarabic/header.jpg
 
 Package: com.xif66x.rassam
 Version: 1.0.0
@@ -180,27 +199,26 @@ Depiction: https://xif66x.xyz/depictions/rassam/
 SileoDepiction: https://xif66x.xyz/depictions/rassam/depiction.json
 Header: https://xif66x.xyz/assets/rassam/header.jpg
 
-Package: com.xif66x.subdate
-Version: 1.4.1
+Package: com.xif66x.rassam
+Version: 1.0.0
 Architecture: iphoneos-arm64
-Maintainer: xif66x
-Installed-Size: 380
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Conflicts: com.lockdate.tweak
-Replaces: com.lockdate.tweak
-Filename: ./debs/com.xif66x.subdate_1.4.1_iphoneos-arm64.deb
-Size: 31890
-MD5sum: 8329bcff248874e4028c702a4ab47eff
-SHA1: 2082f76e05fef025e7544cab941de284e0bd700a
-SHA256: d1b03f53fa378cb7e142fb0600b003831e88eb9fee2d6730160ff7914c1f3c6e
-Section: Tweaks
-Description: Shows a Gregorian or Hijri date under the status bar clock, with a custom format (weekday, day, month, year).
-Author: xif66x
-Name: SubDate
-Icon: https://xif66x.xyz/assets/subdate/icon.png
-Depiction: https://xif66x.xyz/depictions/subdate/
-SileoDepiction: https://xif66x.xyz/depictions/subdate/depiction.json
-Header: https://xif66x.xyz/assets/subdate/header.jpg
+Maintainer: Yousef Alhadidi
+Installed-Size: 308
+Depends: firmware (>= 14.0)
+Filename: ./debs/com.xif66x.rassam_1.0.0_iphoneos-arm64.deb
+Size: 103872
+MD5sum: 674e0d0aa5ca0a8ba6863a97c30b71c7
+SHA1: 4b4aed181ef86b764755c5347e6c28c320d8961d
+SHA256: 44f400c289cea9eb213b0cd2c4fca035413630712bbe94ad684dc1ed1c7f8a92
+Section: Utilities
+Homepage: https://instagram.com/xif66x
+Description: صانع ثيمات الأيقونات للجيلبريك - اختر أي تطبيق، حط له صورة أو نص بألوانك، وطلّع ثيم deb جاهز لـ SnowBoard و Anemone.
+Author: Yousef Alhadidi
+Name: رسّام (Rassam)
+Icon: https://xif66x.xyz/assets/rassam/icon.png
+Depiction: https://xif66x.xyz/depictions/rassam/
+SileoDepiction: https://xif66x.xyz/depictions/rassam/depiction.json
+Header: https://xif66x.xyz/assets/rassam/header.jpg
 
 Package: com.xif66x.subdate
 Version: 1.4.1
@@ -215,6 +233,28 @@ Size: 30040
 MD5sum: c3688096807ff26e03533bc32dc3c49c
 SHA1: e9cd7193e9e59a96f8048e72b22e568070fb653c
 SHA256: 86a579ecad5978b1396ba0acbcb3480478e6dae16321402ac862a922c15eb244
+Section: Tweaks
+Description: Shows a Gregorian or Hijri date under the status bar clock, with a custom format (weekday, day, month, year).
+Author: xif66x
+Name: SubDate
+Icon: https://xif66x.xyz/assets/subdate/icon.png
+Depiction: https://xif66x.xyz/depictions/subdate/
+SileoDepiction: https://xif66x.xyz/depictions/subdate/depiction.json
+Header: https://xif66x.xyz/assets/subdate/header.jpg
+
+Package: com.xif66x.subdate
+Version: 1.4.1
+Architecture: iphoneos-arm64
+Maintainer: xif66x
+Installed-Size: 380
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Conflicts: com.lockdate.tweak
+Replaces: com.lockdate.tweak
+Filename: ./debs/com.xif66x.subdate_1.4.1_iphoneos-arm64.deb
+Size: 31890
+MD5sum: 8329bcff248874e4028c702a4ab47eff
+SHA1: 2082f76e05fef025e7544cab941de284e0bd700a
+SHA256: d1b03f53fa378cb7e142fb0600b003831e88eb9fee2d6730160ff7914c1f3c6e
 Section: Tweaks
 Description: Shows a Gregorian or Hijri date under the status bar clock, with a custom format (weekday, day, month, year).
 Author: xif66x
@@ -266,15 +306,15 @@ Header: https://xif66x.xyz/assets/xif66xac/header.jpg
 
 Package: com.xif66x.xif66xtk
 Version: 2.0
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm64
 Maintainer: yousef insta xif66x
-Installed-Size: 288
+Installed-Size: 176
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/com.xif66x.xif66xtk_2.0_iphoneos-arm64e.deb
-Size: 96548
-MD5sum: 28c43f158082bfc7b11bd9449ad3acb5
-SHA1: 873c1c61ef29f35f0f3a5d50f9dbb5f53c0ac107
-SHA256: 8bea6184a193832d40b49d34564768ab6a5664f60f54e61f9a82e71d1ffe7147
+Filename: ./debs/xif66xtkRootls.deb
+Size: 90304
+MD5sum: 7ea887df4cbe1c5cfabb2dbf750d69ed
+SHA1: af7bc7de5ae2afb8a37ddddea5f5e48ec867b947
+SHA256: cc1b653b5ea82ebdbea76c470fb0628e46b347551923341d164257336e65eb70
 Section: Tweaks
 Description: إضافة مميزات لتطبيق التيك توك
 Author: yousef
@@ -286,15 +326,15 @@ Header: https://xif66x.xyz/assets/xif66xtk/header.jpg
 
 Package: com.xif66x.xif66xtk
 Version: 2.0
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm64e
 Maintainer: yousef insta xif66x
-Installed-Size: 176
+Installed-Size: 288
 Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/xif66xtkRootls.deb
-Size: 90304
-MD5sum: 7ea887df4cbe1c5cfabb2dbf750d69ed
-SHA1: af7bc7de5ae2afb8a37ddddea5f5e48ec867b947
-SHA256: cc1b653b5ea82ebdbea76c470fb0628e46b347551923341d164257336e65eb70
+Filename: ./debs/com.xif66x.xif66xtk_2.0_iphoneos-arm64e.deb
+Size: 96548
+MD5sum: 28c43f158082bfc7b11bd9449ad3acb5
+SHA1: 873c1c61ef29f35f0f3a5d50f9dbb5f53c0ac107
+SHA256: 8bea6184a193832d40b49d34564768ab6a5664f60f54e61f9a82e71d1ffe7147
 Section: Tweaks
 Description: إضافة مميزات لتطبيق التيك توك
 Author: yousef
