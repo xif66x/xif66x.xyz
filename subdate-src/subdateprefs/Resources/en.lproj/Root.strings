@@ -25,3 +25,9 @@
 "HIJRI_FIX_FOOTER" = "If the Hijri date is a day early or late, adjust it here (−2 to +2).";
 "FONT_SIZE" = "Date font size";
 "NOTHING" = "(nothing selected)";
+"STATUS" = "Status (for troubleshooting)";
+"ST_NOT_LOADED" = "Not loaded in SpringBoard yet. Do a respring.";
+"ST_LOADED" = "Running in SpringBoard since";
+"ST_FOUND" = "Clock found";
+"ST_NOT_FOUND" = "Clock not found yet";
+"ST_SEEN" = "Status bar texts seen";
