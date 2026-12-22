@@ -1,7 +1,7 @@
 #import <UIKit/UIKit.h>
 #import <objc/runtime.h>
-#include <roothide.h>
 #import "LDFormatter.h"
+#include <roothide.h>
 
 @interface UIWindow (SDPrivate)
 + (NSArray *)allWindowsIncludingInternalWindows:(BOOL)internal onlyVisibleWindows:(BOOL)visible;
@@ -12,23 +12,6 @@ static NSHashTable *gTimeViews = nil;
 static BOOL gApplying = NO;
 static BOOL gIsSB = NO;
 static const void *kLDTimeText = &kLDTimeText;
-
-// ---- diagnostics (SpringBoard only, shown in the settings page) ----
-static NSMutableDictionary *gDiag = nil;
-static NSMutableArray *gSeen = nil;
-static void LDDiagWrite(void) {
-    if (!gIsSB || !gDiag) return;
-    gDiag[@"updated"] = [NSDate date];
-    gDiag[@"seen"] = [gSeen copy] ?: @[];
-    [gDiag writeToFile:jbroot(@"/var/mobile/Library/Preferences/com.xif66x.subdate.status.plist") atomically:YES];
-}
-static void LDDiagSeen(UILabel *l, NSString *text) {
-    if (!gIsSB || !text.length) return;
-    NSString *line = [NSString stringWithFormat:@"%@: %@", NSStringFromClass([l class]), [text stringByReplacingOccurrencesOfString:@"\n" withString:@" / "]];
-    if ([gSeen containsObject:line]) return;
-    [gSeen insertObject:line atIndex:0];
-    while (gSeen.count > 8) [gSeen removeLastObject];
-}
 
 static BOOL LDEnabled(void) { return [LDPref(gPrefs, @"enabled", @YES) boolValue]; }
 static CGFloat LDFontSize(void) { return [LDPref(gPrefs, @"fontSize", @11) doubleValue]; }
@@ -83,11 +66,6 @@ static void LDApply(UILabel *label) {
     [label invalidateIntrinsicContentSize];
     [label setNeedsLayout];
     [label.superview setNeedsLayout];
-    if (gIsSB) {
-        gDiag[@"clockFound"] = @YES;
-        gDiag[@"clockClass"] = NSStringFromClass([label class]);
-        gDiag[@"lastDate"] = date ?: @"";
-    }
 }
 
 // Called whenever any label's text changes.
@@ -111,7 +89,6 @@ static void LDScanView(UIView *v, BOOL inBar, int depth) {
     if (bar && [v isKindOfClass:[UILabel class]]) {
         UILabel *l = (UILabel *)v;
         NSString *t = objc_getAssociatedObject(l, kLDTimeText) ?: l.text;
-        LDDiagSeen(l, l.text);
         if (objc_getAssociatedObject(l, kLDTimeText)) LDApply(l);
         else if (LDLooksLikeTime(t) && LDIsStatusBarLabel(l)) LDCheck(l, t);
     }
@@ -128,7 +105,6 @@ static void LDScanAll(void) {
     if (!wins) wins = [UIApplication sharedApplication].windows;
 #pragma clang diagnostic pop
     for (UIWindow *w in wins) LDScanView(w, NO, 0);
-    if (gIsSB) { gDiag[@"windows"] = @(wins.count); LDDiagWrite(); }
 }
 
 static void LDRefreshAll(void) {
@@ -138,7 +114,11 @@ static void LDRefreshAll(void) {
 
 static void LDPrefsChanged(CFNotificationCenterRef c, void *o, CFStringRef n, const void *obj, CFDictionaryRef u) {
     dispatch_async(dispatch_get_main_queue(), ^{
-        if (gIsSB) LDSyncSharedFile();
+        if (gIsSB) {
+            LDSyncSharedFile();
+            // Remove the status file left by 1.4.0.
+            [[NSFileManager defaultManager] removeItemAtPath:jbroot(@"/var/mobile/Library/Preferences/com.xif66x.subdate.status.plist") error:nil];
+        }
         gPrefs = LDReadPrefs();
         LDRefreshAll();
     });
@@ -169,16 +149,11 @@ static void LDPrefsChanged(CFNotificationCenterRef c, void *o, CFStringRef n, co
     @autoreleasepool {
         gIsSB = [[NSBundle mainBundle].bundleIdentifier isEqualToString:@"com.apple.springboard"];
         gTimeViews = [NSHashTable weakObjectsHashTable];
-        if (gIsSB) {
-            gDiag = [NSMutableDictionary dictionaryWithDictionary:@{ @"loaded": [NSDate date], @"clockFound": @NO }];
-            gSeen = [NSMutableArray array];
-            LDSyncSharedFile();
-        }
+        if (gIsSB) LDSyncSharedFile();
         gPrefs = LDReadPrefs();
         CFNotificationCenterAddObserver(CFNotificationCenterGetDarwinNotifyCenter(), NULL, LDPrefsChanged,
             CFSTR(LD_NOTIFY), NULL, CFNotificationSuspensionBehaviorDeliverImmediately);
         %init;
-        if (gIsSB) LDDiagWrite();
 
         NSNotificationCenter *nc = [NSNotificationCenter defaultCenter];
         [nc addObserverForName:UIApplicationSignificantTimeChangeNotification object:nil queue:[NSOperationQueue mainQueue]

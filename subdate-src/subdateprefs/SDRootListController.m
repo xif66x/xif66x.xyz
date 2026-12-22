@@ -2,7 +2,6 @@
 #import <Preferences/PSSpecifier.h>
 #import "SDRootListController.h"
 #import "LDFormatter.h"
-#include <roothide.h>
 
 @implementation SDRootListController
 
@@ -51,32 +50,7 @@
     });
 }
 
-- (void)updateStatus {
-    PSSpecifier *group = [self specifierForID:@"statusGroup"];
-    if (!group) return;
-    NSDictionary *d = [NSDictionary dictionaryWithContentsOfFile:jbroot(@"/var/mobile/Library/Preferences/com.xif66x.subdate.status.plist")];
-    NSMutableArray *lines = [NSMutableArray array];
-    NSDateFormatter *f = [NSDateFormatter new];
-    f.dateStyle = NSDateFormatterShortStyle; f.timeStyle = NSDateFormatterMediumStyle;
-    if (!d) {
-        [lines addObject:[self L:@"ST_NOT_LOADED"]];
-    } else {
-        if (d[@"loaded"]) [lines addObject:[NSString stringWithFormat:@"%@ %@", [self L:@"ST_LOADED"], [f stringFromDate:d[@"loaded"]]]];
-        if ([d[@"clockFound"] boolValue]) [lines addObject:[NSString stringWithFormat:@"✅ %@: %@ → %@", [self L:@"ST_FOUND"], d[@"clockClass"] ?: @"?", d[@"lastDate"] ?: @""]];
-        else [lines addObject:[NSString stringWithFormat:@"❌ %@", [self L:@"ST_NOT_FOUND"]]];
-        [lines addObject:[NSString stringWithFormat:@"windows: %@ · updated %@", d[@"windows"] ?: @"?", d[@"updated"] ? [f stringFromDate:d[@"updated"]] : @"?"]];
-        NSArray *seen = d[@"seen"];
-        if (seen.count) {
-            [lines addObject:[self L:@"ST_SEEN"]];
-            for (NSString *x in seen) [lines addObject:[@"• " stringByAppendingString:x]];
-        }
-    }
-    [group setProperty:[lines componentsJoinedByString:@"\n"] forKey:@"footerText"];
-    [self reloadSpecifier:group animated:NO];
-}
-
 - (void)updatePreview {
-    [self updateStatus];
     PSSpecifier *group = [self specifierForID:@"previewGroup"];
     if (!group) return;
     LDSyncSharedFile();

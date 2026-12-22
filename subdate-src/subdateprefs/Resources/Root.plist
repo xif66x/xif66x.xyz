@@ -330,17 +330,7 @@
 			<key>cell</key>
 			<string>PSGroupCell</string>
 			<key>footerText</key>
-			<string> </string>
-			<key>id</key>
-			<string>statusGroup</string>
-			<key>label</key>
-			<string>STATUS</string>
-		</dict>
-		<dict>
-			<key>cell</key>
-			<string>PSGroupCell</string>
-			<key>footerText</key>
-			<string>SubDate 1.4.0 · xif66x</string>
+			<string>SubDate 1.4.1 · xif66x</string>
 		</dict>
 	</array>
 	<key>title</key>

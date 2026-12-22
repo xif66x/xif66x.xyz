@@ -1,6 +1,6 @@
 Package: com.xif66x.subdate
 Name: SubDate
-Version: 1.4.0
+Version: 1.4.1
 Architecture: iphoneos-arm
 Description: Shows a Gregorian or Hijri date under the status bar clock, with a custom format (weekday, day, month, year).
 Maintainer: xif66x
