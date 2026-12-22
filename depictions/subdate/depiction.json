@@ -89,7 +89,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Version · الإصدار",
-     "text": "1.4.0"
+     "text": "1.4.1"
     },
     {
      "class": "DepictionTableTextView",
@@ -99,7 +99,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Size · الحجم",
-     "text": "22 KB"
+     "text": "31 KB"
     },
     {
      "class": "DepictionTableTextView",

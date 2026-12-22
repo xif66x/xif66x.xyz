@@ -181,18 +181,18 @@ SileoDepiction: https://xif66x.xyz/depictions/rassam/depiction.json
 Header: https://xif66x.xyz/assets/rassam/header.jpg
 
 Package: com.xif66x.subdate
-Version: 1.4.0
-Architecture: iphoneos-arm64e
+Version: 1.4.1
+Architecture: iphoneos-arm64
 Maintainer: xif66x
-Installed-Size: 364
+Installed-Size: 380
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Conflicts: com.lockdate.tweak
 Replaces: com.lockdate.tweak
-Filename: ./debs/com.xif66x.subdate_1.4.0_iphoneos-arm64e.deb
-Size: 21460
-MD5sum: aa919def8dc0cc245178f8fcb5c26cc2
-SHA1: da5262b3203e209c91667789cd9ae39a915d26aa
-SHA256: 03bd18ef32af70c921d1d2d223ff21da1111a5ada08a11f4017fb4b77678d0dd
+Filename: ./debs/com.xif66x.subdate_1.4.1_iphoneos-arm64.deb
+Size: 31890
+MD5sum: 8329bcff248874e4028c702a4ab47eff
+SHA1: 2082f76e05fef025e7544cab941de284e0bd700a
+SHA256: d1b03f53fa378cb7e142fb0600b003831e88eb9fee2d6730160ff7914c1f3c6e
 Section: Tweaks
 Description: Shows a Gregorian or Hijri date under the status bar clock, with a custom format (weekday, day, month, year).
 Author: xif66x
@@ -203,18 +203,18 @@ SileoDepiction: https://xif66x.xyz/depictions/subdate/depiction.json
 Header: https://xif66x.xyz/assets/subdate/header.jpg
 
 Package: com.xif66x.subdate
-Version: 1.4.0
-Architecture: iphoneos-arm64
+Version: 1.4.1
+Architecture: iphoneos-arm64e
 Maintainer: xif66x
-Installed-Size: 364
+Installed-Size: 380
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Conflicts: com.lockdate.tweak
 Replaces: com.lockdate.tweak
-Filename: ./debs/com.xif66x.subdate_1.4.0_iphoneos-arm64.deb
-Size: 23014
-MD5sum: 3ec8e755ce0e462099ce1beb220cbb88
-SHA1: e279f0295f0876e31a9be0ddfe029e15ef71af2b
-SHA256: 8be0b9f233ed93320850faf887547228deaf2cb985d2b645db0e04c1d3f201ca
+Filename: ./debs/com.xif66x.subdate_1.4.1_iphoneos-arm64e.deb
+Size: 30040
+MD5sum: c3688096807ff26e03533bc32dc3c49c
+SHA1: e9cd7193e9e59a96f8048e72b22e568070fb653c
+SHA256: 86a579ecad5978b1396ba0acbcb3480478e6dae16321402ac862a922c15eb244
 Section: Tweaks
 Description: Shows a Gregorian or Hijri date under the status bar clock, with a custom format (weekday, day, month, year).
 Author: xif66x
