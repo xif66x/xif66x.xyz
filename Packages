@@ -1,5 +1,25 @@
 Package: com.barcraft.tweak
 Version: 0.5.0
+Architecture: iphoneos-arm64e
+Maintainer: xif66x
+Installed-Size: 1160
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.barcraft.tweak_0.5.0_iphoneos-arm64e.deb
+Size: 301328
+MD5sum: 3500960643eed408129f86fc077d47ce
+SHA1: 4e624347b58223b8c3c6aca21665d6d54051055a
+SHA256: a3cc175444cbadb50f7eea49edd418a6ee3d9b3d25a5e93c043143afa8138fe2
+Section: Tweaks
+Description: ترتيب عناصر شريط الحالة واستبدال أيقوناته. Reorder status bar items and replace their icons.
+Author: xif66x
+Name: BarCraft
+Icon: https://xif66x.xyz/assets/barcraft/icon.png
+Depiction: https://xif66x.xyz/depictions/barcraft/
+SileoDepiction: https://xif66x.xyz/depictions/barcraft/depiction.json
+Header: https://xif66x.xyz/assets/barcraft/header.jpg
+
+Package: com.barcraft.tweak
+Version: 0.5.0
 Architecture: iphoneos-arm
 Maintainer: xif66x
 Installed-Size: 1160
