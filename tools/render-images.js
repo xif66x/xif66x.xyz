@@ -1,7 +1,8 @@
 // Generates the icon, header, featured banner and preview screenshots for
 // every tool in tools/tools.json.  Run locally (not in CI):
 //   SRC=/path/to/extracted/images node tools/render-images.js
-// SRC holds images pulled out of the debs (centra/, mirage/, rassam.png).
+// SRC holds images pulled out of the debs (centra/, mirage/, rassam.png,
+// barcraft/ = Library/BarCraft).
 // Your own real screenshots go in assets/<slug>/screenshots/ and are kept:
 // this script only (re)writes the files whose names start with "zz-".
 const { chromium } = require('playwright');
@@ -28,6 +29,7 @@ const GLYPHS = {
   ain: '<text x="50" y="70" text-anchor="middle" font-family="Cairo" font-weight="800" font-size="62" fill="#fff">ع</text>',
   shield: '<path d="M50 18 L76 28 V50 C76 66 64 78 50 84 C36 78 24 66 24 50 V28 Z" fill="#fff"/><path d="M38 50 L47 59 L63 41" stroke="currentColor" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>',
   calendar: '<rect x="20" y="26" width="60" height="54" rx="9" fill="#fff"/><rect x="20" y="26" width="60" height="16" rx="8" fill="currentColor" opacity=".35"/><path d="M36 18 V32 M64 18 V32" stroke="#fff" stroke-width="7" stroke-linecap="round"/><text x="50" y="72" text-anchor="middle" font-family="Space Grotesk" font-weight="700" font-size="28" fill="currentColor">21</text>',
+  sliders: '<rect x="8" y="24" width="84" height="30" rx="15" fill="#fff"/><g fill="currentColor"><rect x="20" y="39" width="5" height="7" rx="2"/><rect x="28" y="35" width="5" height="11" rx="2"/><rect x="36" y="31" width="5" height="15" rx="2"/><rect x="54" y="32" width="22" height="14" rx="4"/><rect x="78" y="36.5" width="3" height="5" rx="1.5"/></g><path d="M12 74 H88" stroke="#fff" stroke-opacity=".45" stroke-width="7" stroke-linecap="round"/><path d="M12 74 H58" stroke="#fff" stroke-width="7" stroke-linecap="round"/><circle cx="60" cy="74" r="11" fill="#fff"/>',
   keypad: [0, 1, 2].map(r => [0, 1, 2].map(c => `<circle cx="${30 + c * 20}" cy="${26 + r * 20}" r="7" fill="${r === 1 && c === 1 ? '#ffd166' : '#fff'}"/>`).join('')).join('') + '<circle cx="50" cy="86" r="7" fill="#fff"/>',
 };
 
@@ -117,6 +119,24 @@ function subdateShot() {
 </div>`);
 }
 
+function barcraftShot() {
+  const img = (pack, f, h) => `<img src="${fileUrl(path.join(SRC, 'barcraft', pack, f + '.png'))}" style="height:${h}px;filter:invert(1);display:block">`;
+  const packs = ['Blocks', 'Ring', 'Hearts', 'Dots', 'Slim'];
+  const bar = (pack) => `<div style="position:relative;height:62px;background:rgba(17,19,28,.85);border:1px solid rgba(255,255,255,.1);border-radius:22px;display:flex;align-items:center;justify-content:space-between;padding:0 22px">
+    <div style="text-align:center"><div class="en" style="font-size:18px;font-weight:700;line-height:1.1">9:41</div><div class="en" style="font-size:10.5px;font-weight:700;color:#dfe3f0">Tue 22 Dec</div></div>
+    <div class="en" style="font-size:12px;color:#9c9eaf">${pack}</div>
+    <div style="display:flex;gap:8px;align-items:center">${img(pack, 'cellular_3', 15)}${img(pack, 'wifi_3', 15)}${img(pack, 'battery_70', 16)}</div></div>`;
+  const slider = (ar, en, at) => `<div style="padding:9px 16px"><div style="display:flex;justify-content:space-between;font-size:13.5px"><span class="en">${en}</span><span style="color:#9c9eaf">${ar}</span></div>
+    <div style="height:4px;border-radius:9px;background:#3a3c48;margin:11px 0 7px;position:relative"><div style="width:${at}%;height:4px;border-radius:9px;background:#22c55e"></div><div style="position:absolute;left:${at}%;top:-8px;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:#fff"></div></div></div>`;
+  return page(`<div class="orb" style="width:80%;height:40%;top:-15%;right:-10%;background:#22c55e;opacity:.35"></div>
+<div style="position:absolute;inset:0;padding:44px 20px 18px;display:flex;flex-direction:column;gap:10px">
+  <div style="text-align:center;font-size:22px;font-weight:800;margin-bottom:4px">كل أيقونة بالشكل والمكان اللي تبغاه</div>
+  ${packs.map(bar).join('')}
+  <div style="background:rgba(28,30,40,.9);border-radius:16px;padding:4px 0;margin-top:4px">${slider('يمين / يسار', 'Left / Right', 64)}${slider('الحجم', 'Size', 45)}${slider('المسافة حولها', 'Space around', 28)}</div>
+  <div style="color:#9c9eaf;font-size:12px;text-align:center;margin-top:auto">صورة توضيحية · Illustration</div>
+</div>`);
+}
+
 function centraShot() {
   const rows = [['gesture', 'مكان الفتح', 'Gesture'], ['modules', 'الأزرار والأيقونات', 'Modules & Icons'], ['background', 'الخلفية', 'Background'], ['notifications', 'الإشعارات', 'Notifications'], ['themes', 'الثيمات', 'Themes'], ['developer', 'المطور', 'Developer']];
   return page(`<div class="orb" style="width:80%;height:40%;top:-15%;right:-10%;background:#8b5cf6;opacity:.35"></div>
@@ -154,6 +174,7 @@ function centraShot() {
     const ss = path.join(dir, 'screenshots');
     if (slug === 'mirage') await shot(mirageShot(), path.join(ss, 'zz-1-keypad.jpg'), 390, 693, 2);
     if (slug === 'subdate') await shot(subdateShot(), path.join(ss, 'zz-1-statusbar.jpg'), 390, 693, 2);
+    if (slug === 'barcraft') await shot(barcraftShot(), path.join(ss, 'zz-1-shapes.jpg'), 390, 693, 2);
     if (slug === 'centra') await shot(centraShot(), path.join(ss, 'zz-1-settings.jpg'), 390, 693, 2);
     await shot(featureShot(slug, t, 'ar'), path.join(ss, 'zz-2-features-ar.jpg'), 390, 693, 2);
     await shot(featureShot(slug, t, 'en'), path.join(ss, 'zz-3-features-en.jpg'), 390, 693, 2);

@@ -165,6 +165,21 @@
       },
       "ios_min": "15.0",
       "devices": {"ar": "iPhone X وأحدث", "en": "iPhone X and newer"}
+    },
+    "barcraft": {
+      "package": "com.barcraft.tweak",
+      "name": "BarCraft",
+      "tint": "#22c55e",
+      "glyph": "sliders",
+      "target": {"ar": "شريط الحالة", "en": "Status bar"},
+      "tagline": {"ar": "شريط الحالة على كيفك", "en": "Your status bar, your way"},
+      "about": {"ar": "غيّر شكل أيقونات شريط الحالة ومكانها وحجمها والمسافة حولها بالسحب، ورتبها يمين ويسار، وأضف التاريخ تحت الساعة ميلادي أو هجري.", "en": "Change the shape, position, size and spacing of status bar icons by dragging, arrange them left and right, and add a Gregorian or Hijri date under the clock."},
+      "features": {
+        "ar": ["5 أشكال للبطارية والشبكة والواي فاي", "خطوط للساعة وأيقونات بديلة للمنبه والموقع", "تحريك أي أيقونة وتكبيرها بالسحب", "مسافة حول الأيقونة تبتعد عنها الباقيات", "التغييرات مباشرة، والترتيب يحتاج ريسبرنق", "ترتيب العناصر يسار ويمين أو إخفاؤها", "تاريخ تحت الساعة: ميلادي أو هجري مع التصحيح", "أضف أيقوناتك الخاصة PNG"],
+        "en": ["5 shapes for battery, signal and Wi-Fi", "Clock fonts, other icons for alarm, location...", "Drag to move or resize any icon", "Space around an icon keeps others away", "Live changes, arranging needs a respring", "Arrange items left or right, or hide them", "Gregorian or Hijri date under the clock", "Add your own PNG icons"]
+      },
+      "ios_min": "14.0",
+      "devices": {"ar": "iPhone X وأحدث", "en": "iPhone X and newer"}
     }
   }
 }
