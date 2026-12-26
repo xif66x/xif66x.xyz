@@ -180,6 +180,24 @@
       },
       "ios_min": "14.0",
       "devices": {"ar": "iPhone X وأحدث", "en": "iPhone X and newer"}
+    },
+    "cloudx66": {
+      "package": "com.xif66x.cloudx66",
+      "name": "CloudX66",
+      "tint": "#0a84ff",
+      "glyph": "cloud",
+      "target": {"ar": "تطبيق Anime Cloud", "en": "Anime Cloud app"},
+      "tagline": {"ar": "حمّل الموسم كامل وتابع براحتك", "en": "Download whole seasons, watch your way"},
+      "about": {
+        "ar": "أداة لتطبيق Anime Cloud: حدد عدة حلقات وحمّلها دفعة وحدة داخل التطبيق أو عن طريق ANDM، وتابعها من مكتبة بدون نت، مع أدوات للمشغل. كل ميزة لها خصائصها وتشغيلها وإقفالها من إعدادات التطبيق.",
+        "en": "A tweak for the Anime Cloud app: pick several episodes and download them at once, inside the app or through ANDM, then watch them from an offline library with extra player tools. Every feature has its own switch and options in the app settings."
+      },
+      "features": {
+        "ar": ["تحميل عدة حلقات دفعة وحدة، داخل التطبيق أو عبر ANDM", "مكتبة للمشاهدة بدون نت مع قفل برمز", "«أكمل المشاهدة» في الصفحة الرئيسية", "تخطي المقدمة والسرعة والحلقة التالية", "إيماءات للصوت والسطوع والتسريع", "تحميل تلقائي لجديد المفضلة", "إحصائيات المشاهدة", "تنظيف تلقائي للحلقات القديمة"],
+        "en": ["Download many episodes at once, in the app or via ANDM", "Offline library with a passcode lock", "\"Continue watching\" on the home page", "Skip intro, speed and next episode", "Gestures for volume, brightness and speed", "Auto-download new episodes of your favorites", "Watch statistics", "Automatic cleanup of old episodes"]
+      },
+      "ios_min": "15.0",
+      "devices": {"ar": "iPhone و iPad", "en": "iPhone & iPad"}
     }
   }
 }
