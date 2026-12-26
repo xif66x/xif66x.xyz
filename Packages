@@ -328,6 +328,21 @@ Depiction: https://xif66x.xyz/depictions/subdate/
 SileoDepiction: https://xif66x.xyz/depictions/subdate/depiction.json
 Header: https://xif66x.xyz/assets/subdate/header.jpg
 
+Package: com.xif66x.theme.darkke
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: xif66x
+Filename: ./debs/com.xif66x.theme.darkke_1.0_iphoneos-arm64.deb
+Size: 83252
+MD5sum: bd3e5dc8f6798aa9ee1223088c80ebf9
+SHA1: 605a28ae17be1364480862505c918975a6a7262f
+SHA256: 1bb9efdfa1e54996bb94a1cd5025b4fa3a523b0143eddc7e821815c72e2ee64a
+Section: Themes
+Description: Icon theme (1 icons) made with رسّام
+Tag: purpose::extension, role::enduser
+Author: xif66x
+Name: darkke
+
 Package: com.xif66x.xif66xac
 Version: 0.0.2
 Architecture: iphoneos-arm64e
