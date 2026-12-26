@@ -9,6 +9,10 @@ and sileo-featured.json (the banners at the top of the repo in Sileo).
 Then adds Icon, Depiction, SileoDepiction and Header to each package in Packages,
 so run it right after dpkg-scanpackages and before compressing Packages.
 
+A package that has a deb but no entry in tools.json gets all of this from the deb itself
+(see auto_tools.py), under depictions/auto/ and assets/auto/. index.html gets a card for
+every tool it does not list yet, between the "auto" comments.
+
 Images live in assets/<slug>/: icon.png, header.jpg, banner.jpg and screenshots/.
 Any .png/.jpg you drop in screenshots/ shows up automatically (sorted by name).
 """
@@ -16,7 +20,10 @@ import html
 import json
 import os
 import re
+import shutil
 import subprocess
+
+import auto_tools
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = json.load(open(os.path.join(ROOT, "tools", "tools.json"), encoding="utf-8"))
@@ -70,7 +77,8 @@ def info_for(pkgs, pid):
     cur = [e for e in entries if e.get("Version") == latest]
     size = max(int(e.get("Size", 0)) for e in cur)
     return {"version": latest, "jailbreaks": jbs, "size_kb": round(size / 1024),
-            "section": cur[0].get("Section", ""), "depends": cur[0].get("Depends", "")}
+            "section": cur[0].get("Section", ""), "depends": cur[0].get("Depends", ""),
+            "deb": os.path.join(ROOT, cur[0]["Filename"])}
 
 
 def urls(slug):
@@ -99,23 +107,31 @@ def sileo_depiction(slug, t, info, u):
         details.append({"class": "DepictionScreenshotsView", "itemCornerRadius": 12,
                         "itemSize": "{160, 284.44}",
                         "screenshots": [{"url": s, "accessibilityText": t["name"]} for s in u["shots"]]})
+    if t.get("auto"):  # one description, in whatever language the deb has it
+        details += [{"class": "DepictionHeaderView", "title": f"{t['tagline']['ar']} · {t['tagline']['en']}"},
+                    {"class": "DepictionMarkdownView", "markdown": t["about"]["ar"], "useSpacing": True},
+                    {"class": "DepictionSeparatorView"}]
+    else:
+        details += [
+            {"class": "DepictionHeaderView", "title": "الشرح بالعربي"},
+            {"class": "DepictionMarkdownView", "markdown": md_ar, "useSpacing": True},
+            {"class": "DepictionSeparatorView"},
+            {"class": "DepictionHeaderView", "title": "English"},
+            {"class": "DepictionMarkdownView", "markdown": md_en, "useSpacing": True},
+            {"class": "DepictionSeparatorView"},
+        ]
     details += [
-        {"class": "DepictionHeaderView", "title": "الشرح بالعربي"},
-        {"class": "DepictionMarkdownView", "markdown": md_ar, "useSpacing": True},
-        {"class": "DepictionSeparatorView"},
-        {"class": "DepictionHeaderView", "title": "English"},
-        {"class": "DepictionMarkdownView", "markdown": md_en, "useSpacing": True},
-        {"class": "DepictionSeparatorView"},
         {"class": "DepictionHeaderView", "title": "التوافق · Compatibility"},
-        {"class": "DepictionTableTextView", "title": "iOS", "text": ios_text(t, "en")},
-        {"class": "DepictionTableTextView", "title": "Devices · الأجهزة", "text": t["devices"]["en"]},
-        {"class": "DepictionTableTextView", "title": "Jailbreak", "text": jb},
-        {"class": "DepictionTableTextView", "title": "Works on · يعمل على", "text": t["target"]["en"]},
-    ]
+        {"class": "DepictionTableTextView", "title": "iOS", "text": ios_text(t, "en")}]
+    if t.get("devices"):
+        details.append({"class": "DepictionTableTextView", "title": "Devices · الأجهزة", "text": t["devices"]["en"]})
+    details.append({"class": "DepictionTableTextView", "title": "Jailbreak", "text": jb})
+    if t.get("target"):
+        details.append({"class": "DepictionTableTextView", "title": "Works on · يعمل على", "text": t["target"]["en"]})
     info_tab = [
         {"class": "DepictionHeaderView", "title": "معلومات · Information"},
         {"class": "DepictionTableTextView", "title": "Version · الإصدار", "text": info["version"] if info else "-"},
-        {"class": "DepictionTableTextView", "title": "Developer · المطور", "text": DATA["author"]},
+        {"class": "DepictionTableTextView", "title": "Developer · المطور", "text": t.get("author", DATA["author"])},
         {"class": "DepictionTableTextView", "title": "Size · الحجم", "text": f"{info['size_kb']} KB" if info else "-"},
         {"class": "DepictionTableTextView", "title": "Section · القسم", "text": info["section"] if info else "-"},
         {"class": "DepictionSeparatorView"},
@@ -158,14 +174,11 @@ td:last-child{{text-align:left;color:var(--muted)}}
 <div class="wrap">
 <div class="top"><img src="{icon}" alt=""><div><h1>{name}</h1><p>{tagline_ar}</p><p class="en">{tagline_en}</p></div></div>
 {shots}
-<div class="card"><h2>الشرح</h2><p>{about_ar}</p><ul>{feat_ar}</ul></div>
-<div class="card en" dir="ltr"><h2>Description</h2><p>{about_en}</p><ul>{feat_en}</ul></div>
-<div class="card"><h2>التوافق · Compatibility</h2><table>
+<div class="card"><h2>الشرح</h2><p>{about_ar}</p>{feat_ar}</div>
+{card_en}<div class="card"><h2>التوافق · Compatibility</h2><table>
 <tr><td>iOS</td><td>{ios_ar}<br><span class="en">{ios_en}</span></td></tr>
-<tr><td>الأجهزة · Devices</td><td>{dev_ar} · <span class="en">{dev_en}</span></td></tr>
-<tr><td>الجيلبريك · Jailbreak</td><td>{jb}</td></tr>
-<tr><td>يعمل على · Works on</td><td>{target_ar} · <span class="en">{target_en}</span></td></tr>
-</table></div>
+{dev_row}<tr><td>الجيلبريك · Jailbreak</td><td>{jb}</td></tr>
+{target_row}</table></div>
 <div class="card"><h2>معلومات · Info</h2><table>
 <tr><td>الإصدار · Version</td><td class="en">{version}</td></tr>
 <tr><td>المطور · Developer</td><td class="en">{author}</td></tr>
@@ -180,15 +193,17 @@ def web_depiction(slug, t, info, u):
     e = html.escape
     li = lambda lang: "".join(f"<li>{e(f)}</li>" for f in t["features"][lang])
     shots = ('<div class="shots">' + "".join(f'<img src="{s}" alt="" loading="lazy">' for s in u["shots"]) + "</div>") if u["shots"] else ""
+    row = lambda title, v: f'<tr><td>{title}</td><td>{e(v["ar"])} · <span class="en">{e(v["en"])}</span></td></tr>\n' if v else ""
+    card_en = f'<div class="card en" dir="ltr"><h2>Description</h2><p>{e(t["about"]["en"])}</p><ul>{li("en")}</ul></div>\n'
     return WEB.format(
         name=e(t["name"]), tint=t["tint"], header=u["header"], icon=u["icon"], shots=shots,
         tagline_ar=e(t["tagline"]["ar"]), tagline_en=e(t["tagline"]["en"]),
-        about_ar=e(t["about"]["ar"]), about_en=e(t["about"]["en"]), feat_ar=li("ar"), feat_en=li("en"),
+        about_ar=e(t["about"]["ar"]).replace("\n", "<br>"), feat_ar=f"<ul>{li('ar')}</ul>" if t["features"]["ar"] else "",
+        card_en="" if t.get("auto") else card_en,
         ios_ar=e(ios_text(t, "ar")), ios_en=e(ios_text(t, "en")),
-        dev_ar=e(t["devices"]["ar"]), dev_en=e(t["devices"]["en"]),
+        dev_row=row("الأجهزة · Devices", t.get("devices")), target_row=row("يعمل على · Works on", t.get("target")),
         jb="".join(f'<span class="chip">{j}</span>' for j in (info["jailbreaks"] if info else [])),
-        target_ar=e(t["target"]["ar"]), target_en=e(t["target"]["en"]),
-        version=e(info["version"] if info else "-"), author=e(DATA["author"]),
+        version=e(info["version"] if info else "-"), author=e(t.get("author", DATA["author"])),
         size=f"{info['size_kb']} KB" if info else "-",
         insta=DATA["instagram"], twitter=DATA["twitter"], base=BASE)
 
@@ -206,11 +221,50 @@ def patch_packages(pkgs, by_pkg):
         f.write("\n\n".join(blocks) + "\n\n")
 
 
+AUTO_START, AUTO_END = "<!-- auto:start (written by tools/build.py) -->", "<!-- auto:end -->"
+
+
+def update_site(tools, pkgs):
+    """Adds a card to index.html for every published tool that has no hand-written one."""
+    path = os.path.join(ROOT, "index.html")
+    page = open(path, encoding="utf-8", newline="").read()
+    page = re.sub(re.escape(AUTO_START) + r".*?" + re.escape(AUTO_END) + r"\r?\n?", "", page, flags=re.S)
+    e, cards = html.escape, []
+    for slug, t in tools.items():
+        if f'href="/depictions/{slug}/"' in page or not info_for(pkgs, t["package"]):
+            continue
+        about = t["about"]["ar"].split("\n")[0]
+        cards.append(f'''<li><a href="/depictions/{slug}/">
+<img src="/assets/{slug}/icon.png" alt="" width="76" height="76" loading="lazy" decoding="async">
+<div>
+<h3><bdi>{e(t["name"])}</bdi></h3>
+<p class="tag">{e(t["tagline"]["ar"])}</p>
+<p dir="auto" style="text-align:right">{e(about)}</p>
+</div>
+</a></li>
+''')
+    if cards:
+        end = page.rfind("</ul>")
+        if end < 0:
+            print("warning: index.html has no list to add the new tools to")
+        else:
+            page = page[:end] + AUTO_START + "\n" + "".join(cards) + AUTO_END + "\n" + page[end:]
+    with open(path, "w", encoding="utf-8", newline="") as f:
+        f.write(page)
+
+
 def main():
     # Packages listed under "hidden" in tools.json stay in debs/ but are not offered in the source.
     pkgs = [p for p in read_packages() if dict(p).get("Package") not in DATA.get("hidden", [])]
+    tools = dict(DATA["tools"])
+    for folder in ("assets", "depictions"):  # rebuilt below, so nothing stays behind for a removed deb
+        shutil.rmtree(os.path.join(ROOT, folder, "auto"), ignore_errors=True)
+    known = {t["package"] for t in tools.values()}
+    for pid in sorted({dict(p)["Package"] for p in pkgs} - known):
+        slug, entry = auto_tools.describe(pid, info_for(pkgs, pid)["deb"], ROOT)
+        tools[slug] = entry
     by_pkg, banners = {}, []
-    for slug, t in DATA["tools"].items():
+    for slug, t in tools.items():
         info = info_for(pkgs, t["package"])
         u = urls(slug)
         d = os.path.join(ROOT, "depictions", slug)
@@ -229,7 +283,8 @@ def main():
                    "banners": banners}, f, ensure_ascii=False, indent=1)
     if pkgs:
         patch_packages(pkgs, by_pkg)
-    print(f"built {len(DATA['tools'])} depictions, patched {sum(1 for p in pkgs if dict(p).get('Package') in by_pkg)} package entries")
+    update_site(tools, pkgs)
+    print(f"built {len(tools)} depictions, patched {sum(1 for p in pkgs if dict(p).get('Package') in by_pkg)} package entries")
 
 
 if __name__ == "__main__":
