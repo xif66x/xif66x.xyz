@@ -56,6 +56,12 @@
    "title": "BarCraft",
    "package": "com.barcraft.tweak",
    "hideShadow": false
+  },
+  {
+   "url": "https://xif66x.xyz/assets/cloudx66/banner.jpg",
+   "title": "CloudX66",
+   "package": "com.xif66x.cloudx66",
+   "hideShadow": false
   }
  ]
 }
