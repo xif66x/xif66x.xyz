@@ -62,6 +62,12 @@
    "title": "CloudX66",
    "package": "com.xif66x.cloudx66",
    "hideShadow": false
+  },
+  {
+   "url": "https://xif66x.xyz/assets/auto/com.xif66x.theme.darkke/banner.jpg",
+   "title": "darkke",
+   "package": "com.xif66x.theme.darkke",
+   "hideShadow": false
   }
  ]
 }
