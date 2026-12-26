@@ -16,6 +16,7 @@ import html
 import json
 import os
 import re
+import subprocess
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = json.load(open(os.path.join(ROOT, "tools", "tools.json"), encoding="utf-8"))
@@ -24,10 +25,24 @@ JB = {"iphoneos-arm": "Rootful", "iphoneos-arm64": "Rootless", "iphoneos-arm64e"
 JB_ORDER = ["Rootful", "Rootless", "Roothide"]
 
 
+def repair(stanza):
+    """dpkg-scanpackages drops the last byte of a field that ends in some Arabic
+    letters (such as م), which breaks the text. Read such a field from the deb itself."""
+    lines = stanza.split(b"\n")
+    for i, line in enumerate(lines):
+        try:
+            line.decode("utf-8")
+        except UnicodeDecodeError:
+            deb = re.search(rb"^Filename: *(.+)$", stanza, re.M).group(1).decode("utf-8").strip()
+            full = subprocess.run(["dpkg-deb", "-f", os.path.join(ROOT, deb)], capture_output=True, check=True).stdout
+            lines[i] = next((f for f in full.split(b"\n") if f.startswith(line)), line)
+    return b"\n".join(lines).decode("utf-8", errors="replace")
+
+
 def read_packages():
     path = os.path.join(ROOT, "Packages")
-    text = open(path, encoding="utf-8").read() if os.path.exists(path) else ""
-    stanzas = [s for s in re.split(r"\n\s*\n", text.strip()) if s.strip()]
+    raw = open(path, "rb").read() if os.path.exists(path) else b""
+    stanzas = [repair(s) for s in re.split(rb"\n[ \t\r]*\n", raw.strip(b"\r\n \t")) if s.strip(b"\r\n \t")]
     out = []
     for s in stanzas:
         fields = []
@@ -192,7 +207,8 @@ def patch_packages(pkgs, by_pkg):
 
 
 def main():
-    pkgs = read_packages()
+    # Packages listed under "hidden" in tools.json stay in debs/ but are not offered in the source.
+    pkgs = [p for p in read_packages() if dict(p).get("Package") not in DATA.get("hidden", [])]
     by_pkg, banners = {}, []
     for slug, t in DATA["tools"].items():
         info = info_for(pkgs, t["package"])
