@@ -68,6 +68,12 @@
    "title": "darkke",
    "package": "com.xif66x.theme.darkke",
    "hideShadow": false
+  },
+  {
+   "url": "https://xif66x.xyz/assets/auto/com.yius.allcontrols/banner.jpg",
+   "title": "AllControls",
+   "package": "com.yius.allcontrols",
+   "hideShadow": false
   }
  ]
 }

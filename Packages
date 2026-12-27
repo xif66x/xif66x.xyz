@@ -427,6 +427,26 @@ Depiction: https://xif66x.xyz/depictions/xif66xtk/
 SileoDepiction: https://xif66x.xyz/depictions/xif66xtk/depiction.json
 Header: https://xif66x.xyz/assets/xif66xtk/header.jpg
 
+Package: com.yius.allcontrols
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Maintainer: yius
+Depends: firmware (>= 16.0), preferenceloader, ellekit | mobilesubstrate
+Filename: ./debs/com.yius.allcontrols_1.1.0_iphoneos-arm64.deb
+Size: 39342
+MD5sum: 471e54889366510e85cc3fc36b95f627
+SHA1: a620daf84ec1f460259413d55713af23c50ea804
+SHA256: c53d1f94ba44c9a127d042923c5cb6a68f5afe266c51ff6e5127cd7fae2f1ecf
+Section: Tweaks
+Description: أداة جيلبريك Rootless لإصدار iOS 16 فأعلى، فيها صفحة إعدادات بكل أشكال الأزرار والخيارات: مفاتيح، سلايدر، اختيار، حقول نص وكلمة سر، عداد، منتقي لون وتاريخ، عجلة اختيار وقائمة منسدلة ونقاط صفحات وشريط تقدّم ونص متعدد الأسطر وأزرار وروابط وصفحات فرعية.
+Tag: role::tweak, compatible::iphone, compatible::ipad
+Author: yius
+Name: AllControls | كل الأزرار
+Icon: https://xif66x.xyz/assets/auto/com.yius.allcontrols/icon.png
+Depiction: https://xif66x.xyz/depictions/auto/com.yius.allcontrols/
+SileoDepiction: https://xif66x.xyz/depictions/auto/com.yius.allcontrols/depiction.json
+Header: https://xif66x.xyz/assets/auto/com.yius.allcontrols/header.jpg
+
 Package: xyz.xif66x.mirage
 Version: 1.1.1
 Architecture: iphoneos-arm
