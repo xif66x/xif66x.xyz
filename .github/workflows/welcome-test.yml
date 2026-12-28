@@ -5,7 +5,7 @@ jobs:
   build:
     strategy: { fail-fast: false, matrix: { os: [macos-latest, macos-15-intel] } }
     runs-on: ${{ matrix.os }}
-    env: { OUT: ".wtest/out-${{ matrix.os }}" }
+    env: { OUT: ".wtest/out-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.os }}" }
     steps:
       - uses: actions/checkout@v4
       - run: |
