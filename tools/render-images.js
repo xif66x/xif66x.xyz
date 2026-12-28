@@ -1,7 +1,7 @@
 // Generates the icon, header, featured banner and preview screenshots for
 // every tool in tools/tools.json.  Run locally (not in CI):
 //   SRC=/path/to/extracted/images node tools/render-images.js
-// SRC holds images pulled out of the debs (centra/, mirage/, rassam.png,
+// SRC holds images pulled out of the debs (mirage/, rassam.png,
 // barcraft/ = Library/BarCraft).
 // Your own real screenshots go in assets/<slug>/screenshots/ and are kept:
 // this script only (re)writes the files whose names start with "zz-".
@@ -41,7 +41,6 @@ function shade(hex, amt) {
 }
 
 function iconHtml(slug, t, size) {
-  if (t.icon_from === 'centra') return `<img src="${fileUrl(path.join(SRC, 'centra/icon_large.png'))}" style="width:${size}px;height:${size}px;border-radius:${size * .225}px;display:block">`;
   if (t.icon_from === 'rassam') return `<img src="${fileUrl(path.join(SRC, 'rassam.png'))}" style="width:${size}px;height:${size}px;border-radius:${size * .225}px;display:block">`;
   return `<div style="width:${size}px;height:${size}px;border-radius:${size * .225}px;background:linear-gradient(145deg,${shade(t.tint, 40)},${shade(t.tint, -60)});display:grid;place-items:center;box-shadow:inset 0 2px 0 rgba(255,255,255,.25);color:${shade(t.tint, -60)}"><svg viewBox="0 0 100 100" width="${size * .72}" height="${size * .72}">${GLYPHS[t.glyph]}</svg></div>`;
 }
@@ -138,19 +137,6 @@ function barcraftShot() {
 </div>`);
 }
 
-function centraShot() {
-  const rows = [['gesture', 'مكان الفتح', 'Gesture'], ['modules', 'الأزرار والأيقونات', 'Modules & Icons'], ['background', 'الخلفية', 'Background'], ['notifications', 'الإشعارات', 'Notifications'], ['themes', 'الثيمات', 'Themes'], ['developer', 'المطور', 'Developer']];
-  return page(`<div class="orb" style="width:80%;height:40%;top:-15%;right:-10%;background:#8b5cf6;opacity:.35"></div>
-<div style="position:absolute;inset:0;padding:54px 18px 20px">
-  <div style="text-align:center;margin-bottom:22px"><img src="${fileUrl(path.join(SRC, 'centra/icon_large.png'))}" style="width:84px;border-radius:19px"><div class="en" style="font-size:28px;font-weight:700;margin-top:8px">Centra</div><div style="color:#9c9eaf;font-size:14px">مركز التحكم بالشكل اللي تبغاه</div></div>
-  <div style="background:rgba(28,30,40,.9);border-radius:14px;padding:4px 0;margin-bottom:16px;display:flex;justify-content:space-between;align-items:center;padding:12px 16px"><span class="en" style="font-size:16px">Enable Centra</span><span style="width:50px;height:30px;border-radius:99px;background:#34c759;position:relative"><span style="position:absolute;right:2px;top:2px;width:26px;height:26px;border-radius:50%;background:#fff"></span></span></div>
-  <div style="background:rgba(28,30,40,.9);border-radius:14px;overflow:hidden">
-  ${rows.map(([ic, ar, en], i) => `<div style="display:flex;align-items:center;gap:12px;padding:11px 16px;${i ? 'border-top:1px solid rgba(255,255,255,.07)' : ''}"><img src="${fileUrl(path.join(SRC, 'centra', ic + '@3x.png'))}" style="width:30px;height:30px;border-radius:7px"><span class="en" style="font-size:15.5px;flex:1">${en}</span><span style="color:#9c9eaf;font-size:14px">${ar}</span><span style="color:#5b5d6b">›</span></div>`).join('')}
-  </div>
-  <div style="color:#9c9eaf;font-size:12.5px;text-align:center;margin-top:14px">التغييرات تتطبق فورًا بدون ريسبرنق<br><span class="en">Changes apply instantly, no respring needed</span></div>
-</div>`);
-}
-
 (async () => {
   if (!SRC) throw new Error('Set SRC to the folder of images extracted from the debs');
   const browser = await chromium.launch();
@@ -176,7 +162,6 @@ function centraShot() {
     if (slug === 'mirage') await shot(mirageShot(), path.join(ss, 'zz-1-keypad.jpg'), 390, 693, 2);
     if (slug === 'subdate') await shot(subdateShot(), path.join(ss, 'zz-1-statusbar.jpg'), 390, 693, 2);
     if (slug === 'barcraft') await shot(barcraftShot(), path.join(ss, 'zz-1-shapes.jpg'), 390, 693, 2);
-    if (slug === 'centra') await shot(centraShot(), path.join(ss, 'zz-1-settings.jpg'), 390, 693, 2);
     await shot(featureShot(slug, t, 'ar'), path.join(ss, 'zz-2-features-ar.jpg'), 390, 693, 2);
     await shot(featureShot(slug, t, 'en'), path.join(ss, 'zz-3-features-en.jpg'), 390, 693, 2);
   }

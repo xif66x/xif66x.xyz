@@ -98,24 +98,6 @@
       "ios_min": "14.0",
       "devices": {"ar": "iPhone و iPad", "en": "iPhone & iPad"}
     },
-    "centra": {
-      "package": "com.yousefalhadidi.centra",
-      "name": "Centra",
-      "tint": "#8b5cf6",
-      "icon_from": "centra",
-      "target": {"ar": "مركز التحكم والإشعارات", "en": "Control Center & notifications"},
-      "tagline": {"ar": "مركز التحكم بالشكل اللي تبغاه", "en": "Control Center, your way"},
-      "about": {
-        "ar": "افتح مركز التحكم من أي زاوية أو طرف في الشاشة، وغيّر شكل وألوان الأزرار والخلفية، وطبّق ثيمات على مركز التحكم والإشعارات. التغييرات تتطبق فورًا بدون ريسبرنق.",
-        "en": "Open Control Center from any corner or edge of the screen, change the shape and colors of its modules and background, and apply themes to Control Center and notifications. Changes apply instantly, no respring needed."
-      },
-      "features": {
-        "ar": ["فتح مركز التحكم من الزاوية السفلية (يمين/يسار/الاثنين) أو من طرف الشاشة", "التحكم بحجم منطقة اللمس ومسافة السحب + اهتزاز", "يشتغل على شاشة القفل", "شكل الأزرار: دائرة، مربع، مربع بحواف دائرية", "تلوين الأزرار والأيقونات وإضافة إطار", "خلفية: ضبابية، لون، تدرّج، أو صورة", "تخصيص شكل ولون الإشعارات", "ثيمات جاهزة"],
-        "en": ["Open Control Center from a bottom corner (left / right / both) or a screen edge", "Adjustable touch area, swipe distance and haptics", "Works on the Lock Screen", "Module shapes: circle, square, rounded square", "Color modules and icons, add borders", "Background: blur, solid color, gradient or image", "Style and color notifications", "Ready-made themes"]
-      },
-      "ios_min": "15.0",
-      "devices": {"ar": "iPhone و iPad", "en": "iPhone & iPad"}
-    },
     "mirage": {
       "package": "xyz.xif66x.mirage",
       "name": "Mirage",
