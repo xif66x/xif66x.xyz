@@ -2,7 +2,6 @@
   "com.barcraft.tweak":       {"id": "BarCraft",    "name": "BarCraft",    "icon": "assets/barcraft/icon.png",    "bundles": ["com.apple.springboard"]},
   "xyz.xif66x.mirage":        {"id": "Mirage",      "name": "Mirage",      "icon": "assets/mirage/icon.png",      "bundles": ["com.apple.springboard"]},
   "com.xif66x.subdate":       {"id": "SubDate",     "name": "SubDate",     "icon": "assets/subdate/icon.png",     "bundles": ["com.apple.springboard"]},
-  "com.yius.allcontrols":     {"id": "AllControls", "name": "AllControls", "icon": "assets/auto/com.yius.allcontrols/icon.png", "bundles": ["com.apple.springboard"]},
   "com.xif66x.andm":          {"id": "ANDM",        "name": "ANDM",        "icon": "assets/andm/icon.png",        "bundles": ["com.animecloudkh.rm"]},
   "com.xif66x.cloudx66":      {"id": "CloudX66",    "name": "CloudX66",    "icon": "assets/cloudx66/icon.png",    "bundles": ["com.animecloud.rm", "com.animecloudkh.rm"]},
   "com.xif66x.xif66xac":      {"id": "xif66xAC",    "name": "xif66xAC",    "icon": "assets/xif66xac/icon.png",    "bundles": ["com.animecloud.rm"]},
