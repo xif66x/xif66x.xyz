@@ -3,16 +3,18 @@ on: { push: { branches: [claude/welcome-build] } }
 permissions: { contents: write }
 jobs:
   build:
-    runs-on: macos-latest
+    strategy: { fail-fast: false, matrix: { os: [macos-latest, macos-15-intel] } }
+    runs-on: ${{ matrix.os }}
+    env: { OUT: ".wtest/out-${{ matrix.os }}" }
     steps:
       - uses: actions/checkout@v4
       - run: |
-          rm -rf .wtest/out; tools/welcome/build.sh .wtest/out/device
-          for f in .wtest/out/device/*.dylib; do lipo -detailed_info "$f" | grep -q PTR_AUTH; done
-          otool -L .wtest/out/device/BarCraftWelcome.dylib
+          rm -rf "$OUT"; tools/welcome/build.sh "$OUT/device"
+          for f in "$OUT"/device/*.dylib; do lipo -detailed_info "$f" | grep -q PTR_AUTH; done
+          otool -L "$OUT"/device/BarCraftWelcome.dylib
           tools/welcome/build.sh "$RUNNER_TEMP/sim" iphonesimulator
           app="$RUNNER_TEMP/Host.app"; mkdir "$app"
-          xcrun -sdk iphonesimulator clang -arch arm64 -mios-simulator-version-min=15.0 -fobjc-arc -framework UIKit -framework Foundation -framework QuartzCore -o "$app/Host" .wtest/host.m
+          xcrun -sdk iphonesimulator clang -arch arm64 -arch x86_64 -mios-simulator-version-min=15.0 -fobjc-arc -framework UIKit -framework Foundation -framework QuartzCore -o "$app/Host" .wtest/host.m
           plutil -create xml1 "$app/Info.plist"
           for kv in CFBundleIdentifier=com.test.host CFBundleExecutable=Host CFBundleName=Host CFBundlePackageType=APPL CFBundleVersion=1 CFBundleShortVersionString=1; do plutil -insert "${kv%%=*}" -string "${kv#*=}" "$app/Info.plist"; done
           plutil -insert UILaunchScreen -dictionary "$app/Info.plist"
@@ -20,7 +22,7 @@ jobs:
           codesign -f -s - "$app"
           phone=$(xcrun simctl list devices available -j | jq -r '[.devices[][] | select(.name | startswith("iPhone"))][0].udid')
           xcrun simctl boot "$phone"; xcrun simctl bootstatus "$phone" >/dev/null
-          o=.wtest/out
+          o=$OUT
           run() { # name, seconds, close, dylibs
             SIMCTL_CHILD_CLOSE=$3; [ -n "$3" ] && export SIMCTL_CHILD_CLOSE || unset SIMCTL_CHILD_CLOSE
             SIMCTL_CHILD_DYLIBS="$4" xcrun simctl launch --stderr="$PWD/$o/$1.log" --terminate-running-process "$phone" com.test.host
@@ -36,4 +38,4 @@ jobs:
       - if: always()
         run: |
           git config user.name "GitHub Action"; git config user.email action@github.com
-          git add -f .wtest/out; git commit -qm "Build output [skip ci]"; git push
+          git add -f "$OUT"; git commit -qm "Build output [skip ci]"; git pull -q --rebase; git push
