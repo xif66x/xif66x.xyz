@@ -1,7 +1,7 @@
 {
-  "com.barcraft.tweak": {"id": "BarCraft", "name": "BarCraft", "icon": "assets/barcraft/icon.png", "bundles": ["com.apple.springboard"], "tint": "#22c55e"},
-  "xyz.xif66x.mirage": {"id": "Mirage", "name": "Mirage", "icon": "assets/mirage/icon.png", "bundles": ["com.apple.springboard"], "tint": "#14b8a6"},
-  "com.xif66x.subdate": {"id": "SubDate", "name": "SubDate", "icon": "assets/subdate/icon.png", "bundles": ["com.apple.springboard"], "tint": "#3b82f6"},
+  "com.barcraft.tweak": {"id": "BarCraft", "name": "BarCraft", "icon": "assets/barcraft/icon.png", "bundles": ["com.apple.Preferences"], "tint": "#22c55e", "prefs": "BarCraftPrefs.bundle"},
+  "xyz.xif66x.mirage": {"id": "Mirage", "name": "Mirage", "icon": "assets/mirage/icon.png", "bundles": ["com.apple.Preferences"], "tint": "#14b8a6", "prefs": "MiragePrefs.bundle"},
+  "com.xif66x.subdate": {"id": "SubDate", "name": "SubDate", "icon": "assets/subdate/icon.png", "bundles": ["com.apple.Preferences"], "tint": "#3b82f6", "prefs": "SubDatePrefs.bundle"},
   "com.xif66x.cloudx66": {"id": "CloudX66", "name": "CloudX66", "icon": "assets/cloudx66/icon.png", "bundles": ["com.animecloud.rm", "com.animecloudkh.rm"], "tint": "#0a84ff"},
   "com.xif66x.brows": {"id": "BrowsPlus", "name": "BrowsPlus", "icon": "assets/browsplus/icon.png", "bundles": ["com.eilvera.idwl"], "tint": "#3fa7ff"},
   "com.xif66x.rassam": {"id": "Rassam", "name": "رسّام", "icon": "assets/rassam/icon.png", "bundles": ["com.xif66x.rassam"], "tint": "#a855f7"}

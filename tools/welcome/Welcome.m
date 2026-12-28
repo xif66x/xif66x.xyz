@@ -1,35 +1,41 @@
 // One-time welcome banner, built once per tool (see build.sh).
 // Loaded next to the tool's own dylib; it hooks nothing and links only system frameworks.
 #import <UIKit/UIKit.h>
-#import "config.h" // XW_NAME, XW_KEY, XW_TINT, xw_icon, and class names that are unique per tool
+#import "config.h" // XW_NAME, XW_KEY, XW_TINT, XW_PREFS (only tools with a page in Settings), xw_icon, and class names that are unique per tool
 
 static UIWindow *gWindow;
 static NSString *const kBusy = @"xif66x.welcome.visible"; // shared by all tools in this process
 static const CGFloat kMargin = 36; // room for the glow around the card
 
-static BOOL XWIsSpringBoard(void) {
-    return [NSBundle.mainBundle.bundleIdentifier isEqualToString:@"com.apple.springboard"];
+#ifdef XW_PREFS
+// For a tool with a page in Settings: the scene where that page is on screen
+static UIWindowScene *XWPageScene(UIViewController *controller, NSString *prefs) {
+    if (!controller) return nil;
+    if ([[NSBundle bundleForClass:controller.class].bundlePath.lastPathComponent isEqualToString:prefs] && controller.viewIfLoaded.window)
+        return controller.viewIfLoaded.window.windowScene;
+    for (UIViewController *child in controller.childViewControllers) {
+        UIWindowScene *scene = XWPageScene(child, prefs);
+        if (scene) return scene;
+    }
+    return XWPageScene(controller.presentedViewController, prefs);
 }
-
-static BOOL XWIsLocked(void) {
-    Class cls = NSClassFromString(@"SBLockScreenManager");
-    if (![cls respondsToSelector:@selector(sharedInstance)]) return NO;
-    id manager = [cls performSelector:@selector(sharedInstance)];
-    SEL sel = NSSelectorFromString(@"isUILocked");
-    if (![manager respondsToSelector:sel]) return NO;
-    return ((BOOL (*)(id, SEL))[manager methodForSelector:sel])(manager, sel);
-}
+#endif
 
 static UIWindowScene *XWScene(void) {
-    UIWindowScene *best = nil;
     for (UIScene *scene in UIApplication.sharedApplication.connectedScenes) {
-        if (![scene isKindOfClass:UIWindowScene.class]) continue;
+        if (![scene isKindOfClass:UIWindowScene.class] || scene.activationState != UISceneActivationStateForegroundActive) continue;
         UIWindowScene *ws = (UIWindowScene *)scene;
         if (ws.screen != UIScreen.mainScreen) continue;
-        if (ws.activationState == UISceneActivationStateForegroundActive) return ws;
-        if (!best) best = ws;
+#ifdef XW_PREFS
+        for (UIWindow *window in ws.windows) {
+            UIWindowScene *page = XWPageScene(window.rootViewController, XW_PREFS);
+            if (page) return page;
+        }
+#else
+        return ws;
+#endif
     }
-    return XWIsSpringBoard() ? best : nil;
+    return nil;
 }
 
 // The tool's color mixed with another gray level: 0 = black, 1 = white
@@ -288,14 +294,14 @@ static UIImage *XWLogo(BOOL instagram, CGFloat size) {
 - (void)openX { [self open:@"https://x.com/alfaylasoof95"]; }
 @end
 
-// Tries again until the screen is ready: unlocked, active, and no other tool's banner showing
+// Tries again until the app is active (or the tool's page in Settings is open) and no other tool's banner is showing
 static void XWTry(void) {
     NSMutableDictionary *shared = NSThread.mainThread.threadDictionary;
     UIApplication *app = UIApplication.sharedApplication;
-    BOOL ready = app && !shared[kBusy] && (XWIsSpringBoard() ? !XWIsLocked() : app.applicationState == UIApplicationStateActive);
+    BOOL ready = app && !shared[kBusy] && app.applicationState == UIApplicationStateActive;
     UIWindowScene *scene = ready ? XWScene() : nil;
     if (!scene) {
-        dispatch_after(dispatch_time(DISPATCH_TIME_NOW, 2 * NSEC_PER_SEC), dispatch_get_main_queue(), ^{ XWTry(); });
+        dispatch_after(dispatch_time(DISPATCH_TIME_NOW, NSEC_PER_SEC), dispatch_get_main_queue(), ^{ XWTry(); });
         return;
     }
     // Saved before anything is drawn, so a problem here can never repeat on every launch
@@ -315,6 +321,6 @@ static void XWTry(void) {
 __attribute__((constructor)) static void XWInit(void) {
     @autoreleasepool {
         if ([NSUserDefaults.standardUserDefaults boolForKey:XW_KEY]) return;
-        dispatch_after(dispatch_time(DISPATCH_TIME_NOW, 3 * NSEC_PER_SEC), dispatch_get_main_queue(), ^{ XWTry(); });
+        dispatch_after(dispatch_time(DISPATCH_TIME_NOW, NSEC_PER_SEC), dispatch_get_main_queue(), ^{ XWTry(); });
     }
 }
