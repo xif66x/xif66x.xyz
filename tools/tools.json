@@ -179,8 +179,8 @@
       "tagline": {"ar": "شريط الحالة على كيفك", "en": "Your status bar, your way"},
       "about": {"ar": "غيّر شكل أيقونات شريط الحالة ومكانها وحجمها والمسافة حولها بالسحب، واختر لها ثيم من الثيمات المثبتة عندك، ورتبها يمين ويسار، وأضف التاريخ تحت الساعة ميلادي أو هجري.", "en": "Change the shape, position, size and spacing of status bar icons by dragging, use the status bar themes you have installed, arrange them left and right, and add a Gregorian or Hijri date under the clock."},
       "features": {
-        "ar": ["5 أشكال للبطارية والشبكة والواي فاي", "ثيمات الشريط اللي مثبتها من السيلو (SnowBoard)", "تحريك أي أيقونة وتكبيرها بالسحب", "مسافة حول الأيقونة تبتعد عنها الباقيات", "التغييرات مباشرة، والترتيب يحتاج ريسبرنق", "ترتيب العناصر يسار ويمين أو إخفاؤها", "تاريخ تحت الساعة: ميلادي أو هجري مع التصحيح", "أضف أيقوناتك الخاصة PNG"],
-        "en": ["5 shapes for battery, signal and Wi-Fi", "Status bar themes from Sileo (SnowBoard)", "Drag to move or resize any icon", "Space around an icon keeps others away", "Live changes, arranging needs a respring", "Arrange items left or right, or hide them", "Gregorian or Hijri date under the clock", "Add your own PNG icons"]
+        "ar": ["5 أشكال للبطارية والشبكة والواي فاي", "ثيمات السيلو: SnowBoard وبطاريات Juice", "تحريك أي أيقونة وتكبيرها بالسحب", "مسافة حول الأيقونة تبتعد عنها الباقيات", "التغييرات مباشرة، والترتيب يحتاج ريسبرنق", "ترتيب العناصر يسار ويمين أو إخفاؤها", "تاريخ تحت الساعة: ميلادي أو هجري مع التصحيح", "أضف أيقوناتك الخاصة PNG"],
+        "en": ["5 shapes for battery, signal and Wi-Fi", "Sileo themes: SnowBoard and Juice batteries", "Drag to move or resize any icon", "Space around an icon keeps others away", "Live changes, arranging needs a respring", "Arrange items left or right, or hide them", "Gregorian or Hijri date under the clock", "Add your own PNG icons"]
       },
       "ios_min": "14.0",
       "devices": {"ar": "iPhone X وأحدث", "en": "iPhone X and newer"}
