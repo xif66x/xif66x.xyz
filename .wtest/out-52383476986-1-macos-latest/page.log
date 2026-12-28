@@ -1,0 +1,17 @@
+2026-12-28 21:08:31.569 Host[5023:20110] HOST t=1 count=0 [] key=1
+2026-12-28 21:08:32.570 Host[5023:20110] HOST t=2 count=0 [] key=1
+2026-12-28 21:08:33.570 Host[5023:20110] HOST t=3 count=0 [] key=1
+2026-12-28 21:08:34.569 Host[5023:20110] HOST t=4 count=0 [] key=1
+2026-12-28 21:08:35.569 Host[5023:20110] HOST t=5 count=0 [] key=1
+2026-12-28 21:08:36.569 Host[5023:20110] HOST t=6 count=0 [] key=1
+2026-12-28 21:08:36.587 Host[5023:20110] HOST open BarCraftPrefs.bundle 1
+2026-12-28 21:08:37.569 Host[5023:20110] HOST t=7 count=1 [XWWindow_BarCraft] key=1
+2026-12-28 21:08:38.569 Host[5023:20110] HOST t=8 count=1 [XWWindow_BarCraft] key=1
+2026-12-28 21:08:39.569 Host[5023:20110] HOST t=9 count=1 [XWWindow_BarCraft] key=1
+2026-12-28 21:08:40.570 Host[5023:20110] HOST t=10 count=1 [XWWindow_BarCraft] key=1
+2026-12-28 21:08:41.569 Host[5023:20110] HOST t=11 count=1 [XWWindow_BarCraft] key=1
+2026-12-28 21:08:42.569 Host[5023:20110] HOST t=12 count=1 [XWWindow_BarCraft] key=1
+2026-12-28 21:08:43.569 Host[5023:20110] HOST t=13 count=1 [XWWindow_BarCraft] key=1
+2026-12-28 21:08:44.572 Host[5023:20110] HOST t=14 count=1 [XWWindow_BarCraft] key=1
+2026-12-28 21:08:45.572 Host[5023:20110] HOST t=15 count=1 [XWWindow_BarCraft] key=1
+2026-12-28 21:08:46.571 Host[5023:20110] HOST t=16 count=1 [XWWindow_BarCraft] key=1
