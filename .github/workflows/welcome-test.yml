@@ -28,12 +28,18 @@ jobs:
             SIMCTL_CHILD_DYLIBS="$4" xcrun simctl launch --stderr="$PWD/$o/$1.log" --terminate-running-process "$phone" com.test.host
             sleep "$2"; xcrun simctl io "$phone" screenshot "$o/$1.png"; }
           s=$RUNNER_TEMP/sim; fresh() { xcrun simctl uninstall "$phone" com.test.host || true; xcrun simctl install "$phone" "$app"; }
-          fresh; run light 9 "" "$s/BarCraftWelcome.dylib"
-          run second-launch 9 "" "$s/BarCraftWelcome.dylib"
-          xcrun simctl ui "$phone" appearance dark
-          fresh; run dark 9 "" "$s/RassamWelcome.dylib"
-          fresh; run queue 26 1 "$s/MirageWelcome.dylib,$s/SubDateWelcome.dylib,$s/instaArabicWelcome.dylib"
-          run queue-again 9 "" "$s/MirageWelcome.dylib,$s/SubDateWelcome.dylib,$s/instaArabicWelcome.dylib"
+          for n in BarCraft Mirage SubDate; do k="$app/${n}Prefs.bundle"; mkdir "$k"
+            xcrun -sdk iphonesimulator clang -arch arm64 -arch x86_64 -mios-simulator-version-min=15.0 -fobjc-arc -bundle -DPAGE=${n}Root -framework UIKit -framework Foundation -o "$k/${n}Prefs" .wtest/page.m
+            plutil -create xml1 "$k/Info.plist"; plutil -insert CFBundleExecutable -string ${n}Prefs "$k/Info.plist"; plutil -insert CFBundleIdentifier -string test.$n "$k/Info.plist"; plutil -insert NSPrincipalClass -string ${n}Root "$k/Info.plist"; codesign -f -s - "$k"; done
+          codesign -f -s - "$app"
+          all="$s/BarCraftWelcome.dylib,$s/MirageWelcome.dylib,$s/SubDateWelcome.dylib"
+          fresh; c=$(xcrun simctl get_app_container "$phone" com.test.host app); export SIMCTL_CHILD_PAGES="$c/BarCraftPrefs.bundle"
+          run page 13 "" "$all"
+          export SIMCTL_CHILD_PAGES="$c/BarCraftPrefs.bundle,$c/SubDatePrefs.bundle"
+          run again 13 "" "$all"
+          unset SIMCTL_CHILD_PAGES
+          fresh; run no-page 10 "" "$all"
+          fresh; run app 8 1 "$s/BrowsPlusWelcome.dylib"
           tail -n 60 $o/*.log
       - if: always()
         run: |

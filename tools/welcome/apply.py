@@ -5,8 +5,9 @@ Usage: python3 tools/welcome/apply.py <folder with the built *Welcome.dylib file
 
 Each deb is replaced by one with <id>Welcome.dylib + .plist next to the other tweaks
 and the last number of the version raised, so installed users get it as an update.
-A deb that already has the banner is left alone.
+A deb that already has this same banner, or whose dylib is not in the folder, is left alone.
 """
+import filecmp
 import glob
 import json
 import os
@@ -38,17 +39,21 @@ for deb in sorted(glob.glob(os.path.join(DEBS, "*.deb"))):
     if not tool:
         print(f"skip {name}: not in tools.json")
         continue
+    built = os.path.join(sys.argv[1], tool["id"] + "Welcome.dylib")
+    if not os.path.exists(built):
+        print(f"skip {name}: {os.path.basename(built)} was not built")
+        continue
     with tempfile.TemporaryDirectory() as tmp:
         root = os.path.join(tmp, "root")
         subprocess.run(["dpkg-deb", "-R", deb, root], check=True)
         prefix = "var/jb" if os.path.isdir(os.path.join(root, "var/jb")) else ""
         folder = os.path.join(root, prefix, TWEAKS)
         dylib = os.path.join(folder, tool["id"] + "Welcome.dylib")
-        if os.path.exists(dylib):
+        if os.path.exists(dylib) and filecmp.cmp(built, dylib, shallow=False):
             print(f"skip {name}: already has it")
             continue
         os.makedirs(folder, exist_ok=True)
-        shutil.copyfile(os.path.join(sys.argv[1], tool["id"] + "Welcome.dylib"), dylib)
+        shutil.copyfile(built, dylib)
         os.chmod(dylib, 0o755)
         filt = os.path.join(folder, tool["id"] + "Welcome.plist")
         with open(filt, "wb") as f:
