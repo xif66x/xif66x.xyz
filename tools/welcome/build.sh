@@ -19,7 +19,7 @@ while IFS=$'\t' read -r pkg id name icon; do
   } > "$tmp/config.h"
   # shellcheck disable=SC2086
   xcrun -sdk "$sdk" clang $flags -dynamiclib -fobjc-arc -Os -Wall -Werror -Wno-arc-performSelector-leaks -Wno-undeclared-selector \
-    -I"$tmp" -framework UIKit -framework Foundation -framework QuartzCore \
+    -I"$tmp" -framework UIKit -framework Foundation -framework QuartzCore -framework CoreGraphics \
     -install_name "@rpath/${id}Welcome.dylib" -o "$out/${id}Welcome.dylib" "$here/Welcome.m"
   strip -x "$out/${id}Welcome.dylib"
   codesign -f -s - "$out/${id}Welcome.dylib"

@@ -14,7 +14,7 @@ jobs:
           otool -L "$OUT"/device/BarCraftWelcome.dylib
           tools/welcome/build.sh "$RUNNER_TEMP/sim" iphonesimulator
           app="$RUNNER_TEMP/Host.app"; mkdir "$app"
-          xcrun -sdk iphonesimulator clang -arch arm64 -arch x86_64 -mios-simulator-version-min=15.0 -fobjc-arc -framework UIKit -framework Foundation -framework QuartzCore -o "$app/Host" .wtest/host.m
+          xcrun -sdk iphonesimulator clang -arch arm64 -arch x86_64 -mios-simulator-version-min=15.0 -fobjc-arc -framework UIKit -framework Foundation -framework QuartzCore -framework CoreGraphics -o "$app/Host" .wtest/host.m
           plutil -create xml1 "$app/Info.plist"
           for kv in CFBundleIdentifier=com.test.host CFBundleExecutable=Host CFBundleName=Host CFBundlePackageType=APPL CFBundleVersion=1 CFBundleShortVersionString=1; do plutil -insert "${kv%%=*}" -string "${kv#*=}" "$app/Info.plist"; done
           plutil -insert UILaunchScreen -dictionary "$app/Info.plist"
