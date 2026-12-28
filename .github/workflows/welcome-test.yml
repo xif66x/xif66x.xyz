@@ -32,9 +32,9 @@ jobs:
           run second-launch 9 "" "$s/BarCraftWelcome.dylib"
           xcrun simctl ui "$phone" appearance dark
           fresh; run dark 9 "" "$s/RassamWelcome.dylib"
-          fresh; run queue 26 1 "$s/MirageWelcome.dylib,$s/SubDateWelcome.dylib,$s/AllControlsWelcome.dylib"
-          run queue-again 9 "" "$s/MirageWelcome.dylib,$s/SubDateWelcome.dylib,$s/AllControlsWelcome.dylib"
-          tail -n 40 $o/*.log
+          fresh; run queue 26 1 "$s/MirageWelcome.dylib,$s/SubDateWelcome.dylib,$s/instaArabicWelcome.dylib"
+          run queue-again 9 "" "$s/MirageWelcome.dylib,$s/SubDateWelcome.dylib,$s/instaArabicWelcome.dylib"
+          tail -n 60 $o/*.log
       - if: always()
         run: |
           xcrun simctl shutdown all || true

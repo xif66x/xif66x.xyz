@@ -7,12 +7,14 @@ out=$1; sdk=${2:-iphoneos}
 mkdir -p "$out"
 if [ "$sdk" = iphoneos ]; then flags="-arch arm64 -arch arm64e -miphoneos-version-min=14.0"
 else flags="-arch arm64 -arch x86_64 -mios-simulator-version-min=15.0"; fi
-jq -r 'to_entries[] | [.key, .value.id, .value.name, .value.icon] | @tsv' "$here/tools.json" |
-while IFS=$'\t' read -r pkg id name icon; do
+jq -r 'to_entries[] | [.key, .value.id, .value.name, .value.icon, .value.tint] | @tsv' "$here/tools.json" |
+while IFS=$'\t' read -r pkg id name icon tint; do
   tmp=$(mktemp -d)
-  sips -z 144 144 "$root/$icon" --out "$tmp/xw_icon" >/dev/null
+  sips -z 168 168 "$root/$icon" --out "$tmp/xw_icon" >/dev/null
   { echo "#define XW_NAME @\"$name\""
     echo "#define XW_KEY @\"xif66x.welcome.$pkg\""
+    echo "#define XW_TINT 0x${tint#\#}"
+    echo "#define XWCard XWCard_$id"
     echo "#define XWWindow XWWindow_$id"
     echo "#define XWController XWController_$id"
     (cd "$tmp" && xxd -i xw_icon) | sed 's/^unsigned/static const unsigned/'
