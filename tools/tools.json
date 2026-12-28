@@ -101,14 +101,17 @@
       "tint": "#a855f7",
       "icon_from": "rassam",
       "target": {"ar": "تطبيق مستقل", "en": "Standalone app"},
-      "tagline": {"ar": "اصنع ثيم أيقوناتك بنفسك", "en": "Make your own icon theme"},
+      "tagline": {
+        "ar": "اصنع ثيم أيقوناتك وثيم البار بنفسك",
+        "en": "Make your own icon and status bar themes"
+      },
       "about": {
-        "ar": "تطبيق يخليك تصمم ثيم أيقونات للجيلبريك بنفسك: اختر أي تطبيق، حط له صورة أو نص بألوانك، وطلّع ملف deb جاهز تثبته على SnowBoard أو Anemone.",
-        "en": "An app for building your own jailbreak icon theme: pick any app, give it a photo or text in your colors, and export a ready deb for SnowBoard or Anemone."
+        "ar": "تطبيق يخليك تصمم ثيمات الجيلبريك بنفسك: أيقونات التطبيقات من صورة أو نص بألوانك، وثيمات البار (الواي فاي والشبكة والبطارية وأيقونات البار)، وتطلّع ملف deb جاهز تثبته من Sileo. الثيمات تُحفظ في تطبيق الملفات.",
+        "en": "An app for building your own jailbreak themes: app icons from a photo or text in your colors, plus status bar themes (Wi-Fi, signal, battery and bar icons), exported as a ready deb to install from Sileo. Themes are saved in the Files app."
       },
       "features": {
-        "ar": ["اختيار أي تطبيق مثبت", "أيقونة من صورة أو نص", "ألوان مخصصة لكل أيقونة", "تصدير ثيم deb جاهز", "يدعم SnowBoard و Anemone"],
-        "en": ["Pick any installed app", "Icon from a photo or text", "Custom colors for each icon", "Export a ready deb theme", "Works with SnowBoard and Anemone"]
+        "ar": ["اختيار أي تطبيق مثبت أو إضافة bundle يدوي", "أيقونة من صورة أو نص بألوانك", "ثيمات البار: واي فاي، شبكة، بطارية، أيقونات البار", "تقسيم تلقائي لصورة واي فاي أو شبكة وحدة لكل الحالات", "صورة لكل نسبة بطارية (0 إلى 100) من ملف ZIP أو مجلد", "معاينة حية للبار", "يدعم SnowBoard و Anemone و Nice Bar و BarCraft"],
+        "en": ["Pick any installed app or add a bundle ID manually", "Icon from a photo or text in your colors", "Status bar themes: Wi-Fi, signal, battery, bar icons", "Auto-split one Wi-Fi or signal image into every state", "One picture per battery percent (0 to 100) from a ZIP or folder", "Live status bar preview", "Works with SnowBoard, Anemone, Nice Bar and BarCraft"]
       },
       "ios_min": "14.0",
       "devices": {"ar": "iPhone و iPad", "en": "iPhone & iPad"}
