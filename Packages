@@ -1,54 +1,54 @@
 Package: com.barcraft.tweak
-Version: 0.6.0
-Architecture: iphoneos-arm64
-Maintainer: xif66x
-Installed-Size: 1232
-Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
-Filename: ./debs/com.barcraft.tweak_0.6.0_iphoneos-arm64.deb
-Size: 320318
-MD5sum: 9ff0ee7c672f706d6ec7db75e4a86faf
-SHA1: ca54ae97a3e52fb25c241133991c14c58e688273
-SHA256: 51e7bfd9b23ef86114ae22dfb839801376f4570ac69832153d777dbbe69a8a23
-Section: Tweaks
-Description: ترتيب عناصر شريط الحالة واستبدال أيقوناته. Reorder status bar items and replace their icons.
-Author: xif66x
-Name: BarCraft
-Icon: https://xif66x.xyz/assets/barcraft/icon.png
-Depiction: https://xif66x.xyz/depictions/barcraft/
-SileoDepiction: https://xif66x.xyz/depictions/barcraft/depiction.json
-Header: https://xif66x.xyz/assets/barcraft/header.jpg
-
-Package: com.barcraft.tweak
-Version: 0.6.0
-Architecture: iphoneos-arm64e
-Maintainer: xif66x
-Installed-Size: 1232
-Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
-Filename: ./debs/com.barcraft.tweak_0.6.0_iphoneos-arm64e.deb
-Size: 317842
-MD5sum: 045112d75b9a3fce8cf6d4a03fe2e0df
-SHA1: 2c26e31ba485be41326bbd79ff9a20fc7861513f
-SHA256: ac2e596ac7125572466ccd51dc0f52c1b02bccb089957206c7c32bde10cbcae2
-Section: Tweaks
-Description: ترتيب عناصر شريط الحالة واستبدال أيقوناته. Reorder status bar items and replace their icons.
-Author: xif66x
-Name: BarCraft
-Icon: https://xif66x.xyz/assets/barcraft/icon.png
-Depiction: https://xif66x.xyz/depictions/barcraft/
-SileoDepiction: https://xif66x.xyz/depictions/barcraft/depiction.json
-Header: https://xif66x.xyz/assets/barcraft/header.jpg
-
-Package: com.barcraft.tweak
-Version: 0.6.0
+Version: 0.7.0
 Architecture: iphoneos-arm
 Maintainer: xif66x
-Installed-Size: 1232
+Installed-Size: 1296
 Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
-Filename: ./debs/com.barcraft.tweak_0.6.0_iphoneos-arm.deb
-Size: 319940
-MD5sum: 87679776ac7b6e0789a3328faec6474d
-SHA1: 558ccf479065112874973b21f36267290646fa91
-SHA256: 5ad11cdc863547bebe43028a40dca778acaf4801a00977b8949fd57615f8735b
+Filename: ./debs/com.barcraft.tweak_0.7.0_iphoneos-arm.deb
+Size: 327256
+MD5sum: 48a8ac4fd9a83f5c6164f6b9c84085a3
+SHA1: 19cb3c732ade77e081c22e173c2f7050e458e727
+SHA256: 6c9f93c7dbea637a8b727d39568eba094b01888aec5d3e6e06e0589294e9b19c
+Section: Tweaks
+Description: ترتيب عناصر شريط الحالة واستبدال أيقوناته. Reorder status bar items and replace their icons.
+Author: xif66x
+Name: BarCraft
+Icon: https://xif66x.xyz/assets/barcraft/icon.png
+Depiction: https://xif66x.xyz/depictions/barcraft/
+SileoDepiction: https://xif66x.xyz/depictions/barcraft/depiction.json
+Header: https://xif66x.xyz/assets/barcraft/header.jpg
+
+Package: com.barcraft.tweak
+Version: 0.7.0
+Architecture: iphoneos-arm64e
+Maintainer: xif66x
+Installed-Size: 1296
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.barcraft.tweak_0.7.0_iphoneos-arm64e.deb
+Size: 325730
+MD5sum: 05d9ec7e43572ae168bcdaf90dc88639
+SHA1: 91f6b07d3850eef2e0ec7171d097ab3525888794
+SHA256: 8475d5d92d8d3ebd8bc6805b523dfad106be3278170511fb212ea5b380d85405
+Section: Tweaks
+Description: ترتيب عناصر شريط الحالة واستبدال أيقوناته. Reorder status bar items and replace their icons.
+Author: xif66x
+Name: BarCraft
+Icon: https://xif66x.xyz/assets/barcraft/icon.png
+Depiction: https://xif66x.xyz/depictions/barcraft/
+SileoDepiction: https://xif66x.xyz/depictions/barcraft/depiction.json
+Header: https://xif66x.xyz/assets/barcraft/header.jpg
+
+Package: com.barcraft.tweak
+Version: 0.7.0
+Architecture: iphoneos-arm64
+Maintainer: xif66x
+Installed-Size: 1296
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
+Filename: ./debs/com.barcraft.tweak_0.7.0_iphoneos-arm64.deb
+Size: 327216
+MD5sum: 1c560236da3a7b091db958e9aafa8144
+SHA1: 39db723b1ad897bf36e2bcabaa334104a1cfafa0
+SHA256: cb69a42695ac61794bae1eeb2cc0e0ef126f49374ddb1691e5264f135020cacd
 Section: Tweaks
 Description: ترتيب عناصر شريط الحالة واستبدال أيقوناته. Reorder status bar items and replace their icons.
 Author: xif66x
