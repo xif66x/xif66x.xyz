@@ -159,18 +159,18 @@ SileoDepiction: https://xif66x.xyz/depictions/browsplus/depiction.json
 Header: https://xif66x.xyz/assets/browsplus/header.jpg
 
 Package: com.xif66x.cloudx66
-Version: 1.2.1
+Version: 1.3.0
 Architecture: iphoneos-arm64e
 Maintainer: xif66x
 Installed-Size: 677
 Depends: firmware (>= 15.0), mobilesubstrate
-Conflicts: com.xif66x.kumoplus
-Replaces: com.xif66x.kumoplus
-Filename: ./debs/com.xif66x.cloudx66_1.2.1_iphoneos-arm64e.deb
-Size: 214956
-MD5sum: 5a7e2eb3b9a3687ac352ff515bce161a
-SHA1: 1f3e09cea5ca53e0d3fbafd848e756ab6e5559e7
-SHA256: 2319a3f21867a26c49875b2635800cb779b5d82ab3784f6f9537b1d85adb3a2a
+Conflicts: com.xif66x.kumoplus, com.xif66x.xif66xac
+Replaces: com.xif66x.kumoplus, com.xif66x.xif66xac
+Filename: ./debs/com.xif66x.cloudx66_1.3.0_iphoneos-arm64e.deb
+Size: 217180
+MD5sum: 4d42c734744a9a9e08e11924ad47c7d5
+SHA1: cbe71b3eb91567554a07f142ae0c96a0888afa98
+SHA256: 46af927abab61969c60f84bd2f329a3ef75565be301d44657e0228597084f0d6
 Section: Tweaks
 Description: Smart and automatic downloads, offline library with lock, player gestures, resume, stats and more for Anime Cloud.
 Author: xif66x
@@ -181,18 +181,18 @@ SileoDepiction: https://xif66x.xyz/depictions/cloudx66/depiction.json
 Header: https://xif66x.xyz/assets/cloudx66/header.jpg
 
 Package: com.xif66x.cloudx66
-Version: 1.2.1
+Version: 1.3.0
 Architecture: iphoneos-arm64
 Maintainer: xif66x
 Installed-Size: 677
 Depends: firmware (>= 15.0), mobilesubstrate
-Conflicts: com.xif66x.kumoplus
-Replaces: com.xif66x.kumoplus
-Filename: ./debs/com.xif66x.cloudx66_1.2.1_iphoneos-arm64.deb
-Size: 215082
-MD5sum: 02f907dcf1392c98a8aa6e09ceaec61f
-SHA1: 7d81af8183de54778ad7c960f922009ee185a325
-SHA256: 41a30253455e50895d4bea0428819ac312ddbcb5733519888b05ed0678cf1e25
+Conflicts: com.xif66x.kumoplus, com.xif66x.xif66xac
+Replaces: com.xif66x.kumoplus, com.xif66x.xif66xac
+Filename: ./debs/com.xif66x.cloudx66_1.3.0_iphoneos-arm64.deb
+Size: 217304
+MD5sum: 7f9d728b14d1f3a28ea397caaa791ec2
+SHA1: 01d4f79d6569adc6d9f8f0fa7bf8ec56cfb17264
+SHA256: 45f1e986f0b4f2ca827022e3d634230a5c746da03efe9524bbd087d1a9ce0956
 Section: Tweaks
 Description: Smart and automatic downloads, offline library with lock, player gestures, resume, stats and more for Anime Cloud.
 Author: xif66x
@@ -387,46 +387,6 @@ Icon: https://xif66x.xyz/assets/auto/com.xif66x.theme.darkke/icon.png
 Depiction: https://xif66x.xyz/depictions/auto/com.xif66x.theme.darkke/
 SileoDepiction: https://xif66x.xyz/depictions/auto/com.xif66x.theme.darkke/depiction.json
 Header: https://xif66x.xyz/assets/auto/com.xif66x.theme.darkke/header.jpg
-
-Package: com.xif66x.xif66xac
-Version: 0.0.3
-Architecture: iphoneos-arm64e
-Maintainer: yousef
-Installed-Size: 493
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/xif66xacRootHaide.deb
-Size: 168522
-MD5sum: 78f706c189d1e9bdc1398908812eb1d5
-SHA1: 52ae96936948f99b0c3589b99f733096722971a0
-SHA256: dce39481a3cbda292e85806b6dfb9355b33ac92e473184a5113461a3e90d3902
-Section: Tweaks
-Description: An awesome MobileSubstrate tweak!
-Author: yousef
-Name: xif66xAC
-Icon: https://xif66x.xyz/assets/xif66xac/icon.png
-Depiction: https://xif66x.xyz/depictions/xif66xac/
-SileoDepiction: https://xif66x.xyz/depictions/xif66xac/depiction.json
-Header: https://xif66x.xyz/assets/xif66xac/header.jpg
-
-Package: com.xif66x.xif66xac
-Version: 1.0.1
-Architecture: iphoneos-arm64
-Maintainer: yousef
-Installed-Size: 396
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: ./debs/xif66xacroot.deb
-Size: 160812
-MD5sum: d974326dc7bc03c2795e85493257993b
-SHA1: 58db854beb3b27a9c97ec05ba533f73d50c1e270
-SHA256: 4e9f50a56eafeb94933488ce8c017fb0539e2287d1ef80eacbfd86bd8e91fd4a
-Section: Tweaks
-Description: تعديل بتطبيق انمي كلاود
-Author: yousef
-Name: xif66xAC
-Icon: https://xif66x.xyz/assets/xif66xac/icon.png
-Depiction: https://xif66x.xyz/depictions/xif66xac/
-SileoDepiction: https://xif66x.xyz/depictions/xif66xac/depiction.json
-Header: https://xif66x.xyz/assets/xif66xac/header.jpg
 
 Package: com.xif66x.xif66xtk
 Version: 2.0.2
