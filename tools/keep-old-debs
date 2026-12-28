@@ -1,1 +1,0 @@
-Old versions (debs/old) stay in the repo while this file exists. Delete it to let prune_old_debs.py remove them.
