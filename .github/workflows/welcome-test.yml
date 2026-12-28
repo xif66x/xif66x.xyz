@@ -37,5 +37,6 @@ jobs:
           tail -n 40 $o/*.log
       - if: always()
         run: |
+          xcrun simctl shutdown all || true
           git config user.name "GitHub Action"; git config user.email action@github.com
-          git add -f "$OUT"; git commit -qm "Build output [skip ci]"; git pull -q --rebase; git push
+          git add -f "$OUT"; git commit -qm "Build output [skip ci]"; git pull -q --rebase --autostash; git push
