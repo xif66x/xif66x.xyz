@@ -65,7 +65,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Jailbreak",
-     "text": "Rootless · Roothide"
+     "text": "Rootful · Rootless · Roothide"
     },
     {
      "class": "DepictionTableTextView",
@@ -85,7 +85,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Version · الإصدار",
-     "text": "5.0.1"
+     "text": "5.0.2"
     },
     {
      "class": "DepictionTableTextView",
@@ -95,7 +95,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Size · الحجم",
-     "text": "210 KB"
+     "text": "112 KB"
     },
     {
      "class": "DepictionTableTextView",
