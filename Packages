@@ -159,18 +159,18 @@ SileoDepiction: https://xif66x.xyz/depictions/browsplus/depiction.json
 Header: https://xif66x.xyz/assets/browsplus/header.jpg
 
 Package: com.xif66x.cloudx66
-Version: 1.3.0
+Version: 1.3.1
 Architecture: iphoneos-arm64e
 Maintainer: xif66x
-Installed-Size: 677
+Installed-Size: 696
 Depends: firmware (>= 15.0), mobilesubstrate
 Conflicts: com.xif66x.kumoplus, com.xif66x.xif66xac
 Replaces: com.xif66x.kumoplus, com.xif66x.xif66xac
-Filename: ./debs/com.xif66x.cloudx66_1.3.0_iphoneos-arm64e.deb
-Size: 217180
-MD5sum: 4d42c734744a9a9e08e11924ad47c7d5
-SHA1: cbe71b3eb91567554a07f142ae0c96a0888afa98
-SHA256: 46af927abab61969c60f84bd2f329a3ef75565be301d44657e0228597084f0d6
+Filename: ./debs/com.xif66x.cloudx66_1.3.1_iphoneos-arm64e.deb
+Size: 217158
+MD5sum: d00d7f291eb702d5a23c4cf89c770175
+SHA1: 00af05205961cedbc5428c2f729bbb9650e82e94
+SHA256: 947d6094f4d3cc9fe5a3714405da5c11ffa1efa13764fed8bc2c643bb107cd23
 Section: Tweaks
 Description: Smart and automatic downloads, offline library with lock, player gestures, resume, stats and more for Anime Cloud.
 Author: xif66x
@@ -181,18 +181,18 @@ SileoDepiction: https://xif66x.xyz/depictions/cloudx66/depiction.json
 Header: https://xif66x.xyz/assets/cloudx66/header.jpg
 
 Package: com.xif66x.cloudx66
-Version: 1.3.0
+Version: 1.3.1
 Architecture: iphoneos-arm64
 Maintainer: xif66x
-Installed-Size: 677
+Installed-Size: 696
 Depends: firmware (>= 15.0), mobilesubstrate
 Conflicts: com.xif66x.kumoplus, com.xif66x.xif66xac
 Replaces: com.xif66x.kumoplus, com.xif66x.xif66xac
-Filename: ./debs/com.xif66x.cloudx66_1.3.0_iphoneos-arm64.deb
-Size: 217304
-MD5sum: 7f9d728b14d1f3a28ea397caaa791ec2
-SHA1: 01d4f79d6569adc6d9f8f0fa7bf8ec56cfb17264
-SHA256: 45f1e986f0b4f2ca827022e3d634230a5c746da03efe9524bbd087d1a9ce0956
+Filename: ./debs/com.xif66x.cloudx66_1.3.1_iphoneos-arm64.deb
+Size: 217282
+MD5sum: eb3f970be52d6907138482b244c40d3d
+SHA1: 15dc573f7f095ab0975b68f3c938b966dfce83ce
+SHA256: 53d78c5e928f20f832d7dba3c80ac4fd1fcd3e70ce84dc9166b9af354dba2ec0
 Section: Tweaks
 Description: Smart and automatic downloads, offline library with lock, player gestures, resume, stats and more for Anime Cloud.
 Author: xif66x
