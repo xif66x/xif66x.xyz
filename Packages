@@ -1,14 +1,14 @@
 Package: com.barcraft.tweak
-Version: 0.7.1
+Version: 0.7.2
 Architecture: iphoneos-arm64
 Maintainer: xif66x
 Installed-Size: 1225
 Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
-Filename: ./debs/com.barcraft.tweak_0.7.1_iphoneos-arm64.deb
-Size: 491046
-MD5sum: 0a44b8cda9fdcaa85c3d1f62c898077d
-SHA1: 04b4af4fd0136ec7980a6b5e4757b0be06ff473b
-SHA256: 2b8764232a43e8d61eac4aa1c29b1ca45f8c372b7aa93c66176d3c082fdfc73a
+Filename: ./debs/com.barcraft.tweak_0.7.2_iphoneos-arm64.deb
+Size: 491438
+MD5sum: bd9f86968ae36a0db11ac75488e50b63
+SHA1: 63a36b50288534ea31fc9730cd3959d59b2b10ba
+SHA256: 4ef1579614ff467bc5cd94bf9a89ba95d538f68b540b69ceafcefd62e5124228
 Section: Tweaks
 Description: ترتيب عناصر شريط الحالة واستبدال أيقوناته. Reorder status bar items and replace their icons.
 Author: xif66x
@@ -19,16 +19,16 @@ SileoDepiction: https://xif66x.xyz/depictions/barcraft/depiction.json
 Header: https://xif66x.xyz/assets/barcraft/header.jpg
 
 Package: com.barcraft.tweak
-Version: 0.7.1
+Version: 0.7.2
 Architecture: iphoneos-arm
 Maintainer: xif66x
 Installed-Size: 1225
 Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
-Filename: ./debs/com.barcraft.tweak_0.7.1_iphoneos-arm.deb
-Size: 491090
-MD5sum: dfc6d748008238b89bc0b71e95d6d502
-SHA1: 28fa20f51acb0b663dfc8d7da528e19e3800b25b
-SHA256: 76fbfa9a55cc0b9625109a8bff12260404a636c1200a1aecf4cea7903d2dd4a2
+Filename: ./debs/com.barcraft.tweak_0.7.2_iphoneos-arm.deb
+Size: 491526
+MD5sum: deb7f087ae844b1313efc89f315cb573
+SHA1: f6dcf7c24949576fd43849258ea6813160d14ee4
+SHA256: 94bfe9211408e398f094d64c0c52c836486e60dec66bda80906f1c84e4468a0f
 Section: Tweaks
 Description: ترتيب عناصر شريط الحالة واستبدال أيقوناته. Reorder status bar items and replace their icons.
 Author: xif66x
@@ -39,16 +39,16 @@ SileoDepiction: https://xif66x.xyz/depictions/barcraft/depiction.json
 Header: https://xif66x.xyz/assets/barcraft/header.jpg
 
 Package: com.barcraft.tweak
-Version: 0.7.1
+Version: 0.7.2
 Architecture: iphoneos-arm64e
 Maintainer: xif66x
 Installed-Size: 1225
 Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
-Filename: ./debs/com.barcraft.tweak_0.7.1_iphoneos-arm64e.deb
-Size: 487656
-MD5sum: 2515a42e6a71e4580e44fa9b101c810e
-SHA1: 432f182583e5ef46eb488eb7e8e2883fab8291fa
-SHA256: 15578fb37a6f2d04fad24cbc1d6c866a9bb6b7615b0c8ea81fa4cef0960127ec
+Filename: ./debs/com.barcraft.tweak_0.7.2_iphoneos-arm64e.deb
+Size: 488100
+MD5sum: 0a503f32e85c974d5acb91d9ed214b23
+SHA1: 1bd2f45d415effe99ddc5ac47d7b4fa2df20ba98
+SHA256: fbd508801d3d5f97819162726bd7e73da0f2a8de5175a8873784001186df8ba1
 Section: Tweaks
 Description: ترتيب عناصر شريط الحالة واستبدال أيقوناته. Reorder status bar items and replace their icons.
 Author: xif66x
@@ -326,18 +326,18 @@ SileoDepiction: https://xif66x.xyz/depictions/rassam/depiction.json
 Header: https://xif66x.xyz/assets/rassam/header.jpg
 
 Package: com.xif66x.subdate
-Version: 1.4.2
+Version: 1.4.3
 Architecture: iphoneos-arm64e
 Maintainer: xif66x
 Installed-Size: 612
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Conflicts: com.lockdate.tweak
 Replaces: com.lockdate.tweak
-Filename: ./debs/com.xif66x.subdate_1.4.2_iphoneos-arm64e.deb
-Size: 127122
-MD5sum: 15f6f671c8687f5da8001e6510e29d71
-SHA1: a97c58c74ddb233b128e99a98b103f46a09f8d89
-SHA256: f020d1f6f17c77f283f023b4c681a95886ad674c5451439b0158b692ebad7ff1
+Filename: ./debs/com.xif66x.subdate_1.4.3_iphoneos-arm64e.deb
+Size: 127576
+MD5sum: 90ce8685cb9aebb9df1cfde4d1077fe0
+SHA1: 673354b7b697eab88ee89d41264c7979568d7a35
+SHA256: 3513fd9a080299dd9a0d1bbbbc69cb4fe2c215efc79d9cef2c85433eb2939b5c
 Section: Tweaks
 Description: Shows a Gregorian or Hijri date under the status bar clock, with a custom format (weekday, day, month, year).
 Author: xif66x
@@ -348,18 +348,18 @@ SileoDepiction: https://xif66x.xyz/depictions/subdate/depiction.json
 Header: https://xif66x.xyz/assets/subdate/header.jpg
 
 Package: com.xif66x.subdate
-Version: 1.4.2
+Version: 1.4.3
 Architecture: iphoneos-arm64
 Maintainer: xif66x
 Installed-Size: 613
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
 Conflicts: com.lockdate.tweak
 Replaces: com.lockdate.tweak
-Filename: ./debs/com.xif66x.subdate_1.4.2_iphoneos-arm64.deb
-Size: 130858
-MD5sum: 25056f7d7315d984faec9fce0757a8fa
-SHA1: ad9bb3f7a3c301eb09906140cf8f553e5ac89fb5
-SHA256: 265fb6216afd4b1aebe20676cb2dafc3d818cfe0bcbe4e1807ce371603be45c1
+Filename: ./debs/com.xif66x.subdate_1.4.3_iphoneos-arm64.deb
+Size: 131316
+MD5sum: 927344c58774e214908b5306db928818
+SHA1: bb0d87090a3dfdb03e7b46fbae3bf277afc81d9d
+SHA256: ecc70893c2155136903e6c160f67ca0984b93490c3ad45db3372b3b86bc6e114
 Section: Tweaks
 Description: Shows a Gregorian or Hijri date under the status bar clock, with a custom format (weekday, day, month, year).
 Author: xif66x
@@ -469,60 +469,60 @@ SileoDepiction: https://xif66x.xyz/depictions/auto/com.yius.allcontrols/depictio
 Header: https://xif66x.xyz/assets/auto/com.yius.allcontrols/header.jpg
 
 Package: xyz.xif66x.mirage
-Version: 1.1.2
-Architecture: iphoneos-arm
-Maintainer: yousef alhadidi
-Installed-Size: 3298
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: ./debs/xyz.xif66x.mirage_1.1.2_iphoneos-arm.deb
-Size: 2627906
-MD5sum: 295c13959b550c4e906c43850e31d622
-SHA1: 049e628899fbb67541f8bd3d5edb6464755a03f6
-SHA256: 8b26bb84ecde2db83612f9fbfab15e0cba05cd12663ac2f23607fe4ded2642d5
-Section: Tweaks
-Homepage: https://xif66x.xyz
-Description: تغيير شكل أزرار لوحة القفل ومميزات أخرى — Change the look of the lock screen keypad buttons and more.
-Tag: compatible_min::ios15.0, purpose::extension
-Author: yousef alhadidi
-Name: Mirage
-Icon: https://xif66x.xyz/assets/mirage/icon.png
-Depiction: https://xif66x.xyz/depictions/mirage/
-SileoDepiction: https://xif66x.xyz/depictions/mirage/depiction.json
-Header: https://xif66x.xyz/assets/mirage/header.jpg
-
-Package: xyz.xif66x.mirage
-Version: 1.1.2
-Architecture: iphoneos-arm64e
-Maintainer: yousef alhadidi
-Installed-Size: 3298
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: ./debs/xyz.xif66x.mirage_1.1.2_iphoneos-arm64e.deb
-Size: 2628170
-MD5sum: 7df92755ac287c6785ece098ccbe2fd0
-SHA1: bb5ad5f184df7474a9478d54be94a039c6234a6c
-SHA256: a91161f22fe6656426fedfb8d259c66f39568b74ec0e9e0347cd3c6ec9f68521
-Section: Tweaks
-Homepage: https://xif66x.xyz
-Description: تغيير شكل أزرار لوحة القفل ومميزات أخرى — Change the look of the lock screen keypad buttons and more.
-Tag: compatible_min::ios15.0, purpose::extension
-Author: yousef alhadidi
-Name: Mirage
-Icon: https://xif66x.xyz/assets/mirage/icon.png
-Depiction: https://xif66x.xyz/depictions/mirage/
-SileoDepiction: https://xif66x.xyz/depictions/mirage/depiction.json
-Header: https://xif66x.xyz/assets/mirage/header.jpg
-
-Package: xyz.xif66x.mirage
-Version: 1.1.2
+Version: 1.1.3
 Architecture: iphoneos-arm64
 Maintainer: yousef alhadidi
 Installed-Size: 3298
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
-Filename: ./debs/xyz.xif66x.mirage_1.1.2_iphoneos-arm64.deb
-Size: 2628628
-MD5sum: 129cd098d3d5da6716f1ff595e6269d0
-SHA1: a8c90e3279cb07c5ff926322bd69556e993ace2d
-SHA256: bc35d7c53946007f50c747664daf43381ade146530d282a21cc2939ad090cfe1
+Filename: ./debs/xyz.xif66x.mirage_1.1.3_iphoneos-arm64.deb
+Size: 2629172
+MD5sum: 94d70fcfe73c5f9cfc1e958c53d32378
+SHA1: f7e3030f9f742251af89e35bce3d4f94a1080e9b
+SHA256: ed474bdb35164604b66ed3b6157244bc175a2f71e01e1b1eab03b4623f1e9bc0
+Section: Tweaks
+Homepage: https://xif66x.xyz
+Description: تغيير شكل أزرار لوحة القفل ومميزات أخرى — Change the look of the lock screen keypad buttons and more.
+Tag: compatible_min::ios15.0, purpose::extension
+Author: yousef alhadidi
+Name: Mirage
+Icon: https://xif66x.xyz/assets/mirage/icon.png
+Depiction: https://xif66x.xyz/depictions/mirage/
+SileoDepiction: https://xif66x.xyz/depictions/mirage/depiction.json
+Header: https://xif66x.xyz/assets/mirage/header.jpg
+
+Package: xyz.xif66x.mirage
+Version: 1.1.3
+Architecture: iphoneos-arm64e
+Maintainer: yousef alhadidi
+Installed-Size: 3298
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: ./debs/xyz.xif66x.mirage_1.1.3_iphoneos-arm64e.deb
+Size: 2628726
+MD5sum: 430065ce9daf4639e6eb3ee192bf9125
+SHA1: 30a7403e0db30094c557188547fa5a5eee101a2d
+SHA256: 9275bbdae57479b69a0a2d02154db9dcaa6a3e33c20f38f7518258fcf8befaaa
+Section: Tweaks
+Homepage: https://xif66x.xyz
+Description: تغيير شكل أزرار لوحة القفل ومميزات أخرى — Change the look of the lock screen keypad buttons and more.
+Tag: compatible_min::ios15.0, purpose::extension
+Author: yousef alhadidi
+Name: Mirage
+Icon: https://xif66x.xyz/assets/mirage/icon.png
+Depiction: https://xif66x.xyz/depictions/mirage/
+SileoDepiction: https://xif66x.xyz/depictions/mirage/depiction.json
+Header: https://xif66x.xyz/assets/mirage/header.jpg
+
+Package: xyz.xif66x.mirage
+Version: 1.1.3
+Architecture: iphoneos-arm
+Maintainer: yousef alhadidi
+Installed-Size: 3298
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, firmware (>= 15.0)
+Filename: ./debs/xyz.xif66x.mirage_1.1.3_iphoneos-arm.deb
+Size: 2628430
+MD5sum: bd798e4dadf28d039820ea8f07c35eb0
+SHA1: 7f82a480d59a8d1cc1ad3b4032b1f28592c09eb0
+SHA256: af33bc06eb3f31ed37915db9ffb3efdd0a1eea53ac3b14ed1842e2377eac793c
 Section: Tweaks
 Homepage: https://xif66x.xyz
 Description: تغيير شكل أزرار لوحة القفل ومميزات أخرى — Change the look of the lock screen keypad buttons and more.
