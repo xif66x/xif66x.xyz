@@ -6,6 +6,8 @@ Within each (Package, Architecture) group only the highest version is kept;
 debs with an older version are deleted. Debs with the same version are all
 kept (for example two builds of the same release for different jailbreaks).
 
+While the file tools/keep-old-debs exists nothing is deleted.
+
 Usage: python3 tools/prune_old_debs.py [--dry-run]
 """
 import glob
@@ -16,6 +18,10 @@ from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DRY = "--dry-run" in sys.argv
+
+if os.path.exists(os.path.join(ROOT, "tools", "keep-old-debs")):
+    print("tools/keep-old-debs exists: old versions are kept")
+    sys.exit()
 
 
 def field(deb, name):
