@@ -118,6 +118,24 @@ Depiction: https://xif66x.xyz/depictions/andm/
 SileoDepiction: https://xif66x.xyz/depictions/andm/depiction.json
 Header: https://xif66x.xyz/assets/andm/header.jpg
 
+Package: com.xif66x.bar.battrysnake
+Version: 2.0
+Architecture: iphoneos-arm64
+Maintainer: xif66x
+Filename: ./debs/com.xif66x.bar.battrysnake_2.0_iphoneos-arm64.deb
+Size: 402854
+MD5sum: 89a88f2fbfd097910da4779a00b2f8e6
+SHA1: 73060cce68c7df6ca4b229313694cc0d9db45a5a
+SHA256: 9a253930bf50b86ff585a652e653ef78af5e81b3edf6ce8d9ca8a3992ff703fe
+Section: Themes
+Description: ثيم للبطاريه تجربه -
+Author: xif66x
+Name: Battry snake
+Icon: https://xif66x.xyz/assets/auto/com.xif66x.bar.battrysnake/icon.png
+Depiction: https://xif66x.xyz/depictions/auto/com.xif66x.bar.battrysnake/
+SileoDepiction: https://xif66x.xyz/depictions/auto/com.xif66x.bar.battrysnake/depiction.json
+Header: https://xif66x.xyz/assets/auto/com.xif66x.bar.battrysnake/header.jpg
+
 Package: com.xif66x.brows
 Version: 1.1.1
 Architecture: iphoneos-arm64

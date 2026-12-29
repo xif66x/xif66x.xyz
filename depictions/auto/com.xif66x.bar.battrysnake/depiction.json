@@ -1,0 +1,92 @@
+{
+ "minVersion": "0.4",
+ "class": "DepictionTabView",
+ "headerImage": "https://xif66x.xyz/assets/auto/com.xif66x.bar.battrysnake/header.jpg",
+ "tintColor": "#3774d4",
+ "backgroundColor": "#08090d",
+ "tabs": [
+  {
+   "tabname": "التفاصيل · Details",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "ثيم أيقونات · Icon theme"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "ثيم للبطاريه تجربه -",
+     "useSpacing": true
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionHeaderView",
+     "title": "التوافق · Compatibility"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "iOS",
+     "text": "iOS 14 or newer (depends on jailbreak)"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Jailbreak",
+     "text": "Rootless"
+    }
+   ]
+  },
+  {
+   "tabname": "معلومات · Info",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "معلومات · Information"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Version · الإصدار",
+     "text": "2.0"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Developer · المطور",
+     "text": "xif66x"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Size · الحجم",
+     "text": "393 KB"
+    },
+    {
+     "class": "DepictionTableTextView",
+     "title": "Section · القسم",
+     "text": "Themes"
+    },
+    {
+     "class": "DepictionSeparatorView"
+    },
+    {
+     "class": "DepictionTableButtonView",
+     "title": "Instagram @xif66x",
+     "action": "https://instagram.com/xif66x",
+     "openExternal": true
+    },
+    {
+     "class": "DepictionTableButtonView",
+     "title": "X (Twitter)",
+     "action": "https://twitter.com/alfaylasoof95",
+     "openExternal": true
+    },
+    {
+     "class": "DepictionTableButtonView",
+     "title": "xif66x.xyz",
+     "action": "https://xif66x.xyz/",
+     "openExternal": true
+    }
+   ]
+  }
+ ]
+}
